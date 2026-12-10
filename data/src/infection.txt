@@ -1,0 +1,73 @@
+### 01 | FK7 | PP | 2 | recall
+S: According to the Spaulding classification, a periodontal scaler is a:
+*A: Critical item; must be heat sterilized ;; Penetrates soft tissue or bone.
+B: Semicritical item; high-level disinfection is acceptable ;; Semicritical items contact mucosa (e.g., mirror, but sterilize if heat tolerant).
+C: Noncritical item; low-level disinfection ;; Contacts intact skin only.
+D: Environmental surface ;; Not a patient-care item.
+PEARL: Handpieces are semicritical but must be heat sterilized between patients.
+
+### 02 | FK7 | PP | 2 | application
+S: Which method verifies that a sterilizer has killed microorganisms?
+A: Chemical indicator tape changing color ;; Shows exposure to conditions, not sterility.
+*B: Biological indicator (spore test) using Geobacillus stearothermophilus at least weekly ;; Gold standard for sterilization monitoring.
+C: Checking the temperature display only ;; Mechanical monitoring; not sufficient.
+D: Visual inspection of instruments ;; Not sufficient.
+PEARL: Steam autoclave: 121 °C for ~30 min or 132-134 °C for ~3-10 min.
+
+### 03 | FK7 | PP | 2 | application
+P: age=29 | sex=F | cc=Needlestick injury | hx=Dental assistant; HBV vaccinated with documented immunity | meds=None | vitals=Normal | find=Stuck by a used needle from a patient with unknown status
+S: What should she do first?
+A: Squeeze the wound and apply bleach ;; Squeezing/caustics are not recommended.
+*B: Wash the wound with soap and water, report immediately, and get a confidential medical evaluation (source testing, PEP within hours if indicated) ;; HIV PEP should start ideally within 2 hours, no later than 72 hours.
+C: Wait until the end of the day to report ;; Delays PEP.
+D: Take an antibiotic ;; Not for viral exposure.
+PEARL: OSHA requires a post-exposure plan and records.
+
+### 04 | FK7 | PP | 2 | recall
+S: The recommended dental unit waterline standard for treatment water is:
+A: ≤5,000 CFU/mL ;; Too high.
+*B: ≤500 CFU/mL heterotrophic bacteria ;; EPA drinking water standard (CDC).
+C: Sterile water at all times ;; Required only for surgical procedures.
+D: No standard exists ;; Incorrect.
+PEARL: Use sterile irrigant for surgery (bone exposure).
+
+### 05 | FK7 | PP | 2 | application
+S: Which statement about hand hygiene is correct?
+A: Gloves eliminate the need for hand hygiene ;; Hand hygiene is still needed before and after gloving.
+*B: Alcohol-based hand rubs are preferred when hands are not visibly soiled ;; Wash with soap and water when visibly soiled.
+C: Antimicrobial soap is required for all procedures ;; Surgical scrub for surgery.
+D: Rings can be worn under gloves ;; Increases tears and bacteria.
+PEARL: Change gloves between patients; never wash gloves.
+
+### 06 | FK7 | PP | 2 | recall
+S: Which OSHA standard requires employers to provide PPE, HBV vaccination and training at no cost?
+*A: Bloodborne Pathogens Standard ;; Also requires an exposure control plan and sharps containers.
+B: Hazard Communication Standard ;; Chemical labels and SDS.
+C: HIPAA ;; Privacy.
+D: Clean Air Act ;; Environmental.
+PEARL: Hazard Communication: Safety Data Sheets for chemicals.
+
+### 07 | FK7 | PP | 2 | application
+S: How should a contaminated, used needle be recapped?
+A: Two-handed recapping ;; High risk of injury.
+*B: One-handed scoop technique or a recapping device ;; Reduces needlestick risk.
+C: Bending the needle by hand before disposal ;; Prohibited.
+D: Never recap; discard in regular trash ;; Use sharps containers.
+PEARL: Sharps containers: puncture-resistant, leak-proof, labeled.
+
+### 08 | FK7 | PP | 2 | recall
+S: An intermediate-level disinfectant for clinical contact surfaces must be:
+A: A sterilant ;; Too strong for surfaces.
+*B: EPA-registered with a tuberculocidal claim ;; Intermediate level; used for surfaces contaminated with blood.
+C: Any household cleaner ;; Not registered for clinical use.
+D: Glutaraldehyde in open trays ;; Toxic; high-level/sterilant for immersion.
+PEARL: Clean then disinfect (two-step) or use barriers changed between patients.
+
+### 09 | FK7 | PP | 2 | application
+P: age=52 | sex=M | cc=Toothache | hx=Coughing for 4 weeks, night sweats, weight loss | meds=None | vitals=Temp 38.1 °C | find=Painful tooth requiring treatment; patient coughing frequently
+S: What is the most appropriate management?
+A: Proceed with routine care with standard precautions ;; Suspected active TB needs airborne precautions.
+*B: Defer elective care, give a mask, refer for medical evaluation, and manage urgent dental care only in a facility with airborne infection isolation ;; Suspected active TB.
+C: Prescribe antibiotics for TB ;; Not the dentist's role.
+D: Extract the tooth quickly in the operatory ;; Aerosol risk.
+PEARL: Positive skin test with no symptoms (latent TB) = not infectious.

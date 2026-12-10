@@ -1,0 +1,85 @@
+### 01 | FK8 | OHM | 2 | application
+P: age=58 | sex=M | cc=During extraction the patient clutches his chest | hx=Stable angina | meds=Nitroglycerin PRN, atorvastatin | vitals=BP 150/94, HR 98 | find=Pressure-like substernal chest pain radiating to left arm; alert
+S: What is the first drug to administer?
+*A: Nitroglycerin 0.4 mg sublingual (if systolic BP >90 mmHg) ;; Repeat every 5 min up to 3 doses; if pain persists, activate EMS and give aspirin 325 mg chewed (suspect MI).
+B: Epinephrine 0.3 mg IM ;; For anaphylaxis.
+C: Albuterol inhaler ;; For bronchospasm.
+D: Glucose gel ;; For hypoglycemia.
+PEARL: Contraindicate nitro with PDE-5 inhibitors (sildenafil within 24 h; tadalafil within 48 h).
+
+### 02 | FK8 | OHM | 2 | application
+P: age=19 | sex=F | cc=Felt faint before injection | hx=Anxious about needles | meds=None | vitals=HR 50, BP 88/56 | find=Pale, sweating, then brief loss of consciousness in the chair
+S: What is the most appropriate first action?
+A: Give epinephrine IM ;; Not indicated.
+*B: Place the patient supine with legs slightly elevated (Trendelenburg) and maintain the airway, give oxygen ;; Vasovagal syncope, the most common dental emergency.
+C: Call EMS before anything else ;; Position first; usually resolves quickly.
+D: Give a nitroglycerin tablet ;; Would worsen hypotension.
+PEARL: Ammonia inhalants may stimulate breathing; recovery is usually rapid.
+
+### 03 | FK8 | OHM | 2 | application
+P: age=42 | sex=M | cc=Sweating and confusion during long appointment | hx=Type 1 diabetes; skipped breakfast | meds=Insulin | vitals=HR 110 | find=Diaphoretic, shaky, confused but conscious and able to swallow
+S: What is the best management?
+A: Give insulin ;; Would worsen hypoglycemia.
+*B: Give 15-20 g of oral fast-acting carbohydrate (glucose gel, juice) ;; Conscious hypoglycemia; recheck in 15 min.
+C: Give oxygen only ;; Doesn't address the cause.
+D: Place supine and wait ;; Requires sugar.
+PEARL: Unconscious: glucagon 1 mg IM or IV dextrose; nothing by mouth.
+
+### 04 | FK8 | OHM | 2 | recall
+S: The adult dose and route of epinephrine for anaphylaxis is:
+A: 1 mg IV of 1:10,000 ;; Cardiac arrest (ACLS) dose.
+*B: 0.3-0.5 mg IM of 1:1,000 (1 mg/mL) in the anterolateral thigh ;; Repeat every 5-15 min if needed. Children: 0.15 mg (or 0.01 mg/kg).
+C: 0.03 mg sublingual ;; Not a route.
+D: 3 mg IM ;; Overdose.
+PEARL: Then: oxygen, call EMS, diphenhydramine and albuterol as adjuncts.
+
+### 05 | FK8 | OHM | 2 | application
+P: age=35 | sex=F | cc=Wheezing during cleaning | hx=Asthma | meds=Albuterol PRN | vitals=RR 28, SpO2 93% | find=Expiratory wheezing, using accessory muscles, conscious
+S: What is the first drug to administer?
+*A: Albuterol inhaler, 2-4 puffs ;; Short-acting β2 agonist bronchodilator.
+B: Salmeterol ;; Long-acting; not for acute attacks.
+C: Diphenhydramine ;; For allergy.
+D: Midazolam ;; Respiratory depressant.
+PEARL: Severe unresponsive bronchospasm → epinephrine IM + EMS.
+
+### 06 | FK8 | OHM | 2 | recall
+S: Hyperventilation syndrome in an anxious patient is characterized by:
+A: Respiratory acidosis with hypoxemia ;; Opposite.
+*B: Respiratory alkalosis, lightheadedness and perioral/fingertip tingling ;; Excess CO2 loss. Calm, coach slow breathing; do NOT give oxygen.
+C: Bradycardia and hypotension ;; Vasovagal syncope.
+D: Seizures with urinary incontinence ;; Epileptic seizure.
+PEARL: Paper bag rebreathing is no longer routinely recommended; coach breathing.
+
+### 07 | FK8 | OHM | 2 | application
+P: age=29 | sex=M | cc=Shaking in the chair | hx=Epilepsy; missed his medication | meds=Levetiracetam | vitals=Not obtainable | find=Generalized tonic-clonic seizure lasting 2 minutes
+S: What is the most appropriate management?
+A: Place a tongue blade between the teeth ;; Can cause injury.
+*B: Remove instruments, protect from injury, position on the side after the seizure and time it; if >5 minutes, call EMS and give a benzodiazepine (e.g., midazolam IM/intranasal) ;; Status epilepticus is an emergency.
+C: Restrain the limbs firmly ;; Can cause fractures.
+D: Give oral glucose during the seizure ;; Aspiration risk.
+PEARL: Post-ictal: confusion, drowsiness; monitor airway and recovery.
+
+### 08 | FK8 | OHM | 3 | application
+P: age=50 | sex=M | cc=Collapsed in waiting room | hx=Unknown | meds=Unknown | vitals=Unresponsive; no normal breathing; no pulse | find=AED available
+S: What is the correct sequence?
+A: Give 2 rescue breaths, then check pulse for 1 minute ;; Delays compressions.
+*B: Call EMS/get AED, start chest compressions at 100-120/min at 2-2.4 inches (5-6 cm) depth, 30:2 with breaths, apply the AED as soon as available ;; C-A-B.
+C: Give oral aspirin ;; Unresponsive patient.
+D: Elevate legs and wait ;; Cardiac arrest requires CPR.
+PEARL: Minimize interruptions in compressions; full chest recoil.
+
+### 09 | FK8 | OHM | 2 | recall
+S: The drug of choice for a suspected local anesthetic overdose causing prolonged seizures is:
+A: Epinephrine ;; Not appropriate.
+*B: A benzodiazepine (e.g., midazolam) ;; Terminates seizures. Severe cardiovascular collapse: lipid emulsion (20%) in hospital setting.
+C: Naloxone ;; Reverses opioids.
+D: Flumazenil ;; Reverses benzodiazepines.
+PEARL: LA toxicity starts with CNS excitation (circumoral numbness, tinnitus, tremor), then depression.
+
+### 10 | FK8 | OHM | 2 | application
+S: A patient becomes unresponsive and over-sedated after oral triazolam; breathing is shallow. Which reversal agent is appropriate?
+A: Naloxone ;; For opioids.
+*B: Flumazenil ;; Benzodiazepine antagonist; may precipitate seizures in chronic users. Support airway and oxygen first.
+C: Atropine ;; For bradycardia.
+D: Physostigmine ;; Anticholinergic toxicity.
+PEARL: Resedation is possible because flumazenil is short acting.

@@ -1,0 +1,80 @@
+### 01 | FK10 | DTP | 2 | application
+S: To reduce radiation dose to the patient, which choice is most effective?
+*A: Use rectangular collimation and fast receptors (digital or F-speed film) ;; Rectangular collimation reduces dose by up to ~60% compared with round.
+B: Use a longer exposure time ;; Increases dose.
+C: Use a shorter source-to-object distance ;; Increases magnification and dose to skin.
+D: Retake images routinely to ensure quality ;; Increases dose.
+PEARL: ALARA/ALADA. Thyroid collar for intraoral images where it doesn't block the field.
+
+### 02 | FK10 | DTP | 2 | application
+S: Using the SLOB rule, a horizontal-angle shift of the tube toward the mesial makes an object move mesially on the second image. The object is:
+A: Buccal to the reference object ;; Buccal objects move opposite to the tube.
+*B: Lingual to the reference object ;; Same Lingual, Opposite Buccal.
+C: At the same depth as the reference ;; It would not move relative to the reference.
+D: Outside the patient ;; Not relevant.
+PEARL: Use SLOB to locate impacted canines and extra canals (MB2).
+
+### 03 | FK10 | DTP | 2 | recall
+S: Which error results in elongated images on a periapical radiograph using the bisecting-angle technique?
+A: Excessive vertical angulation ;; Causes foreshortening.
+*B: Insufficient vertical angulation ;; The beam is too flat → images are elongated.
+C: Incorrect horizontal angulation ;; Causes overlapping contacts.
+D: Cone cut ;; Unexposed area due to misaligned PID.
+PEARL: Too much angle → too short (foreshortening); too little angle → too long (elongation).
+
+### 04 | FK10 | DTP | 2 | application
+S: On a panoramic image, the patient's teeth appear wide in the anterior region and the patient's chin was too far back. What positioning error occurred?
+A: Patient positioned too far forward ;; Anterior teeth become narrow and blurry.
+*B: Patient positioned too far back ;; Anterior teeth appear wide (magnified).
+C: Chin tipped too far down ;; Exaggerated smile (curved occlusal plane up).
+D: Tongue not against the palate ;; Radiolucent shadow over maxillary apices.
+PEARL: Chin down = "smile"; chin up = "frown" (flat/reverse occlusal plane).
+
+### 05 | FK10 | DTP | 2 | recall
+S: Which anatomic structure appears as a radiolucent line or circle between the maxillary central incisor roots?
+A: Median palatine suture only ;; Radiolucent line between centrals, but not the circular structure.
+*B: Incisive foramen (canal) ;; Oval radiolucency between central roots; may be mistaken for a periapical lesion. Nasopalatine duct cyst if >6 mm.
+C: Mental foramen ;; Mandibular premolar region.
+D: Genial tubercles ;; Radiopaque ring with a lingual foramen in the mandibular midline.
+PEARL: Mental foramen can mimic a periapical lesion of a mandibular premolar; change angulation to confirm.
+
+### 06 | FK10 | DTP | 3 | application
+P: age=26 | sex=F | cc=Routine new patient exam | hx=Low caries risk, no restorations | meds=None | vitals=Normal | find=Full-mouth radiographs taken 1 year ago at another office (available)
+S: According to ADA/FDA selection criteria, when should bitewing radiographs be taken for this adult at low caries risk?
+A: Every 6 months ;; For high-caries-risk patients.
+B: Every 12 months ;; For children/adolescents at low risk (12-24 mo).
+*C: Every 24-36 months ;; Recall adult, no clinical caries and no increased risk.
+D: Never ;; Bitewings are still indicated periodically.
+PEARL: Request prior images from the previous office first to avoid unnecessary exposure.
+
+### 07 | FK10 | DTP | 2 | recall
+S: Which type of radiation is responsible for most of the scatter that reaches the operator?
+A: Bremsstrahlung radiation inside the tube ;; Primary x-ray production.
+*B: Compton scatter from the patient ;; Dominant interaction at dental energies; the operator stands at least 6 feet away, at a 90-135° angle to the beam, or behind a barrier.
+C: Characteristic radiation ;; Minor component.
+D: Photoelectric absorption ;; Absorbed; produces the image contrast, not scatter.
+PEARL: Photoelectric = contrast and patient dose; Compton = scatter.
+
+### 08 | FK10 | DTP | 2 | application
+S: Increasing kVp while keeping everything else constant will:
+*A: Produce higher-energy, more penetrating x-rays, giving lower contrast (long gray scale) ;; Better for subtle density differences (e.g., periodontal bone).
+B: Produce lower-energy x-rays and higher contrast ;; Opposite.
+C: Decrease the number of x-rays only, without changing energy ;; That describes decreasing mA.
+D: Have no effect on the image ;; Incorrect.
+PEARL: kVp = quality (energy) and contrast; mA × time = quantity (density).
+
+### 09 | FK10 | DTP | 2 | recall
+S: Which imaging modality is most appropriate for 3-D evaluation of bone volume before implant placement?
+A: Panoramic radiography ;; 2-D, distortion, magnification.
+B: Periapical radiograph ;; 2-D only.
+*C: Cone-beam computed tomography (CBCT) ;; 3-D bone dimensions and vital structures (canal, sinus) at lower dose than medical CT.
+D: MRI ;; Better for soft tissue (TMJ disc).
+PEARL: MRI is the gold standard for TMJ disc position.
+
+### 10 | FK10 | DTP | 2 | application
+S: A radiograph appears too light (thin). Which is a likely cause?
+A: Overexposure (too much time or mA) ;; Would make the image too dark.
+B: Overdevelopment ;; Too dark.
+C: Film exposed to light ;; Too dark/fogged.
+*D: Underexposure or using an exhausted developer ;; Less density = light image.
+PEARL: Reversed film (lead foil facing tube) → light image with herringbone/tire-track pattern.

@@ -1,0 +1,83 @@
+### 01 | FK9 | DTP | 2 | application
+P: age=34 | sex=M | cc=Lingering pain to cold, keeps me up at night | hx=Healthy | meds=Ibuprofen | vitals=Normal | find=#30 with deep distal caries; cold test: intense pain lingering 45 s; percussion normal; periapical radiograph shows normal PDL
+S: What is the pulpal and periapical diagnosis?
+*A: Symptomatic irreversible pulpitis; normal apical tissues ;; Lingering pain to cold plus spontaneous/nocturnal pain = SIP. No percussion sensitivity or radiographic change.
+B: Reversible pulpitis; normal apical tissues ;; Reversible = sharp pain that subsides within seconds of removing the stimulus.
+C: Pulp necrosis; symptomatic apical periodontitis ;; A necrotic pulp would not respond to cold.
+D: Previously treated; asymptomatic apical periodontitis ;; The tooth has not had RCT.
+PEARL: Treatment for SIP: pulpectomy/RCT (or extraction). Antibiotics don't help pulpitis.
+
+### 02 | FK9 | DTP | 2 | application
+P: age=45 | sex=F | cc=Swelling and throbbing pain | hx=Healthy | meds=None | vitals=Temp 37.4 °C | find=#8 discolored, no response to cold or EPT, tender to percussion, fluctuant vestibular swelling; radiograph shows periapical radiolucency
+S: What is the diagnosis?
+A: Symptomatic irreversible pulpitis; symptomatic apical periodontitis ;; Pulp doesn't respond, so it's not vital.
+B: Pulp necrosis; asymptomatic apical periodontitis ;; There is pain and swelling.
+*C: Pulp necrosis; acute apical abscess ;; Nonvital pulp with rapid-onset swelling, pain and pus.
+D: Pulp necrosis; chronic apical abscess ;; Gradual onset with a draining sinus tract and little discomfort.
+PEARL: Treat: incision and drainage + start RCT (or extract). Antibiotics only if systemic signs/spreading.
+
+### 03 | FK9 | DTP | 2 | recall
+S: A sinus tract is present on the buccal gingiva. The best way to identify the source tooth is to:
+A: Take a bitewing radiograph ;; Doesn't show the apices or tract.
+*B: Insert a gutta-percha cone into the tract and take a periapical radiograph ;; The cone traces to the source.
+C: Perform a cold test on the adjacent tooth only ;; Helpful but doesn't localize the source.
+D: Culture the drainage ;; Doesn't localize.
+PEARL: Chronic apical abscess = asymptomatic + sinus tract.
+
+### 04 | FK9 | DTP | 2 | recall
+S: The maxillary first molar root canal that is most often missed and leads to treatment failure is the:
+A: Distobuccal canal ;; Usually found.
+B: Palatal canal ;; Largest, easiest to find.
+*C: Second mesiobuccal (MB2) canal ;; Present in >60-90% of teeth; located palatal and mesial to MB1 along the groove to the palatal orifice.
+D: Distolingual canal ;; Mandibular molars.
+PEARL: Use magnification, CBCT and troughing to locate MB2.
+
+### 05 | FK9 | DTP | 3 | application
+P: age=8 | sex=M | cc=Fell off his bike | hx=Healthy | meds=None | vitals=Normal | find=#8 complicated crown fracture with 1.5 mm pulp exposure, 3 hours ago; vital; radiograph shows open apex
+S: What is the treatment of choice?
+A: Pulpectomy and gutta-percha obturation ;; Would halt root development.
+B: Extraction ;; Not indicated.
+*C: Partial (Cvek) pulpotomy with calcium silicate (MTA/bioceramic), then restoration ;; Preserves the vital radicular pulp to allow apexogenesis (continued root development).
+D: No treatment; monitor ;; The exposed pulp will become infected.
+PEARL: Apexogenesis = vital pulp, continued root formation. Apexification/regenerative endo = necrotic immature tooth.
+
+### 06 | FK9 | DTP | 2 | recall
+S: Sodium hypochlorite is the irrigant of choice in root canal therapy primarily because it:
+A: Removes the inorganic smear layer ;; That is EDTA.
+*B: Dissolves organic tissue and is antimicrobial ;; Typical concentration 0.5-6%. Do not force past the apex (hypochlorite accident).
+C: Is nontoxic to periapical tissues ;; It is cytotoxic.
+D: Stains the canal for visualization ;; Not a function.
+PEARL: Chlorhexidine + hypochlorite forms a brown precipitate (parachloroaniline): flush with saline between them.
+
+### 07 | FK9 | DTP | 2 | application
+S: Which test result best indicates a vital pulp?
+A: No response to EPT ;; Suggests necrosis (or calcified canal).
+*B: A brief, sharp response to cold that disappears within seconds after removal ;; Normal or reversible pulpitis.
+C: Pain on percussion ;; Indicates periapical inflammation, not pulp vitality.
+D: Absence of a periapical radiolucency ;; Necrotic pulps may not yet show radiographic change.
+PEARL: Cold test is the most reliable sensibility test; recently traumatized teeth may give false negatives.
+
+### 08 | FK9 | DTP | 3 | application
+P: age=52 | sex=M | cc=Sharp pain when biting, released on letting go | hx=Bruxism | meds=None | vitals=Normal | find=#19 with large MOD amalgam; pain on biting the distolingual cusp with a bite stick; cold response normal; no radiographic findings
+S: The most likely diagnosis is:
+A: Vertical root fracture ;; Usually in endodontically treated teeth; deep isolated pocket; J-shaped radiolucency.
+*B: Cracked tooth (cracked tooth syndrome) ;; Pain on release is classic; treat with a full-coverage crown (cuspal coverage), RCT if pulpitis develops.
+C: Acute apical abscess ;; Pulp would be necrotic.
+D: Reversible pulpitis due to caries ;; No caries; pain is related to biting.
+PEARL: Crack extending to the root/furcation → poor prognosis → extraction.
+
+### 09 | FK9 | DTP | 2 | recall
+S: Which material is preferred for perforation repair and root-end filling because of its biocompatibility and sealing in a moist field?
+A: Zinc oxide-eugenol ;; Older material; inferior seal.
+B: Amalgam ;; Historically used; poor seal and corrosion.
+*C: Mineral trioxide aggregate (MTA) or bioceramic putty ;; Hydrophilic, sets in moisture, induces hard tissue formation.
+D: Gutta-percha ;; Obturation material; not for perforations.
+PEARL: MTA's drawbacks: long setting time and gray discoloration.
+
+### 10 | FK9 | DTP | 2 | application
+S: An endodontically treated tooth shows a persistent periapical lesion 4 years after adequate RCT with a well-fitting crown. The best first option is usually:
+*A: Nonsurgical retreatment ;; Addresses missed canals and leakage; surgery (apicoectomy) if retreatment isn't feasible or fails.
+B: Immediate extraction and implant ;; Not first if the tooth is restorable.
+C: Antibiotics for 2 weeks ;; Won't resolve a persistent lesion.
+D: Observation for another 10 years ;; Lesion persisting 4 years = failure.
+PEARL: Healing evaluation at 6 months-4 years (ESE).

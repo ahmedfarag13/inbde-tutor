@@ -1,0 +1,88 @@
+### 01 | FK2 | DTP | 1 | recall
+S: Hydroxylation of proline and lysine residues in collagen requires which vitamin?
+A: Vitamin D ;; Regulates calcium absorption.
+B: Vitamin K ;; A cofactor for γ-carboxylation of clotting factors.
+*C: Vitamin C ;; Ascorbic acid is the cofactor for prolyl and lysyl hydroxylases; deficiency gives weak collagen (scurvy).
+D: Vitamin B12 ;; Needed for DNA synthesis and myelin.
+PEARL: Scurvy: swollen bleeding gums, poor wound healing, perifollicular hemorrhage, loose teeth.
+
+### 02 | FK2 | DTP | 2 | application
+P: age=72 | sex=M | cc=Bleeding gums | hx=Lives alone, diet of tea and toast | meds=None | vitals=Normal | find=Swollen, purple, spongy gingiva bleeding spontaneously; corkscrew hairs on legs; poor healing of a recent extraction site
+S: Which deficiency best explains these findings?
+*A: Ascorbic acid ;; Classic scurvy: hemorrhagic gingiva, corkscrew hairs, poor healing from defective collagen.
+B: Niacin ;; Pellagra: dermatitis, diarrhea, dementia, glossitis.
+C: Vitamin A ;; Night blindness, xerophthalmia.
+D: Thiamine ;; Beriberi, Wernicke-Korsakoff.
+PEARL: Ask about diet in elderly patients living alone. Scurvy is still seen today.
+
+### 03 | FK2 | DTP | 2 | application
+S: A competitive inhibitor affects enzyme kinetics by:
+A: Decreasing Vmax with no change in Km ;; This describes noncompetitive inhibition.
+*B: Increasing apparent Km with no change in Vmax ;; It competes for the active site, so more substrate is needed for half-max velocity, but enough substrate overcomes it.
+C: Decreasing both Km and Vmax ;; This describes uncompetitive inhibition.
+D: Irreversibly denaturing the enzyme ;; Irreversible inhibition, not competitive.
+PEARL: Competitive: Km ↑, Vmax same (overcome by substrate). Noncompetitive: Vmax ↓, Km same.
+
+### 04 | FK2 | OHM | 2 | recall
+S: The critical pH below which enamel hydroxyapatite begins to dissolve is approximately:
+A: 7.4 ;; Physiologic pH.
+B: 6.7 ;; Closer to the critical pH of root dentin/cementum.
+*C: 5.5 ;; Enamel demineralizes below ~pH 5.5. Fluorapatite resists down to ~4.5.
+D: 3.0 ;; Much lower than needed; enamel dissolves well before this.
+PEARL: Root surfaces (critical pH ~6.2-6.7) decay faster than enamel. Explains root caries in xerostomic elders.
+
+### 05 | FK2 | OHM | 2 | application
+S: Under anaerobic conditions, Streptococcus mutans metabolizes sucrose mainly to produce which acid that demineralizes enamel?
+A: Acetic acid ;; A minor product.
+*B: Lactic acid ;; Homofermentative glycolysis yields lactate, the main acid driving caries.
+C: Citric acid ;; A TCA cycle intermediate, not a fermentation end product here.
+D: Carbonic acid ;; Formed from CO2 and water; part of the bicarbonate buffer.
+PEARL: S. mutans also synthesizes glucans from sucrose via glucosyltransferase, building sticky plaque.
+
+### 06 | FK2 | DTP | 2 | recall
+S: Warfarin exerts its anticoagulant effect by antagonizing which vitamin, impairing synthesis of which factors?
+A: Vitamin C; factors V and VIII ;; Wrong vitamin and wrong factors.
+B: Vitamin K; factors VIII, IX, XI, XII ;; Wrong factor list; that resembles the intrinsic pathway list.
+*C: Vitamin K; factors II, VII, IX, X (and proteins C and S) ;; Warfarin inhibits vitamin K epoxide reductase, so these factors are not γ-carboxylated.
+D: Vitamin D; factors I and XIII ;; Unrelated.
+PEARL: Monitor warfarin with PT/INR (extrinsic pathway; factor VII has the shortest half-life).
+
+### 07 | FK2 | OHM | 2 | application
+S: Which mechanism is NOT a recognized anticaries action of fluoride?
+A: Formation of fluorapatite/fluorhydroxyapatite that is more acid resistant ;; This is a recognized mechanism.
+B: Enhancement of remineralization at the enamel surface ;; The most important topical effect.
+C: Inhibition of bacterial enolase in glycolysis ;; Fluoride inhibits enolase, reducing acid production.
+*D: Increasing the solubility of enamel in acid ;; Fluoride DECREASES enamel solubility. This statement is false, so it is the answer.
+PEARL: Fluoride works mainly topically: remineralization > fluorapatite > antibacterial.
+
+### 08 | FK1 | DTP | 1 | recall
+S: Where in the cell does the citric acid (Krebs) cycle occur?
+A: Cytoplasm ;; Glycolysis occurs in the cytoplasm.
+*B: Mitochondrial matrix ;; The TCA cycle runs in the mitochondrial matrix; the electron transport chain is on the inner membrane.
+C: Rough endoplasmic reticulum ;; Protein synthesis for secretion.
+D: Nucleus ;; DNA replication and transcription.
+PEARL: Aerobic glucose → ~30-32 ATP; anaerobic glycolysis → 2 ATP + lactate.
+
+### 09 | FK2 | DTP | 2 | terminology
+S: Collagen's triple helix depends on which amino acid occurring at every third position?
+A: Proline ;; Common in collagen (X and Y positions) but not obligatory at every third position.
+*B: Glycine ;; Glycine, the smallest amino acid, fits inside the helix at every third position (Gly-X-Y).
+C: Lysine ;; Hydroxylated for cross-linking but not every third residue.
+D: Cysteine ;; Rare in collagen.
+PEARL: Gly-X-Y. Type I collagen = bone, dentin, PDL, skin. Defective in osteogenesis imperfecta.
+
+### 10 | FK2 | DTP | 2 | application
+S: Which vitamin deficiency causes angular cheilitis, glossitis and corneal vascularization?
+*A: Riboflavin (B2) ;; B2 deficiency classically causes cheilosis, angular stomatitis, magenta glossitis and corneal vascularization.
+B: Vitamin A ;; Night blindness, xerophthalmia.
+C: Vitamin E ;; Hemolysis, neuropathy.
+D: Vitamin K ;; Bleeding.
+PEARL: Angular cheilitis: think Candida, S. aureus, loss of VDO, and B vitamin/iron deficiency.
+
+### 11 | FK2 | DTP | 3 | application
+S: A patient with diabetes has an HbA1c of 9%. What does this value primarily reflect?
+A: Blood glucose at the moment of the test ;; That is a capillary/serum glucose.
+*B: Average blood glucose over the previous ~2-3 months ;; HbA1c reflects nonenzymatic glycation of hemoglobin over the RBC lifespan (~120 days).
+C: Insulin resistance ;; Not directly measured by HbA1c.
+D: Kidney function ;; Measured by creatinine/eGFR.
+PEARL: HbA1c ≥7% in the 2017 perio classification shifts periodontitis to Grade C.

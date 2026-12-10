@@ -1,0 +1,73 @@
+### 01 | FK10 | DTP | 2 | recall
+S: Ante's law states that:
+*A: The combined root surface area of the abutments should equal or exceed that of the teeth being replaced ;; Used to judge abutment adequacy for fixed partial dentures.
+B: The crown-to-root ratio should be at least 2:1 ;; Ideal is 1:2, minimum 1:1.
+C: Pontics should contact the ridge with a concave surface ;; Ridge laps should be convex.
+D: Cantilevers can replace molars ;; Cantilevers are risky.
+PEARL: Ideal crown:root ratio 2:3; minimum 1:1.
+
+### 02 | FK10 | DTP | 2 | application
+S: What is the ideal total convergence angle (taper) for a full-crown preparation?
+A: 0° (parallel walls) ;; Not clinically achievable; seating problems.
+*B: About 6° total (2-3° per wall), clinically up to 10-20° ;; Balances retention and seating.
+C: 25-30° ;; Too much; poor retention.
+D: 45° ;; Not a preparation.
+PEARL: Retention increases with longer walls, less taper and more surface area (grooves/boxes).
+
+### 03 | FK10 | DTP | 2 | recall
+S: Which margin design is preferred for a porcelain-fused-to-metal crown on the facial surface for esthetics?
+A: Feather edge ;; Thin; used for metal margins only.
+B: Chamfer ;; For metal or lingual collars.
+*C: Shoulder (or shoulder with bevel) ;; Allows porcelain bulk at the margin.
+D: Knife edge with bevel ;; Not standard for PFM esthetics.
+PEARL: All-ceramic: rounded shoulder or heavy chamfer, 1-1.5 mm.
+
+### 04 | FK10 | DTP | 3 | application
+P: age=55 | sex=M | cc=Wants to replace missing tooth #19 | hx=Type 2 diabetes, HbA1c 6.8%, nonsmoker | meds=Metformin | vitals=Normal | find=#18 and #20 unrestored and sound; 10 mm bone height above canal; adequate width; good oral hygiene
+S: Which option is generally preferred?
+*A: Single implant-supported crown ;; Preserves the sound adjacent teeth; diabetes is controlled (HbA1c <7%).
+B: Three-unit FPD from #18 to #20 ;; Requires preparing two virgin teeth.
+C: Cantilever pontic from #20 ;; High risk of failure for a molar.
+D: Removable partial denture ;; Possible but less functional for a single unit.
+PEARL: Implant needs ~1.5-2 mm from the IAN canal and ~1.5 mm from adjacent teeth.
+
+### 05 | FK10 | DTP | 2 | recall
+S: The pontic design recommended for the maxillary anterior region for optimal esthetics and hygiene is:
+A: Sanitary (hygienic) pontic ;; No ridge contact; mandibular posterior.
+B: Saddle (ridge lap) pontic ;; Concave tissue surface traps plaque; contraindicated.
+*C: Modified ridge lap or ovate pontic ;; Ovate gives emergence esthetics but needs a ridge prepared to receive it.
+D: Conical pontic ;; For thin ridges, posterior.
+PEARL: Pontic tissue surface should be convex and cleanable.
+
+### 06 | FK10 | DTP | 2 | application
+S: A crown seats well on the die but not in the mouth. The most likely cause is:
+A: The die spacer was too thick ;; Would make the crown loose.
+*B: Tight proximal contacts ;; Check with floss/shim stock and adjust.
+C: Excessive taper of the preparation ;; Would ease seating.
+D: The cement was too thin ;; Cement thickness rarely prevents seating this way.
+PEARL: Also check for internal nodules (fit checker) and an undercut not reproduced on the die.
+
+### 07 | FK10 | DTP | 2 | recall
+S: The function of a post in an endodontically treated tooth is to:
+A: Strengthen the root ;; Posts do not reinforce the root; they may weaken it.
+*B: Retain the core when there is insufficient coronal tooth structure ;; Ferrule of ≥1.5-2 mm is most important for fracture resistance.
+C: Seal the canal ;; The obturation and coronal seal do that.
+D: Prevent periapical disease ;; Not a function.
+PEARL: Leave ≥4-5 mm of gutta-percha apically for seal.
+
+### 08 | FK10 | DTP | 2 | application
+P: age=38 | sex=F | cc=Gaps in front teeth after ortho | hx=Healthy | meds=None | vitals=Normal | find=Small diastemas; healthy enamel; patient wants a conservative esthetic option
+S: Which restoration requires the least tooth reduction?
+A: PFM crowns ;; Most reduction.
+B: Zirconia crowns ;; Significant reduction.
+*C: Direct composite additions or minimal-prep porcelain veneers ;; Enamel-preserving; bonding to enamel is reliable.
+D: Lithium disilicate crowns ;; Full coverage reduction.
+PEARL: Porcelain veneers: ~0.3-0.7 mm facial reduction, ideally all in enamel.
+
+### 09 | FK10 | DTP | 2 | recall
+S: For an implant, osseointegration refers to:
+A: Fibrous encapsulation of the implant ;; That indicates failure.
+*B: Direct structural and functional connection between living bone and the implant surface ;; Brånemark.
+C: A periodontal ligament forming around the implant ;; Implants have no PDL.
+D: Gingival attachment to the abutment ;; Soft tissue seal, not osseointegration.
+PEARL: Implants lack a PDL → no proprioception, no mobility; ankylosed function.

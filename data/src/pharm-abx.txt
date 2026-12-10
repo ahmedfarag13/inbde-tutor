@@ -1,0 +1,90 @@
+### 01 | FK8 | OHM | 2 | application
+P: age=55 | sex=F | cc=Scaling and root planing | hx=Mechanical aortic valve replacement 4 years ago | meds=Warfarin, metoprolol | vitals=BP 124/78, HR 64 | find=Generalized moderate periodontitis; no drug allergies
+S: Which antibiotic prophylaxis regimen is appropriate?
+*A: Amoxicillin 2 g orally 30-60 minutes before the procedure ;; Prosthetic valve = highest-risk category under AHA guidelines; SRP manipulates gingival tissue.
+B: Clindamycin 600 mg 1 hour before ;; AHA (2021) no longer recommends clindamycin because of C. difficile risk.
+C: No prophylaxis is needed ;; Prosthetic valves require prophylaxis for gingival manipulation.
+D: Amoxicillin 500 mg three times daily for 7 days after ;; Prophylaxis is a single pre-procedure dose, not a course.
+PEARL: If the dose is missed, it can be given up to 2 h after the procedure.
+
+### 02 | FK8 | OHM | 2 | recall
+S: For an adult allergic to penicillin who requires infective endocarditis prophylaxis, which is an AHA-recommended oral alternative?
+A: Clindamycin 600 mg ;; Removed from the 2021 AHA recommendations.
+*B: Azithromycin 500 mg ;; Azithromycin or clarithromycin 500 mg, or doxycycline 100 mg, 30-60 min before.
+C: Metronidazole 500 mg ;; Poor coverage of viridans streptococci.
+D: Ciprofloxacin 500 mg ;; Not recommended for this purpose.
+PEARL: Cephalexin 2 g is acceptable if there is no history of anaphylaxis, angioedema or urticaria with penicillin.
+
+### 03 | FK8 | OHM | 2 | application
+S: Which cardiac condition does NOT require antibiotic prophylaxis before dental extraction under current AHA guidelines?
+A: Previous infective endocarditis ;; Requires prophylaxis.
+B: Prosthetic cardiac valve ;; Requires prophylaxis.
+*C: Mitral valve prolapse with regurgitation ;; Not in the highest-risk group; no prophylaxis recommended.
+D: Unrepaired cyanotic congenital heart disease ;; Requires prophylaxis.
+PEARL: Also not indicated: most joint replacements (ADA 2015), pacemakers, stents, CABG, rheumatic heart disease without valve replacement (in the US).
+
+### 04 | FK8 | OHM | 1 | recall
+S: Penicillins exert their bactericidal effect by:
+A: Inhibiting the 30S ribosomal subunit ;; Tetracyclines and aminoglycosides.
+*B: Inhibiting transpeptidation in cell wall peptidoglycan synthesis ;; They bind penicillin-binding proteins.
+C: Inhibiting DNA gyrase ;; Fluoroquinolones.
+D: Disrupting folate synthesis ;; Sulfonamides and trimethoprim.
+PEARL: β-lactamase-producing bacteria resist; add clavulanic acid (amoxicillin-clavulanate).
+
+### 05 | FK8 | OHM | 2 | application
+P: age=40 | sex=M | cc=Gum infection | hx=Drinks 3-4 beers nightly | meds=None | vitals=Temp 37.9 °C | find=Necrotizing gingivitis with fever and lymphadenopathy; antibiotic adjunct indicated
+S: If metronidazole is prescribed, what must this patient be warned about?
+A: Tooth discoloration ;; A tetracycline effect in children.
+*B: A disulfiram-like reaction (flushing, nausea, vomiting) with alcohol ;; Avoid alcohol during and for at least 3 days after metronidazole.
+C: Ototoxicity ;; Aminoglycosides.
+D: Photosensitivity ;; Mainly tetracyclines/doxycycline.
+PEARL: Metronidazole: anaerobes, NUG/NUP, combined with amoxicillin for Grade C periodontitis. Potentiates warfarin.
+
+### 06 | FK8 | OHM | 2 | recall
+S: Which antibiotic is most associated with Clostridioides difficile-associated colitis?
+A: Penicillin VK ;; Can cause it, but at lower risk.
+B: Metronidazole ;; Used to TREAT mild C. difficile in some settings.
+*C: Clindamycin ;; It has the strongest association; this is why the AHA dropped it from prophylaxis regimens.
+D: Doxycycline ;; Lower risk.
+PEARL: Watery diarrhea after antibiotics → stop the drug, test for C. difficile; oral vancomycin or fidaxomicin.
+
+### 07 | FK8 | DTP | 2 | application
+S: Tetracyclines should be avoided in children under 8 years of age primarily because they:
+A: Cause hearing loss ;; Aminoglycosides.
+*B: Chelate calcium and cause intrinsic tooth discoloration and enamel hypoplasia ;; Deposited in developing teeth and bone; gray-brown banding.
+C: Cause gray baby syndrome ;; Chloramphenicol.
+D: Cause tendon rupture ;; Fluoroquinolones.
+PEARL: Also avoid in pregnancy (2nd-3rd trimester). Don't take with dairy, antacids or iron (absorption ↓).
+
+### 08 | FK8 | DTP | 3 | application
+S: A patient on simvastatin is prescribed clarithromycin. Which risk increases?
+A: Hypoglycemia ;; Not the key interaction.
+*B: Myopathy/rhabdomyolysis from increased statin levels via CYP3A4 inhibition ;; Clarithromycin and erythromycin strongly inhibit CYP3A4. Azithromycin is the safer macrolide.
+C: Reduced antibiotic effect ;; Not the issue.
+D: Serotonin syndrome ;; Unrelated.
+PEARL: CYP3A4 inhibitors: macrolides (not azithro), azole antifungals, grapefruit juice, protease inhibitors.
+
+### 09 | FK8 | OHM | 2 | application
+P: age=70 | sex=F | cc=Sore mouth under denture | hx=Type 2 diabetes | meds=Metformin, atorvastatin | vitals=Normal | find=Diffuse erythema of the palatal mucosa matching the denture outline; wears dentures overnight
+S: Which management is most appropriate?
+A: Systemic amoxicillin for 7 days ;; This is a fungal condition; antibiotics can worsen it.
+*B: Topical antifungal (e.g., clotrimazole troches or nystatin), clean and soak the denture, and remove it at night ;; Treats denture stomatitis (Candida) and its reservoir on the denture.
+C: Topical corticosteroid alone ;; May worsen fungal infection.
+D: Excisional biopsy of the palate ;; Not indicated for this classic presentation.
+PEARL: Fluconazole is systemic and inhibits CYP2C9/3A4. Watch statins, warfarin and sulfonylureas.
+
+### 10 | FK7 | OHM | 1 | recall
+S: Which antiviral is used to treat recurrent herpes labialis when started at the prodromal stage?
+*A: Valacyclovir ;; 2 g twice in one day, started at the prodrome, shortens episodes. Acyclovir and famciclovir also work.
+B: Nystatin ;; Antifungal.
+C: Oseltamivir ;; Influenza.
+D: Amoxicillin ;; Antibacterial; no antiviral activity.
+PEARL: Prodrome (tingling/burning) = best window. Docosanol cream is a weaker OTC option.
+
+### 11 | FK8 | OHM | 2 | application
+S: Which statement about antibiotics for an odontogenic infection is correct?
+A: Antibiotics alone are sufficient for a localized dental abscess ;; Source control (drainage, RCT or extraction) is the definitive treatment.
+*B: Antibiotics are an adjunct when there are systemic signs or spreading infection; the source must be removed ;; ADA 2019: no antibiotics for localized pulpitis or apical periodontitis without systemic involvement.
+C: Antibiotics should be given for irreversible pulpitis pain ;; Not indicated. They don't relieve pulpitis pain.
+D: Broad-spectrum fluoroquinolones are first line ;; Penicillin VK or amoxicillin are first line.
+PEARL: Systemic signs = fever, malaise, lymphadenopathy, trismus, diffuse swelling.

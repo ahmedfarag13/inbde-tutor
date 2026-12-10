@@ -1,0 +1,74 @@
+### 01 | FK10 | DTP | 2 | terminology
+S: A mandibular arch with bilateral edentulous areas posterior to the remaining teeth is classified by Kennedy as:
+*A: Class I ;; Bilateral distal extension.
+B: Class II ;; Unilateral distal extension.
+C: Class III ;; Unilateral tooth-bounded space.
+D: Class IV ;; Single bilateral anterior space crossing the midline.
+PEARL: Applegate rules: classification follows extractions; the most posterior area determines class; Class IV has no modifications.
+
+### 02 | FK10 | DTP | 2 | application
+S: What is the primary purpose of a rest on an RPD?
+A: Retention against dislodging forces ;; Retentive clasp arms do that.
+*B: Vertical support, directing forces along the long axis of the abutment ;; Also prevents impingement and maintains occlusion.
+C: Bracing against lateral forces ;; Reciprocal arms and minor connectors.
+D: Esthetics ;; Not a function.
+PEARL: Occlusal rest seat: spoon-shaped, ~1.5 mm deep, angle with minor connector <90°.
+
+### 03 | FK10 | DTP | 2 | recall
+S: The preferred mandibular major connector when the floor of the mouth is shallow (less than ~7 mm from the gingival margin) is:
+A: Lingual bar ;; Requires ≥8 mm of vertical space.
+*B: Lingual plate ;; Also used with periodontally weak teeth or when anterior teeth may be added later.
+C: Palatal strap ;; Maxillary.
+D: Horseshoe connector ;; Maxillary with torus.
+PEARL: Lingual bar top must be ≥3-4 mm below gingival margins.
+
+### 04 | FK10 | DTP | 2 | application
+P: age=72 | sex=F | cc=Denture moves when talking | hx=Edentulous for 15 years | meds=Amlodipine | vitals=Normal | find=Mandibular complete denture lifts when the tongue moves; flanges overextended in the lingual area
+S: Which correction is most appropriate?
+*A: Reduce the overextended lingual flange (mylohyoid/genioglossus region) ;; Overextended flanges are displaced by muscle movement.
+B: Increase the vertical dimension ;; Not related.
+C: Add a palatal seal ;; Maxillary posterior palatal seal; not this problem.
+D: Use larger posterior teeth ;; Not the issue.
+PEARL: Mandibular denture stability relies on the buccal shelf (primary stress-bearing area).
+
+### 05 | FK10 | DTP | 2 | recall
+S: The primary stress-bearing area for a maxillary complete denture is the:
+A: Incisive papilla ;; Relief area.
+B: Midpalatal raphe ;; Relief area.
+*C: Residual alveolar ridge crest (and horizontal hard palate) ;; Maxillary primary support.
+D: Rugae ;; Secondary support.
+PEARL: Mandibular primary support = buccal shelf; relief areas include the mental foramen and crest of a knife-edge ridge.
+
+### 06 | FK10 | DTP | 3 | application
+P: age=68 | sex=M | cc=Clicking teeth and sore ridges with new dentures | hx=None | meds=None | vitals=Normal | find=Speech: "s" sounds whistle; interocclusal rest space 0 mm; lower face looks elongated
+S: The most likely error is:
+A: Insufficient vertical dimension of occlusion ;; Would show collapsed face, angular cheilitis, excessive freeway space.
+*B: Excessive vertical dimension of occlusion ;; No freeway space → teeth clicking, sore ridges, strained lips.
+C: Incorrect midline ;; Esthetic issue only.
+D: Underextended maxillary posterior palatal seal ;; Causes poor retention.
+PEARL: Normal freeway space ≈ 2-4 mm. "S" sounds test closest speaking space (~1 mm).
+
+### 07 | FK10 | DTP | 2 | application
+S: Which clasp is designed for distal extension RPDs to reduce torque on the abutment by disengaging when the base is loaded?
+A: Circumferential (Akers) clasp ;; Rigid, transmits torque.
+*B: RPI clasp (mesial rest, distal proximal plate, I-bar) ;; Stress-releasing design.
+C: Ring clasp ;; For tipped molars.
+D: Embrasure clasp ;; Bilateral clasping in Class II/III.
+PEARL: Mesial rest on distal extension abutments reduces torque.
+
+### 08 | FK10 | DTP | 2 | recall
+S: The guide plane on an abutment tooth for an RPD is prepared to:
+A: Increase retention by creating an undercut ;; Retention comes from undercuts below the height of contour.
+*B: Provide a single path of insertion and removal ;; Parallel surfaces also help stability and reduce food trapping.
+C: Hold the occlusal rest ;; Separate rest seat.
+D: Improve esthetics ;; Not its purpose.
+PEARL: Surveying identifies height of contour, undercuts, and path of insertion.
+
+### 09 | FK10 | DTP | 2 | application
+P: age=74 | sex=F | cc=Red, sore corners of mouth | hx=Wears dentures for 20 years | meds=None | vitals=Normal | find=Bilateral fissured commissures; collapsed lower third of face; worn denture teeth
+S: Which factor most likely contributes, and what is the treatment?
+*A: Reduced vertical dimension of occlusion with Candida/Staph infection; antifungal-antibacterial treatment and new dentures restoring VDO ;; Angular cheilitis from saliva pooling in deep folds.
+B: Excessive vertical dimension; reduce VDO ;; Opposite.
+C: Herpes labialis; valacyclovir ;; Different presentation.
+D: Allergy to denture acrylic; replace with metal base ;; Rare.
+PEARL: Nutritional deficiencies (B vitamins, iron) also cause angular cheilitis.

@@ -1,0 +1,89 @@
+### 01 | FK6 | DTP | 2 | recall
+S: The most common intraoral site of oral squamous cell carcinoma in the United States is the:
+A: Hard palate ;; Uncommon site.
+B: Buccal mucosa ;; Common in South Asia (betel quid), not the US.
+C: Gingiva ;; Less common; may mimic periodontal disease.
+*D: Posterolateral border of the tongue ;; Followed by floor of mouth. The lower lip vermilion is the most common overall site if lip is counted (sun exposure).
+PEARL: High-risk "U": lateral/ventral tongue + floor of mouth + soft palate/tonsillar pillars.
+
+### 02 | FK6 | DTP | 2 | terminology
+S: Of the following lesions, which carries the HIGHEST risk of containing dysplasia or carcinoma at biopsy?
+A: Homogeneous leukoplakia ;; Lower risk than red lesions.
+*B: Erythroplakia ;; ~90% show severe dysplasia, carcinoma in situ, or invasive SCC at biopsy.
+C: Frictional keratosis ;; Reactive; not premalignant.
+D: Leukoedema ;; Normal variant; disappears when stretched.
+PEARL: Red is riskier than white. Speckled leukoplakia (erythroleukoplakia) also carries high risk.
+
+### 03 | FK6 | DTP | 2 | terminology
+S: In the TNM staging of oral cancer, what does the "N" describe?
+A: Necrosis within the primary tumor ;; Not part of TNM.
+B: Distant metastasis ;; That is "M".
+*C: Regional lymph node involvement ;; N describes number, size, laterality of cervical nodes (and extranodal extension).
+D: Nerve invasion ;; Perineural invasion is a histologic feature, not the N category.
+PEARL: T = primary tumor size/depth of invasion; N = nodes (neck); M = distant metastasis (lungs most common).
+
+### 04 | FK6 | DTP | 3 | application
+P: age=64 | sex=M | cc=Sore spot on tongue for 2 months | hx=Smokes 1 pack/day for 40 years; drinks daily | meds=Lisinopril | vitals=BP 138/86 | find=1.8 cm indurated ulcer with rolled borders on the left lateral tongue; firm, fixed 2 cm left submandibular lymph node
+S: What is the most appropriate next step?
+A: Prescribe a topical steroid and re-evaluate in 6 months ;; Delays diagnosis of a likely carcinoma.
+B: Brush cytology only and reassure if negative ;; Insufficient for a clinically suspicious lesion.
+C: Prescribe antibiotics for a lymph node infection ;; The node is fixed and firm, suggesting metastasis.
+*D: Incisional biopsy of the ulcer and urgent referral ;; Any suspicious lesion should be biopsied; induration, rolled borders and a fixed node strongly suggest SCC.
+PEARL: Any ulcer persisting >2 weeks after removing irritants needs a biopsy.
+
+### 05 | FK6 | DTP | 2 | application
+S: Which statement correctly distinguishes a mucocele from a ranula?
+A: Both are true epithelium-lined cysts ;; Both are usually pseudocysts (no epithelial lining).
+*B: A mucocele most often occurs on the lower lip; a ranula is a mucus extravasation in the floor of the mouth, usually from the sublingual gland ;; Lower lip = minor salivary glands; floor of mouth = sublingual gland.
+C: A ranula most often occurs on the upper lip ;; Upper lip swellings in adults suggest a salivary gland tumor.
+D: Mucoceles arise from the parotid duct ;; Minor salivary glands.
+PEARL: A "plunging" ranula herniates through the mylohyoid into the neck. Treat by removing the sublingual gland.
+
+### 06 | FK6 | DTP | 2 | terminology
+S: A white plaque that can be wiped off, leaving a raw red surface, is characteristic of:
+A: Hyperplastic (chronic) candidiasis ;; Does NOT wipe off; may mimic leukoplakia.
+B: Erythematous (atrophic) candidiasis ;; Red, not white plaques.
+*C: Pseudomembranous candidiasis (thrush) ;; Curdled-milk plaques of fungal hyphae, desquamated cells and debris; they wipe off.
+D: Angular cheilitis ;; Fissures at the commissures.
+PEARL: Candidiasis types: pseudomembranous (wipes off), erythematous, hyperplastic (does not wipe off), median rhomboid glossitis, angular cheilitis, denture stomatitis.
+
+### 07 | FK6 | DTP | 2 | recall
+S: Median rhomboid glossitis is best described as:
+A: A developmental anomaly of the tuberculum impar ;; This was the old theory; now considered fungal.
+B: A precancerous lesion of the tongue ;; Not premalignant.
+*C: A form of erythematous candidiasis on the midline dorsum of the tongue, anterior to the circumvallate papillae ;; Depapillated rhomboid red area; may be accompanied by a "kissing" lesion on the palate.
+D: A manifestation of syphilis ;; Not the explanation.
+PEARL: Responds to antifungals.
+
+### 08 | FK6 | DTP | 2 | application
+P: age=48 | sex=F | cc=Lacy white lines on cheeks | hx=Healthy | meds=None | vitals=Normal | find=Bilateral, symmetric white striae on the buccal mucosa (Wickham striae); asymptomatic
+S: What is the most likely diagnosis and management?
+A: Leukoplakia; excision ;; Leukoplakia is a diagnosis of exclusion, not lacy striae.
+B: Pseudomembranous candidiasis; nystatin ;; Wipes off; not lacy.
+C: Pemphigus vulgaris; systemic steroids ;; Erosions and positive Nikolsky sign.
+*D: Reticular lichen planus; no treatment needed if asymptomatic, with periodic monitoring ;; Erosive/symptomatic forms need topical corticosteroids. Small risk of malignant transformation (debated).
+PEARL: Lichenoid reactions can mimic LP: drugs (NSAIDs, ACE inhibitors) and amalgam contact.
+
+### 09 | FK6 | DTP | 2 | recall
+S: Which lesion is a normal variant that appears as a filmy gray-white surface of the buccal mucosa and disappears when the cheek is stretched?
+*A: Leukoedema ;; Common, especially in darker-pigmented individuals; no treatment.
+B: White sponge nevus ;; Hereditary, thick white folded mucosa that doesn't disappear.
+C: Linea alba ;; White line along the occlusal plane.
+D: Hairy leukoplakia ;; Lateral tongue.
+PEARL: Leukoedema disappears with stretching; this is the diagnostic test.
+
+### 10 | FK6 | DTP | 3 | application
+S: Which factor is the strongest risk factor for oropharyngeal (tonsil and base of tongue) SCC in younger, nonsmoking patients?
+A: Candida infection ;; Not a major risk factor.
+B: Poor oral hygiene ;; Weak association.
+*C: High-risk HPV (especially HPV-16) ;; HPV-positive oropharyngeal SCC has a better prognosis; p16 positivity is a surrogate marker.
+D: Hepatitis C ;; Associated with lichen planus, not oropharyngeal SCC.
+PEARL: Oral cavity SCC = tobacco/alcohol; oropharynx SCC = increasingly HPV.
+
+### 11 | FK6 | DTP | 2 | terminology
+S: "Leukoplakia" is best defined as:
+A: A white lesion with confirmed dysplasia ;; Dysplasia is a histologic finding, not the definition.
+B: Any white lesion of the oral mucosa ;; Too broad.
+*C: A white plaque of questionable risk, after excluding other known diseases that carry no increased cancer risk ;; Clinical term only; a biopsy is required.
+D: A white lesion caused by Candida ;; That is candidiasis.
+PEARL: Proliferative verrucous leukoplakia: multifocal, older women, very high malignant transformation risk.

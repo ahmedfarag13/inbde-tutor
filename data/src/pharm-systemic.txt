@@ -1,0 +1,82 @@
+### 01 | FK8 | DTP | 2 | application
+P: age=68 | sex=M | cc=Needs two extractions | hx=Atrial fibrillation | meds=Warfarin 5 mg daily | vitals=BP 128/80, HR 76 irregular | find=INR measured this morning: 2.6
+S: What is the most appropriate approach?
+A: Stop warfarin 5 days before and bridge with heparin ;; Unnecessary for simple extractions; raises thromboembolic risk.
+*B: Proceed with extractions and use local hemostatic measures (sutures, oxidized cellulose, tranexamic acid rinse) ;; An INR of 2-3.5 is acceptable for most outpatient extractions.
+C: Postpone until INR is below 1.5 ;; Would require stopping anticoagulation without need.
+D: Give vitamin K before the procedure ;; Reverses anticoagulation and increases stroke risk.
+PEARL: Check INR within 24 h (72 h if stable). Do not stop warfarin without the physician.
+
+### 02 | FK8 | DTP | 2 | application
+S: A patient taking apixaban twice daily needs a single extraction. What is the typical recommendation?
+*A: Usually continue apixaban (or schedule the procedure late after the last dose) and use local hemostasis ;; For low bleeding-risk dental procedures, DOACs are generally continued; consult the physician for higher-risk surgery.
+B: Measure INR to adjust dose ;; INR doesn't reflect DOAC activity.
+C: Stop apixaban for 2 weeks ;; Excessive; raises stroke risk.
+D: Switch to warfarin first ;; Unnecessary.
+PEARL: DOACs: apixaban, rivaroxaban, edoxaban (factor Xa), dabigatran (thrombin). No routine lab monitoring.
+
+### 03 | FK6 | DTP | 2 | application
+P: age=66 | sex=F | cc=Painful exposed bone after extraction 10 weeks ago | hx=Breast cancer with bone metastases | meds=Zoledronic acid IV monthly for 2 years | vitals=Normal | find=Exposed necrotic bone in the mandibular socket; no history of jaw radiation
+S: Which diagnosis fits best?
+A: Osteoradionecrosis ;; Requires prior radiation to the jaws.
+*B: Medication-related osteonecrosis of the jaw (MRONJ) ;; Exposed bone >8 weeks, current/prior antiresorptive therapy, no jaw radiation. IV high-dose bisphosphonates carry the highest risk.
+C: Alveolar osteitis ;; Resolves within days to 2 weeks; not exposed necrotic bone for 10 weeks.
+D: Acute osteomyelitis ;; Usually with fever and suppuration; MRONJ criteria are met here.
+PEARL: Before starting antiresorptives: complete extractions and dental treatment first. Denosumab carries a similar risk.
+
+### 04 | FK8 | OHM | 1 | recall
+S: Which drug is NOT commonly associated with drug-induced gingival overgrowth?
+A: Phenytoin ;; Classic cause.
+B: Cyclosporine ;; Classic cause.
+C: Nifedipine ;; Calcium channel blockers (also amlodipine) cause it.
+*D: Metformin ;; Not associated with gingival overgrowth.
+PEARL: Plaque control reduces severity. Consider an alternative drug (e.g., tacrolimus instead of cyclosporine) through the physician.
+
+### 05 | FK8 | DTP | 2 | application
+S: A patient taking a nonselective β-blocker (propranolol) receives several cartridges of local anesthetic with epinephrine. What reaction is a concern?
+A: Severe hypotension and tachycardia ;; The opposite occurs.
+*B: Hypertension with reflex bradycardia ;; With β2 vasodilation blocked, epinephrine's α1 effect goes unopposed. Limit to ~2 cartridges of 1:100,000 and monitor BP.
+C: Methemoglobinemia ;; Prilocaine/articaine.
+D: Serotonin syndrome ;; Unrelated.
+PEARL: Cardioselective β1 blockers (metoprolol, atenolol) pose less risk.
+
+### 06 | FK8 | DTP | 2 | calculation
+S: What is the "cardiac dose" limit of epinephrine for a patient with significant cardiovascular disease, and how many 1:100,000 cartridges is that?
+A: 0.2 mg; about 11 cartridges ;; That is the healthy-adult maximum.
+*B: 0.04 mg; about 2 cartridges ;; 1:100,000 = 0.01 mg/mL × 1.8 mL = 0.018 mg per cartridge; 0.04 ÷ 0.018 ≈ 2.2 cartridges.
+C: 0.4 mg; about 22 cartridges ;; Far above any dental limit.
+D: 0.004 mg; less than one cartridge ;; Too restrictive.
+PEARL: 1:100,000 = 10 µg/mL; 1:200,000 = 5 µg/mL; 1:50,000 = 20 µg/mL.
+
+### 07 | FK8 | DTP | 2 | recall
+S: Which drug class is most commonly responsible for xerostomia?
+*A: Anticholinergics (and drugs with anticholinergic effects such as TCAs and first-generation antihistamines) ;; They block muscarinic receptors on salivary glands.
+B: Cholinergic agonists such as pilocarpine ;; These increase salivation and are used to treat xerostomia.
+C: Penicillins ;; Not associated.
+D: Proton pump inhibitors ;; Minor effect at most.
+PEARL: Xerostomia → root caries, candidiasis, poor denture retention. Manage with fluoride, saliva substitutes, pilocarpine/cevimeline.
+
+### 08 | FK8 | DTP | 3 | application
+P: age=62 | sex=M | cc=Routine fillings | hx=Depression | meds=Amitriptyline 75 mg nightly | vitals=BP 130/82, HR 80 | find=Two Class II restorations needed
+S: What precaution applies to the local anesthetic?
+A: Avoid all local anesthetics ;; Not necessary.
+*B: Limit epinephrine (e.g., to about 0.04-0.05 mg) and avoid levonordefrin ;; TCAs block norepinephrine reuptake and potentiate the pressor effect of vasoconstrictors.
+C: Use only ester anesthetics ;; Irrelevant to the interaction.
+D: Double the epinephrine dose to overcome anticholinergic effects ;; Dangerous.
+PEARL: Vasoconstrictor interactions: TCAs, nonselective β-blockers, cocaine (no epi within 24 h), COMT inhibitors.
+
+### 09 | FK8 | DTP | 2 | application
+S: A patient has taken prednisone 20 mg daily for 6 months. Which concern applies to stressful dental surgery?
+A: Hypoglycemia ;; Steroids raise glucose.
+*B: Possible adrenal insufficiency (adrenal crisis) under severe stress ;; Exogenous steroids suppress the HPA axis. Most routine dentistry needs no supplementation, but major surgery may require physician-guided stress dosing.
+C: Hyperkalemia ;; Not typical.
+D: Increased bleeding from platelet inhibition ;; Steroids don't inhibit platelets.
+PEARL: Adrenal crisis: hypotension, weakness, confusion, abdominal pain → 100 mg IV hydrocortisone, call EMS.
+
+### 10 | FK8 | DTP | 2 | recall
+S: Daily low-dose aspirin affects bleeding by:
+A: Reversibly inhibiting thrombin ;; That describes dabigatran.
+*B: Irreversibly acetylating platelet COX-1 for the life of the platelet (~7-10 days) ;; Reduces thromboxane A2. For most dental surgery, continue aspirin and use local hemostasis.
+C: Depleting vitamin K factors ;; That is warfarin.
+D: Lowering platelet count ;; It inhibits function, not number.
+PEARL: Clopidogrel (P2Y12 inhibitor) is also irreversible. Never stop dual antiplatelet therapy after a stent without the cardiologist.

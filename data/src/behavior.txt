@@ -1,0 +1,65 @@
+### 01 | FK2 | PP | 2 | application
+P: age=34 | sex=F | cc=Hasn't seen a dentist in 10 years | hx=Severe dental fear after a painful childhood experience | meds=None | vitals=HR 104 | find=Trembling; asks to stop before the exam begins
+S: Which first approach is most appropriate?
+*A: Build rapport, ask about her fears, give her control with a stop signal, and use tell-show-do or graded exposure ;; Cognitive-behavioral strategies reduce anxiety and build trust.
+B: Proceed quickly to minimize time in the chair ;; Ignores fear and may worsen it.
+C: Refer for general anesthesia for all future care ;; Not first line.
+D: Tell her that fear is irrational ;; Dismissive.
+PEARL: Systematic desensitization: hierarchy of fear-provoking steps paired with relaxation.
+
+### 02 | FK2 | PP | 2 | recall
+S: Which communication technique best checks that a patient understood post-operative instructions?
+A: Asking "Do you have any questions?" ;; Patients often say no.
+*B: Teach-back: asking the patient to explain the instructions in their own words ;; Improves health literacy outcomes.
+C: Giving more written material ;; Helpful, but doesn't confirm understanding.
+D: Speaking louder ;; Not effective.
+PEARL: Use plain language; avoid jargon.
+
+### 03 | FK2 | PP | 2 | application
+S: The stage of change in which a smoker says, "I'm planning to quit in the next month and bought nicotine patches," is:
+A: Precontemplation ;; No intention to change in the next 6 months.
+B: Contemplation ;; Considering change within 6 months.
+*C: Preparation ;; Intends to act within 30 days and has taken steps.
+D: Maintenance ;; Changed behavior for more than 6 months.
+PEARL: 5 A's: Ask, Advise, Assess, Assist, Arrange. Brief advice works.
+
+### 04 | FK2 | PP | 2 | recall
+S: Which statement describes motivational interviewing?
+A: The clinician tells the patient firmly what to do ;; Directive advice, not MI.
+*B: A collaborative, patient-centered style that elicits the patient's own reasons for change, using open questions, affirmations, reflections and summaries (OARS) ;; Resolves ambivalence.
+C: Using fear of disease to force change ;; Ineffective long term.
+D: A technique to sedate anxious patients ;; Not related.
+PEARL: Roll with resistance; avoid arguing.
+
+### 05 | FK2 | PP | 2 | application
+P: age=72 | sex=M | cc=Routine | hx=Mild hearing loss | meds=None | vitals=Normal | find=Has difficulty following instructions
+S: The best communication strategy is:
+A: Shout loudly ;; Distorts speech.
+*B: Face the patient, reduce background noise, lower the mask when safe, speak slowly and clearly, and provide written instructions ;; Lip reading and visual cues help.
+C: Speak to his caregiver only ;; Disrespectful if he can participate.
+D: Use more technical terms ;; Worsens understanding.
+PEARL: Ask about preferred communication methods.
+
+### 06 | FK2 | PP | 2 | terminology
+S: A patient's anxiety about a procedure is reduced by repeated exposure to the dental environment without negative events. This is an example of:
+A: Positive reinforcement ;; Rewarding a behavior.
+*B: Extinction/desensitization via repeated non-aversive exposure (classical conditioning) ;; The learned fear response weakens.
+C: Negative punishment ;; Removing a pleasant stimulus.
+D: Modeling ;; Learning by observing others.
+PEARL: Modeling: a child watching a calm sibling being treated.
+
+### 07 | FK2 | PP | 2 | application
+S: Which statement shows empathic communication with a patient upset about a treatment cost?
+A: "That's just what it costs." ;; Dismissive.
+*B: "It sounds like the cost is a real worry for you. Let's look at options together." ;; Reflective listening plus collaboration.
+C: "Most people pay it without complaining." ;; Judgmental.
+D: "You should have come in earlier." ;; Blaming.
+PEARL: Offer phased treatment and alternatives; document informed refusal if declined.
+
+### 08 | FK2 | PP | 2 | recall
+S: Which factor is most consistently associated with patient adherence to recommendations?
+A: The clinician's age ;; Not significant.
+*B: A trusting clinician-patient relationship with clear communication and shared decision-making ;; Strongest modifiable factor.
+C: The length of the waiting room time ;; Minor.
+D: The color of the office ;; Not relevant.
+PEARL: Simplify regimens; check barriers (cost, access, health literacy).

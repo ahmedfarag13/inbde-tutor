@@ -1,0 +1,83 @@
+### 01 | FK9 | DTP | 2 | application
+P: age=28 | sex=F | cc=Severe throbbing pain 3 days after extraction | hx=Smoker; on oral contraceptives | meds=Ibuprofen | vitals=Temp 37.0 °C | find=#17 socket empty with exposed bone and foul odor; no swelling; pain radiates to the ear
+S: What is the most likely diagnosis and management?
+A: Osteomyelitis; IV antibiotics ;; Would have fever, suppuration and sequestra.
+*B: Alveolar osteitis (dry socket); irrigate gently and place a medicated dressing, analgesics ;; Clot loss at 2-4 days; smoking and OCPs increase risk.
+C: Retained root tip; surgical removal ;; Not suggested by findings.
+D: Postoperative infection; incision and drainage ;; No swelling or pus.
+PEARL: Do NOT curette the socket aggressively. Risk factors: mandibular third molars, smoking, OCPs, traumatic extraction.
+
+### 02 | FK9 | DTP | 2 | recall
+S: Which space infection from a mandibular second or third molar can spread bilaterally, elevate the tongue and threaten the airway?
+A: Buccal space infection ;; Cheek swelling; not airway threatening.
+B: Canine space infection ;; From maxillary canine; can spread to the cavernous sinus.
+*C: Ludwig angina (bilateral submandibular, sublingual and submental spaces) ;; Medical emergency: secure airway, IV antibiotics, surgical drainage.
+D: Masticator space infection ;; Trismus; usually unilateral.
+PEARL: Mandibular molar roots below the mylohyoid line → submandibular space.
+
+### 03 | FK9 | DTP | 2 | application
+S: Which incision and flap principle ensures adequate blood supply?
+*A: The base of the flap should be wider than the free margin ;; Converging flaps lose perfusion.
+B: Incisions should be placed over bony defects ;; Incisions should rest on sound bone.
+C: Flaps should be as small as possible ;; Adequate access is preferable; larger flaps heal as well.
+D: Vertical releases should cross bony prominences ;; Avoid.
+PEARL: Full-thickness mucoperiosteal flaps; avoid releasing incisions over the mental nerve.
+
+### 04 | FK9 | DTP | 3 | application
+P: age=45 | sex=M | cc=Removal of #3 | hx=Healthy | meds=None | vitals=Normal | find=Root tips close to the sinus floor; after extraction, a 3-mm oroantral communication is detected (positive nose-blowing test)
+S: What is the best management?
+A: Primary closure with a buccal advancement flap for this size ;; Usually reserved for >5 mm or persistent openings.
+*B: Promote clot formation (collagen sponge, figure-eight suture) and give sinus precautions, decongestants and antibiotics as indicated ;; Communications <2-5 mm usually close spontaneously.
+C: Immediately perform a Caldwell-Luc procedure ;; Excessive.
+D: Leave it open and have the patient blow their nose frequently ;; Contraindicated.
+PEARL: Sinus precautions: no nose blowing, sneeze with mouth open, no straws or smoking.
+
+### 05 | FK9 | DTP | 2 | recall
+S: The most common site of mandibular fracture is the:
+A: Coronoid process ;; Rare.
+*B: Condyle (subcondylar region) ;; Followed by angle and body; patterns vary with mechanism (assault → angle).
+C: Ramus ;; Uncommon.
+D: Symphysis ;; Less common.
+PEARL: Unilateral condylar fracture → mandible deviates toward the fractured side on opening.
+
+### 06 | FK9 | DTP | 2 | application
+S: Which elevator is used to luxate teeth by placing it in the PDL space and rotating it, using adjacent bone as a fulcrum?
+A: Cryer elevator ;; Triangular, for root tips in an empty adjacent socket.
+B: Periosteal elevator ;; Reflects flaps.
+*C: Straight elevator ;; Most common; wedge and wheel-and-axle principles. Never use an adjacent tooth as the fulcrum.
+D: Root tip pick ;; Small fragments.
+PEARL: Forceps: #150 maxillary universal; #151 mandibular universal; #23 cowhorn mandibular molars.
+
+### 07 | FK9 | DTP | 2 | recall
+S: The Pell and Gregory classification of impacted mandibular third molars describes:
+A: Angulation (mesioangular, vertical, distoangular) ;; That is Winter's classification.
+*B: Relationship to the ramus (Class 1-3) and depth relative to the occlusal plane (Position A-C) ;; Predicts surgical difficulty.
+C: Root morphology only ;; Not this classification.
+D: Pericoronitis severity ;; No.
+PEARL: Mesioangular = easiest; distoangular = most difficult for mandibular third molars.
+
+### 08 | FK9 | DTP | 2 | application
+P: age=23 | sex=M | cc=Lower lip numbness after wisdom tooth removal | hx=Healthy | meds=None | vitals=Normal | find=Paresthesia of the left lower lip and chin 1 day after removal of deeply impacted #17
+S: Which nerve was most likely injured and what is the prognosis?
+*A: Inferior alveolar nerve; most cases resolve over weeks to months; document, map the area and refer if no improvement ;; Most paresthesias are temporary.
+B: Lingual nerve; permanent ;; Lingual nerve affects the tongue.
+C: Facial nerve; permanent ;; Facial nerve is motor; lip movement, not sensation.
+D: Long buccal nerve; no follow-up needed ;; Affects buccal gingiva of molars.
+PEARL: Lingual nerve injury → numbness/taste change on the anterior two-thirds of the tongue.
+
+### 09 | FK9 | DTP | 2 | recall
+S: Which suture material is absorbable?
+A: Silk ;; Nonabsorbable; wicks bacteria.
+B: Nylon ;; Nonabsorbable monofilament.
+*C: Chromic gut ;; Absorbed in ~7-10 days.
+D: Polypropylene ;; Nonabsorbable.
+PEARL: Remove nonabsorbable sutures in 5-7 days intraorally.
+
+### 10 | FK9 | DTP | 2 | application
+P: age=70 | sex=M | cc=Needs extractions before radiation therapy | hx=Base-of-tongue cancer; planned 66 Gy | meds=None | vitals=Normal | find=Several nonrestorable teeth in the radiation field
+S: When should the extractions be completed?
+A: After radiation ends ;; Extractions in irradiated bone risk osteoradionecrosis.
+*B: At least about 2 weeks before radiation begins ;; Allows initial healing; reduces osteoradionecrosis risk.
+C: Same day radiation starts ;; Too late.
+D: Extractions are never needed ;; Nonrestorable teeth in the field should be removed.
+PEARL: Lifelong daily fluoride trays after head and neck radiation; HBO may be considered for surgery in irradiated bone.

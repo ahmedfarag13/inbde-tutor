@@ -30,7 +30,7 @@ async function ensureSchema() {
         created_at timestamptz not null default now()
       )`;
       await s`create table if not exists tutor_state (
-        user_id text primary key references tutor_users(id) on delete cascade,
+        user_id text primary key,
         data jsonb not null,
         updated_at timestamptz not null default now()
       )`;
@@ -45,6 +45,9 @@ async function ensureSchema() {
 }
 
 export const storageBackend = () => (PG_URL ? "postgres" : "blob");
+
+// If the app ran on Blob before Postgres was connected, copy records over lazily the first time they are read.
+const HAS_BLOB = !!process.env.BLOB_READ_WRITE_TOKEN;
 
 export type UserRow = { id: string; email: string; password_hash: string; name: string };
 
@@ -77,7 +80,12 @@ export async function findUserByEmail(email: string): Promise<UserRow | null> {
   if (PG_URL) {
     await ensureSchema();
     const rows = await sql()<UserRow[]>`select id, email, password_hash, name from tutor_users where email = ${email.toLowerCase()}`;
-    return rows[0] ?? null;
+    if (rows[0]) return rows[0];
+    if (!HAS_BLOB) return null;
+    const old = await blobGetJson<UserRow>(`users/${emailKey(email)}.json`).catch(() => null);
+    if (!old) return null;
+    await sql()`insert into tutor_users (id, email, password_hash, name) values (${old.id}, ${old.email.toLowerCase()}, ${old.password_hash}, ${old.name}) on conflict do nothing`;
+    return old;
   }
   return blobGetJson<UserRow>(`users/${emailKey(email)}.json`);
 }
@@ -95,7 +103,10 @@ export async function countUsers(): Promise<number> {
   if (PG_URL) {
     await ensureSchema();
     const r = await sql()<{ n: number }[]>`select count(*)::int as n from tutor_users`;
-    return r[0]?.n ?? 0;
+    const n = r[0]?.n ?? 0;
+    if (n > 0 || !HAS_BLOB) return n;
+    const meta = await blobGetJson<{ n: number }>(`meta/users.json`).catch(() => null);
+    return meta?.n ?? 0;
   }
   const meta = await blobGetJson<{ n: number }>(`meta/users.json`);
   return meta?.n ?? 0;
@@ -111,7 +122,11 @@ export async function loadStateRaw<T>(userId: string): Promise<T | null> {
   if (PG_URL) {
     await ensureSchema();
     const rows = await sql()<{ data: T }[]>`select data from tutor_state where user_id = ${userId}`;
-    return rows[0]?.data ?? null;
+    if (rows[0]) return rows[0].data;
+    if (!HAS_BLOB) return null;
+    const old = await blobGetJson<T>(`state/${userId}.json`).catch(() => null);
+    if (old) await saveStateRaw(userId, old);
+    return old;
   }
   return blobGetJson<T>(`state/${userId}.json`);
 }
@@ -130,7 +145,11 @@ export async function kvGet<T>(key: string): Promise<T | null> {
   if (PG_URL) {
     await ensureSchema();
     const rows = await sql()<{ value: T }[]>`select value from tutor_kv where key = ${key}`;
-    return rows[0]?.value ?? null;
+    if (rows[0]) return rows[0].value;
+    if (!HAS_BLOB) return null;
+    const old = await blobGetJson<T>(`kv/${key}.json`).catch(() => null);
+    if (old) await kvSet(key, old);
+    return old;
   }
   return blobGetJson<T>(`kv/${key}.json`);
 }

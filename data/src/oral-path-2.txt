@@ -1,0 +1,83 @@
+### 01 | FK6 | DTP | 2 | application
+P: age=17 | sex=M | cc=Swelling of jaw | hx=Healthy | meds=None | vitals=Normal | find=Well-defined unilocular radiolucency surrounding the crown of an unerupted mandibular third molar, attached at the CEJ
+S: The most likely diagnosis is:
+A: Radicular cyst ;; Associated with the apex of a nonvital tooth.
+B: Lateral periodontal cyst ;; Lateral root surface of mandibular premolar/canine region.
+*C: Dentigerous cyst ;; Pericoronal radiolucency attached at the CEJ of an unerupted tooth (most often a mandibular third molar).
+D: Traumatic bone cyst ;; Scalloping between roots; empty cavity.
+PEARL: Ameloblastoma or OKC can arise in this location; biopsy all enucleated tissue.
+
+### 02 | FK6 | DTP | 2 | recall
+S: The most common odontogenic cyst is the:
+*A: Periapical (radicular) cyst ;; Inflammatory, arising from rests of Malassez at the apex of a nonvital tooth.
+B: Dentigerous cyst ;; Most common developmental odontogenic cyst.
+C: Odontogenic keratocyst ;; Less common; aggressive behavior.
+D: Glandular odontogenic cyst ;; Rare.
+PEARL: Rests: Malassez (radicular cyst), Serres (lateral periodontal cyst, gingival cyst, OKC), reduced enamel epithelium (dentigerous cyst).
+
+### 03 | FK6 | DTP | 3 | application
+P: age=33 | sex=M | cc=Painless swelling posterior mandible | hx=Healthy | meds=None | vitals=Normal | find=Multilocular "soap bubble" radiolucency in the ramus with root resorption of the second molar and cortical expansion
+S: The most likely diagnosis is:
+A: Central giant cell granuloma ;; Usually anterior mandible in patients under 30.
+B: Odontoma ;; Radiopaque with tooth-like structures.
+C: Stafne bone defect ;; Below the mandibular canal, no expansion.
+*D: Ameloblastoma ;; Most common clinically significant odontogenic tumor; multilocular, expansile, root resorption, posterior mandible.
+PEARL: Ameloblastoma needs resection with margins; simple curettage → high recurrence.
+
+### 04 | FK6 | DTP | 2 | recall
+S: The most common odontogenic tumor is the:
+A: Ameloblastoma ;; Most common clinically significant, but not overall.
+*B: Odontoma ;; A hamartoma; compound (anterior maxilla, tooth-like) or complex (posterior mandible, amorphous mass).
+C: Calcifying epithelial odontogenic tumor ;; Rare; Liesegang rings and amyloid.
+D: Adenomatoid odontogenic tumor ;; "Two-thirds tumor", anterior maxilla, often around a canine.
+PEARL: Odontoma often blocks eruption of a permanent tooth.
+
+### 05 | FK6 | DTP | 2 | application
+S: Which radiolucent lesion is classically found in the mandible below the inferior alveolar canal near the angle, and represents salivary gland tissue in a bony concavity?
+A: Simple bone cyst ;; Above the canal; scalloping between roots.
+*B: Stafne (static) bone defect ;; Lingual cortical depression containing submandibular gland; no treatment.
+C: Odontogenic keratocyst ;; Above the canal; tooth-bearing area.
+D: Periapical cyst ;; Associated with a tooth apex.
+PEARL: Lesions below the canal are rarely odontogenic.
+
+### 06 | FK6 | DTP | 2 | application
+P: age=40 | sex=F | cc=Routine radiograph finding | hx=Healthy, Black female | meds=None | vitals=Normal | find=Multiple periapical radiolucencies and mixed radiolucent-radiopaque lesions at the apices of mandibular incisors; all teeth vital
+S: What is the most appropriate management?
+A: Root canal therapy for the involved incisors ;; The teeth are vital; this is not endodontic disease.
+B: Biopsy and resection ;; Unnecessary for this characteristic lesion.
+*C: Periodic radiographic observation; no treatment ;; Periapical cemento-osseous dysplasia; teeth remain vital.
+D: Extraction of the incisors ;; Unnecessary and harmful.
+PEARL: Always test vitality before treating periapical radiolucencies. Florid COD: multiple quadrants; avoid surgery (infection risk).
+
+### 07 | FK6 | DTP | 3 | application
+S: A "ground-glass" radiographic appearance with poorly defined borders blending into normal bone in a teenager with painless unilateral maxillary expansion suggests:
+*A: Fibrous dysplasia ;; GNAS mutation; ground-glass/orange-peel pattern, blends into normal bone; usually stabilizes after puberty.
+B: Ossifying fibroma ;; Well-circumscribed and can be enucleated.
+C: Paget disease of bone ;; Older adults; cotton-wool; elevated ALP.
+D: Osteosarcoma ;; Sunburst pattern, symmetric PDL widening; painful.
+PEARL: McCune-Albright = polyostotic FD + café-au-lait spots ("coast of Maine") + endocrine (precocious puberty).
+
+### 08 | FK6 | DTP | 2 | recall
+S: Which lesion classically appears as a bluish, fluctuant, dome-shaped swelling on the lower lip after a lip-biting injury?
+A: Hemangioma ;; Blanches on pressure (diascopy).
+B: Fibroma ;; Firm, pink, not fluctuant or blue.
+C: Pleomorphic adenoma ;; Firm; more often on the palate or upper lip.
+*D: Mucocele (mucus extravasation phenomenon) ;; Trauma severs a minor salivary duct; excise with the feeding gland.
+PEARL: Upper lip swelling in adults → think salivary gland tumor (canalicular adenoma) rather than mucocele.
+
+### 09 | FK6 | DTP | 2 | recall
+S: The most common benign salivary gland tumor, typically a slow-growing painless mass in the parotid gland or palate, is the:
+A: Warthin tumor ;; Second most common, parotid only, smokers, bilateral.
+*B: Pleomorphic adenoma ;; Mixed epithelial and mesenchymal elements; can undergo malignant transformation if left untreated.
+C: Mucoepidermoid carcinoma ;; Most common malignant salivary tumor.
+D: Adenoid cystic carcinoma ;; Malignant; perineural invasion; "Swiss cheese" pattern.
+PEARL: The smaller the gland, the more likely a tumor is malignant.
+
+### 10 | FK6 | DTP | 2 | application
+P: age=12 | sex=F | cc=Red lump on gingiva bleeds easily | hx=Healthy | meds=None | vitals=Normal | find=Lobulated, red, pedunculated soft mass on the maxillary interdental gingiva, bleeds when touched; poor oral hygiene
+S: The most likely diagnosis and treatment are:
+A: Peripheral ossifying fibroma; no treatment ;; POF is firmer and needs excision.
+*B: Pyogenic granuloma; conservative excision to periosteum and removal of local irritants ;; Reactive vascular lesion; common in pregnancy (pregnancy tumor).
+C: Kaposi sarcoma; chemotherapy ;; Associated with HHV-8 and immunosuppression.
+D: Hemangioma; sclerotherapy ;; Different behavior and presentation.
+PEARL: Four gingival reactive lesions: pyogenic granuloma, peripheral giant cell granuloma, peripheral ossifying fibroma, fibroma.

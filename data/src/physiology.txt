@@ -1,0 +1,88 @@
+### 01 | FK1 | DTP | 1 | recall
+S: Oxygenated blood returns from the lungs to which chamber of the heart?
+A: Right atrium ;; It receives deoxygenated systemic blood via the venae cavae.
+*B: Left atrium ;; Pulmonary veins deliver oxygenated blood to the left atrium, which passes it through the mitral valve to the left ventricle.
+C: Right ventricle ;; It pumps deoxygenated blood to the lungs.
+D: Left ventricle ;; It receives blood from the left atrium, not directly from the lungs.
+PEARL: RA → tricuspid → RV → pulmonic → lungs → LA → mitral → LV → aortic.
+
+### 02 | FK1 | DTP | 2 | application
+P: age=61 | sex=M | cc=Needs extraction of #14 | hx=Hypertension, poorly controlled | meds=Amlodipine 10 mg | vitals=BP 186/112 (repeated after 5 min: 184/110), HR 88 | find=Nonrestorable #14, no swelling, no acute pain
+S: What is the most appropriate management today?
+A: Proceed with extraction using 3 cartridges of 2% lidocaine with 1:100,000 epinephrine ;; Elective surgery at this pressure risks stroke or MI.
+B: Proceed using a local anesthetic without vasoconstrictor ;; The BP itself, not only epinephrine, makes elective treatment unsafe at this level.
+*C: Defer elective treatment and refer for medical evaluation ;; BP ≥180/110 means no elective dental care; refer, and treat only emergencies with medical consultation.
+D: Give nitroglycerin and then proceed ;; Nitroglycerin is for angina, not for lowering BP to allow elective dentistry.
+PEARL: ≥180/110 = defer elective treatment and refer. Recheck after 5 minutes of rest before deciding.
+
+### 03 | FK2 | DTP | 2 | application
+S: Local anesthetics prevent nerve conduction by blocking which channel?
+A: Voltage-gated potassium channels in the axon ;; K+ efflux repolarizes; it is not the main target.
+*B: Voltage-gated sodium channels from the intracellular side ;; The un-ionized base crosses the membrane, re-ionizes inside, and binds the Na+ channel, preventing depolarization.
+C: Ligand-gated calcium channels at the synapse ;; Not the mechanism of local anesthetics.
+D: GABA-A chloride channels ;; The target of benzodiazepines and barbiturates.
+PEARL: Order of block: pain → temperature → touch → pressure → motor (small myelinated fibers first).
+
+### 04 | FK1 | DTP | 2 | calculation
+S: A patient's heart rate is 75 beats/min and stroke volume is 70 mL. What is the cardiac output?
+A: 1.07 L/min ;; This is SV divided by HR.
+B: 3.5 L/min ;; Arithmetic error.
+*C: 5.25 L/min ;; CO = HR × SV = 75 × 70 mL = 5,250 mL/min = 5.25 L/min.
+D: 7.0 L/min ;; Arithmetic error.
+PEARL: CO = HR × SV; BP = CO × TPR.
+
+### 05 | FK2 | DTP | 2 | recall
+S: Which hormone increases serum calcium by stimulating osteoclastic bone resorption and activating vitamin D in the kidney?
+A: Calcitonin ;; Calcitonin lowers serum calcium by inhibiting osteoclasts.
+B: Aldosterone ;; It regulates Na+ and K+.
+*C: Parathyroid hormone ;; PTH raises Ca2+ through bone resorption, renal Ca reabsorption and 1-α-hydroxylation of vitamin D.
+D: Insulin ;; Regulates glucose.
+PEARL: Hyperparathyroidism → brown tumors (look like central giant cell granuloma) and loss of lamina dura.
+
+### 06 | FK1 | DTP | 2 | application
+S: Stimulation of the sympathetic nervous system produces saliva that is:
+*A: Low in volume and viscous, rich in protein/mucus ;; Sympathetic (adrenergic) stimulation gives scant, thick saliva, which is why anxious patients feel a dry mouth.
+B: High in volume and watery ;; This is parasympathetic stimulation.
+C: Rich in bicarbonate with high flow ;; Bicarbonate rises with high, parasympathetic-driven flow.
+D: Identical to parasympathetic saliva ;; The two systems produce different saliva.
+PEARL: Parasympathetic = "rest and digest" = lots of watery saliva. Anticholinergic drugs → xerostomia.
+
+### 07 | FK1 | DTP | 1 | recall
+S: Which structures are the primary baroreceptors that sense acute changes in arterial blood pressure?
+A: Carotid bodies and aortic bodies ;; These are chemoreceptors (O2, CO2, pH).
+*B: Carotid sinus and aortic arch ;; Stretch receptors here signal via CN IX (carotid sinus) and CN X (aortic arch) to adjust HR and vascular tone.
+C: Juxtaglomerular cells ;; Renin release for long-term BP control.
+D: Medullary chemoreceptors ;; Respond to CO2/pH in CSF.
+PEARL: Sinus = stretch (pressure); body = chemistry.
+
+### 08 | FK1 | DTP | 2 | application
+S: A patient's respiratory drive in chronic COPD with CO2 retention depends largely on hypoxia. Why must supplemental oxygen be given cautiously during a dental emergency?
+A: Oxygen causes bronchospasm in COPD ;; Oxygen does not cause bronchospasm.
+B: Oxygen is contraindicated in all COPD patients ;; Oxygen is not contraindicated; it is given at low flow and titrated.
+*C: High-flow oxygen may blunt the hypoxic drive and worsen hypoventilation ;; In CO2 retainers, high FiO2 can reduce ventilation and raise CO2; use low-flow O2 (e.g., 1-2 L/min nasal cannula) titrated to effect.
+D: Oxygen interacts with bronchodilators ;; No such interaction.
+PEARL: COPD in the chair: upright position, low-flow O2, avoid deep sedation.
+
+### 09 | FK1 | DTP | 1 | recall
+S: Which is the normal resting respiratory rate for a healthy adult?
+A: 6-10 breaths/min ;; Bradypnea.
+*B: 12-20 breaths/min ;; Normal adult resting RR.
+C: 22-30 breaths/min ;; Tachypnea.
+D: 30-40 breaths/min ;; Normal in infants, not adults.
+PEARL: Adult vitals: HR 60-100, RR 12-20, BP <120/80, temp ~37 °C.
+
+### 10 | FK2 | DTP | 3 | application
+S: A patient on a loop diuretic presents with muscle weakness and an irregular pulse. Which electrolyte disturbance is most likely?
+A: Hypercalcemia ;; Loop diuretics increase calcium excretion.
+B: Hyperkalemia ;; Loop diuretics waste potassium; hyperkalemia is seen with ACE inhibitors or K-sparing diuretics.
+*C: Hypokalemia ;; Loop (and thiazide) diuretics cause K+ loss, producing weakness and arrhythmias.
+D: Hypernatremia ;; Diuretics usually cause sodium loss.
+PEARL: Loops lose calcium ("loops lose"); thiazides retain calcium; both lose potassium.
+
+### 11 | FK1 | DTP | 2 | terminology
+S: The phase of the cardiac cycle in which the ventricles contract with all valves closed is called:
+A: Ventricular ejection ;; The semilunar valves are open.
+*B: Isovolumetric contraction ;; After the AV valves close (S1), pressure rises with no volume change until the semilunar valves open.
+C: Isovolumetric relaxation ;; Occurs after S2, with all valves closed but the ventricle relaxing.
+D: Atrial systole ;; Atrial contraction with AV valves open.
+PEARL: S1 = AV valves close (mitral/tricuspid); S2 = semilunar valves close.

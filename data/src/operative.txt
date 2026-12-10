@@ -1,0 +1,75 @@
+### 01 | FK9 | DTP | 2 | terminology
+S: In G.V. Black's classification, a carious lesion on the proximal surface of a maxillary canine that does NOT involve the incisal angle is:
+A: Class I ;; Pits and fissures.
+B: Class II ;; Proximal surfaces of posterior teeth.
+*C: Class III ;; Proximal surface of anterior teeth without the incisal angle.
+D: Class IV ;; Proximal of anterior teeth involving the incisal angle.
+E: Class V ;; Gingival third of facial or lingual surfaces.
+PEARL: Class VI: incisal edges or cusp tips.
+
+### 02 | FK9 | DTP | 2 | application
+P: age=19 | sex=M | cc=Routine exam | hx=Drinks 3 sodas daily; brushes once | meds=None | vitals=Normal | find=Multiple interproximal radiolucencies limited to enamel on bitewings; no cavitation; 4 restorations in the last 2 years
+S: What is the best management of the noncavitated enamel lesions?
+A: Prepare and restore all lesions with amalgam ;; Overtreatment of lesions that can remineralize.
+*B: Nonrestorative management: fluoride varnish, resin infiltration or sealants, diet counseling, and monitoring ;; High caries risk; noncavitated lesions can arrest.
+C: No action needed ;; High-risk patient needs intervention.
+D: Extract the affected teeth ;; Absurd.
+PEARL: CAMBRA: high risk → 5,000 ppm fluoride toothpaste, varnish every 3-6 months, xylitol, chlorhexidine as needed.
+
+### 03 | FK9 | DTP | 2 | recall
+S: The minimum depth of a Class II amalgam preparation into dentin (pulpal floor) is about:
+A: 0.2 mm ;; Too shallow for amalgam.
+*B: 1.5-2 mm total depth (≈0.2-0.5 mm into dentin) ;; Amalgam needs bulk for strength (brittle in thin sections).
+C: 4 mm ;; Too deep; risks the pulp.
+D: Depth doesn't matter for amalgam ;; It does.
+PEARL: Amalgam: 90° cavosurface margin (butt joint). Composite: bevel enamel allowed on anteriors.
+
+### 04 | FK9 | DTP | 2 | application
+S: Why is the axiopulpal line angle rounded in a Class II amalgam preparation?
+A: To increase retention ;; Doesn't add retention.
+*B: To reduce stress concentration and increase bulk of amalgam at the isthmus ;; Prevents fracture of the restoration.
+C: To make the prep look better ;; Not functional.
+D: To bevel enamel ;; Not related.
+PEARL: Isthmus width ≤1/4-1/3 of intercuspal distance to preserve cusps.
+
+### 05 | FK9 | DTP | 2 | recall
+S: Which is the primary retention form for a Class V amalgam restoration?
+*A: Retention grooves along the occlusoaxial and gingivoaxial line angles ;; Walls of Class V preps diverge outward.
+B: Bevels on the cavosurface margin ;; Not for amalgam.
+C: Pins at every corner ;; Not standard.
+D: Acid-etch bonding ;; For composite.
+PEARL: Class V composites: bevel enamel margins, retention via bonding.
+
+### 06 | FK9 | DTP | 3 | application
+P: age=60 | sex=M | cc=Sensitivity at gumline | hx=Hard-bristle brushing | meds=None | vitals=Normal | find=Wedge-shaped, smooth, hard cervical defects on #4-#6 facial; no caries
+S: What is the most likely cause, and how should it be managed?
+A: Erosion from acid; fluoride only ;; Erosion is smooth and broad, often lingual/occlusal (cupping).
+*B: Abrasion (with possible abfraction contribution); modify brushing technique and restore with composite or RMGI if symptomatic or deep ;; Mechanical wear from brushing produces wedge-shaped cervical notches.
+C: Root caries; excavate and restore ;; Lesions are hard with no decay.
+D: Attrition; occlusal guard ;; Attrition affects occlusal/incisal surfaces.
+PEARL: Abfraction: sharp, deep wedge from occlusal flexure; often a single tooth.
+
+### 07 | FK9 | DTP | 2 | application
+S: Selective (partial) caries removal in a deep lesion close to the pulp aims to:
+A: Remove all soft dentin regardless of pulpal exposure risk ;; Increases the risk of exposure.
+*B: Leave affected or soft dentin over the pulp while achieving hard peripheral margins and sealing the restoration ;; Reduces pulp exposure; bacteria in sealed dentin become inactive.
+C: Avoid any restoration ;; The lesion must be sealed.
+D: Always perform a pulpotomy ;; Not necessary for a vital, asymptomatic pulp.
+PEARL: Infected dentin (outer, soft, denatured collagen) vs affected dentin (inner, demineralized, remineralizable).
+
+### 08 | FK9 | DTP | 2 | recall
+S: The primary purpose of a rubber dam in restorative dentistry includes all of the following EXCEPT:
+A: Moisture control ;; True.
+B: Protecting the airway from aspiration ;; True.
+C: Improving visibility and access ;; True.
+*D: Reducing the need for local anesthesia ;; Not a purpose; the clamp can even require anesthesia.
+PEARL: Rubber dam is the standard of care for RCT.
+
+### 09 | FK9 | DTP | 2 | application
+P: age=12 | sex=F | cc=Check-up | hx=Moderate caries risk | meds=None | vitals=Normal | find=Newly erupted #19 and #30 with deep, stained but hard pits and fissures; no radiographic caries
+S: What is the best treatment?
+*A: Pit-and-fissure sealants ;; Highly effective in preventing occlusal caries in newly erupted molars.
+B: Class I amalgam restorations ;; No caries present.
+C: No treatment ;; Sealants are indicated for at-risk children.
+D: Stainless steel crowns ;; Overtreatment.
+PEARL: Sealants can even be placed over early noncavitated lesions to arrest them.

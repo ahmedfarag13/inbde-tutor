@@ -1,0 +1,75 @@
+### 01 | FK6 | DTP | 2 | application
+P: age=22 | sex=F | cc=Recurring painful mouth sores | hx=Healthy | meds=None | vitals=Normal | find=Three 4-mm round shallow ulcers with yellow bases and red halos on the labial and buccal mucosa; no vesicles; hard palate and gingiva spared
+S: The most likely diagnosis is:
+A: Recurrent herpes labialis/intraoral herpes ;; Recurrent intraoral HSV affects keratinized mucosa (hard palate, attached gingiva).
+*B: Minor recurrent aphthous stomatitis ;; Nonkeratinized mucosa, no vesicle stage, heal in 7-14 days without scarring.
+C: Pemphigus vulgaris ;; Widespread erosions, positive Nikolsky sign.
+D: Squamous cell carcinoma ;; Single persistent indurated ulcer in older patients.
+PEARL: Aphthae = nonkeratinized mucosa; recurrent herpes = keratinized mucosa (intraoral).
+
+### 02 | FK6 | DTP | 3 | application
+S: A patient has recurrent oral aphthous ulcers, genital ulcers and uveitis. The most likely diagnosis is:
+A: Reiter syndrome (reactive arthritis) ;; Urethritis, conjunctivitis, arthritis.
+B: Crohn disease ;; Can cause oral ulcers, but not this triad.
+*C: Behçet disease ;; Vasculitis with oral ulcers, genital ulcers, ocular inflammation; pathergy test positive.
+D: Erythema multiforme ;; Target lesions, crusted lips.
+PEARL: Erythema multiforme: hemorrhagic crusted lips, target skin lesions; often triggered by HSV or drugs.
+
+### 03 | FK6 | DTP | 2 | recall
+S: Which pigmented lesion shows the ABCDE features (asymmetry, border irregularity, color variation, diameter >6 mm, evolution) and most commonly occurs intraorally on the hard palate and maxillary gingiva?
+A: Amalgam tattoo ;; Gray-blue, stable; may show metal fragments on radiographs.
+B: Oral melanotic macule ;; Small, uniform, lower lip; benign.
+*C: Oral melanoma ;; Rare, aggressive, poor prognosis; palate and maxillary gingiva.
+D: Physiologic pigmentation ;; Diffuse, symmetric, in darker-skinned individuals.
+PEARL: Biopsy any pigmented lesion that cannot be explained (e.g., no amalgam history).
+
+### 04 | FK6 | DTP | 2 | application
+P: age=55 | sex=M | cc=Firm swelling on the lateral tongue | hx=Healthy | meds=None | vitals=Normal | find=Smooth-surfaced, firm, pink, 6-mm sessile nodule at the occlusal plane on the buccal mucosa; patient bites it occasionally
+S: The most likely diagnosis is:
+A: Lipoma ;; Soft and yellowish.
+B: Granular cell tumor ;; Usually the dorsal tongue; pseudoepitheliomatous hyperplasia.
+C: Neurofibroma ;; Associated with NF1; soft.
+*D: Irritation (traumatic) fibroma ;; Most common oral soft tissue "tumor"; reactive hyperplasia of fibrous tissue along the bite line. Excision is curative.
+PEARL: Remove the source of irritation to prevent recurrence.
+
+### 05 | FK6 | DTP | 2 | recall
+S: The most common malignant salivary gland tumor is:
+*A: Mucoepidermoid carcinoma ;; Mucous, epidermoid and intermediate cells; most common in the parotid and in children; can occur centrally in the jaw.
+B: Adenoid cystic carcinoma ;; Most common malignancy of minor salivary glands in some series; perineural spread.
+C: Polymorphous adenocarcinoma ;; Almost exclusively minor salivary glands (palate).
+D: Acinic cell carcinoma ;; Less common; parotid.
+PEARL: Adenoid cystic: slow, relentless, perineural invasion, late lung metastasis.
+
+### 06 | FK6 | DTP | 2 | application
+P: age=60 | sex=F | cc=Dry mouth and dry eyes | hx=Rheumatoid arthritis | meds=Methotrexate | vitals=Normal | find=Bilateral parotid enlargement; dry, fissured tongue; rampant cervical caries
+S: Which test result would best support the suspected diagnosis?
+A: Positive Nikolsky sign ;; Pemphigus.
+B: Elevated serum amylase only ;; Nonspecific.
+*C: Anti-SSA (Ro) and anti-SSB (La) antibodies, with lymphocytic infiltrate on labial minor salivary gland biopsy ;; Secondary Sjögren syndrome (with RA).
+D: Elevated calcitonin ;; Medullary thyroid carcinoma.
+PEARL: Sjögren syndrome increases the risk of MALT lymphoma.
+
+### 07 | FK6 | DTP | 2 | recall
+S: Which statement best describes geographic tongue (benign migratory glossitis)?
+A: It is caused by Candida and treated with antifungals ;; Not fungal.
+B: It is premalignant and requires biopsy ;; It is benign.
+*C: Red depapillated patches with white borders that change location over days to weeks ;; Associated with fissured tongue and psoriasis; occasionally sensitive to spicy foods.
+D: It occurs only in children ;; All ages.
+PEARL: Treatment only if symptomatic (topical steroid).
+
+### 08 | FK6 | DTP | 3 | application
+P: age=6 | sex=M | cc=Loose teeth and bone pain | hx=Recurrent ear infections; skin rash | meds=None | vitals=Normal | find=Radiographs show "punched-out" radiolucencies around molar roots, making teeth appear to "float in air"
+S: The most likely diagnosis is:
+*A: Langerhans cell histiocytosis ;; Proliferation of Langerhans cells (CD1a+, S-100+, Birbeck granules) with punched-out lesions and floating teeth.
+B: Aggressive periodontitis (Grade C) ;; Usually starts at molar-incisor sites without systemic signs or ear infections.
+C: Burkitt lymphoma ;; Rapid jaw swelling in African children (EBV).
+D: Cherubism ;; Bilateral painless jaw expansion, multilocular radiolucencies; no floating teeth.
+PEARL: Floating teeth differential: LCH, periodontitis, malignancy (leukemia, lymphoma), hypophosphatasia.
+
+### 09 | FK6 | DTP | 2 | terminology
+S: Diascopy (pressing a glass slide on a lesion) is used to distinguish:
+A: Dysplastic from nondysplastic white lesions ;; Requires biopsy.
+*B: Vascular lesions (which blanch) from pigmented or extravasated-blood lesions (which do not) ;; Hemangiomas and varices blanch; petechiae, ecchymoses and melanin do not.
+C: Fungal from bacterial infection ;; Requires smear or culture.
+D: Benign from malignant ulcers ;; Requires biopsy.
+PEARL: Varix: purple-blue lesion on the ventral tongue of an older adult; blanches.

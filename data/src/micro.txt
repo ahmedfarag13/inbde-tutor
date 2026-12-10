@@ -1,0 +1,88 @@
+### 01 | FK7 | OHM | 1 | recall
+S: Which organism is most strongly associated with the initiation of dental caries on smooth enamel surfaces?
+*A: Streptococcus mutans ;; S. mutans is acidogenic, aciduric and makes glucans from sucrose; it is the key initiator of enamel caries.
+B: Lactobacillus casei ;; Lactobacilli dominate dentinal caries progression, not initiation.
+C: Actinomyces naeslundii ;; Associated with root caries.
+D: Porphyromonas gingivalis ;; A periodontal pathogen.
+PEARL: Mutans initiates, Lactobacillus progresses, Actinomyces = root surfaces.
+
+### 02 | FK7 | OHM | 2 | recall
+S: Which group makes up the "red complex" of periodontal pathogens?
+A: Aggregatibacter actinomycetemcomitans, Prevotella intermedia, Fusobacterium nucleatum ;; A mix of other complexes.
+*B: Porphyromonas gingivalis, Tannerella forsythia, Treponema denticola ;; Socransky's red complex, the most strongly associated with deep pockets and bleeding.
+C: Streptococcus sanguinis, S. mitis, S. oralis ;; Early colonizers (yellow complex).
+D: Actinomyces species ;; Blue complex/early colonizers.
+PEARL: Fusobacterium nucleatum is the "bridge" (orange complex) between early and late colonizers.
+
+### 03 | FK7 | PP | 2 | application
+S: After a percutaneous needlestick from a source patient positive for all three viruses, which has the HIGHEST risk of transmission to an unvaccinated health-care worker?
+*A: Hepatitis B (HBeAg-positive source) ;; Up to ~30% transmission risk; HBV is the most infectious bloodborne pathogen, so HBV vaccination is essential.
+B: Hepatitis C ;; About 1.8%.
+C: HIV ;; About 0.3%.
+D: All three are equal ;; Risks differ by about 100-fold.
+PEARL: The "rule of 3s": HBV ~30%, HCV ~3% (newer data ~1.8%), HIV ~0.3%.
+
+### 04 | FK7 | DTP | 2 | application
+P: age=3 | sex=F | cc=Fever, not eating for 2 days | hx=Healthy | meds=Acetaminophen | vitals=Temp 39.1 °C | find=Multiple small vesicles and ulcers on the attached gingiva, hard palate, tongue and lips; gingiva fiery red and swollen; cervical lymphadenopathy
+S: What is the most likely diagnosis?
+A: Herpangina ;; Coxsackie A ulcers are on the posterior oral cavity (soft palate, tonsillar pillars) without widespread gingivitis.
+*B: Primary herpetic gingivostomatitis ;; Primary HSV-1 infection in a young child: fever, lymphadenopathy, vesicles on keratinized and nonkeratinized mucosa with painful generalized gingivitis.
+C: Recurrent aphthous stomatitis ;; No fever or vesicles, and it spares keratinized mucosa.
+D: Hand-foot-and-mouth disease ;; Coxsackie A16: oral ulcers plus hand and foot lesions; gingivitis is not prominent.
+PEARL: Primary HSV = gingiva involved + systemic signs. Supportive care, hydration; acyclovir if early.
+
+### 05 | FK7 | DTP | 1 | terminology
+S: After primary infection, herpes simplex virus type 1 establishes latency in which structure?
+A: Geniculate ganglion ;; Associated with VZV in Ramsay Hunt syndrome.
+B: Dorsal root ganglia of the thoracic cord ;; VZV latency site causing shingles of the trunk.
+*C: Trigeminal (semilunar/Gasserian) ganglion ;; HSV-1 travels retrograde along sensory nerves and remains latent in the trigeminal ganglion.
+D: Submandibular ganglion ;; A parasympathetic ganglion.
+PEARL: Triggers of recurrence: UV light, stress, fever, trauma (including dental treatment).
+
+### 06 | FK7 | DTP | 2 | recall
+S: Lipopolysaccharide (endotoxin) is a component of:
+A: The cell wall of gram-positive bacteria ;; Gram-positive walls contain thick peptidoglycan and teichoic acids, but no LPS.
+*B: The outer membrane of gram-negative bacteria ;; LPS (lipid A) in the outer membrane triggers host inflammation and bone resorption in periodontitis.
+C: Fungal cell membranes ;; Fungi contain ergosterol.
+D: Viral envelopes ;; Viral envelopes come from host membranes.
+PEARL: Lipid A = the toxic part of LPS. Most periodontopathogens are gram-negative anaerobes.
+
+### 07 | FK7 | OHM | 2 | application
+S: Which organism is most associated with the molar-incisor pattern of periodontitis (formerly localized aggressive periodontitis) in adolescents?
+A: Treponema denticola ;; Red complex; chronic generalized disease.
+B: Streptococcus mutans ;; Caries.
+*C: Aggregatibacter actinomycetemcomitans ;; Produces leukotoxin that kills neutrophils; classic for molar-incisor pattern disease in young patients.
+D: Candida albicans ;; A fungus.
+PEARL: Molar-incisor pattern = Grade C periodontitis (2017); treat with SRP + systemic amoxicillin/metronidazole.
+
+### 08 | FK7 | DTP | 2 | terminology
+S: Candida albicans is described as dimorphic because it:
+A: Has both DNA and RNA genomes ;; All cells have both; this does not define dimorphism.
+*B: Exists as both yeast and hyphal/pseudohyphal forms ;; Its tissue-invasive form is hyphal; the commensal form is yeast.
+C: Is both gram-positive and gram-negative ;; Gram staining applies to bacteria (Candida stains gram-positive).
+D: Reproduces both sexually and asexually in the mouth ;; Not the definition used.
+PEARL: Hyphae on a PAS-stained smear or biopsy confirm candidiasis.
+
+### 09 | FK7 | DTP | 3 | application
+S: A child presents with painful ulcers limited to the soft palate and tonsillar pillars, plus fever, in the summer. The gingiva is normal. The most likely causative agent is:
+A: Herpes simplex virus type 1 ;; Primary HSV involves the gingiva and anterior mouth.
+*B: Coxsackie A virus (herpangina) ;; Posterior oral vesicles/ulcers without gingivitis, seasonal in summer, typical of herpangina.
+C: Epstein-Barr virus ;; Infectious mononucleosis: palatal petechiae, pharyngitis, lymphadenopathy.
+D: Varicella-zoster virus ;; Chickenpox: skin rash dominates.
+PEARL: Herpangina = back of the mouth; primary herpes = front of the mouth plus gingiva.
+
+### 10 | FK7 | OHM | 2 | recall
+S: Which organism is a gram-positive, branching, filamentous anaerobe that can cause a chronic jaw infection with "sulfur granules" and draining sinus tracts?
+A: Nocardia asteroides ;; Branching but aerobic and partially acid-fast.
+*B: Actinomyces israelii ;; Cervicofacial actinomycosis: woody induration, multiple sinus tracts, yellow sulfur granules. Treat with long-term penicillin.
+C: Mycobacterium tuberculosis ;; Acid-fast rod; caseating granulomas.
+D: Treponema pallidum ;; A spirochete causing syphilis.
+PEARL: Often follows an extraction or jaw trauma. Requires prolonged high-dose penicillin.
+
+### 11 | FK7 | PP | 2 | application
+S: Which statement about hepatitis B vaccination of dental personnel is correct?
+A: It is optional and may be refused without documentation ;; OSHA requires employers to offer it; refusal needs a signed declination.
+*B: The employer must offer it free within 10 working days of assignment to at-risk duties ;; OSHA Bloodborne Pathogens Standard requirement; anti-HBs testing 1-2 months after the series confirms immunity.
+C: It provides protection against hepatitis C ;; No vaccine exists for HCV.
+D: It is a live attenuated vaccine ;; It is a recombinant subunit vaccine (HBsAg).
+PEARL: Anti-HBs ≥10 mIU/mL = immune.

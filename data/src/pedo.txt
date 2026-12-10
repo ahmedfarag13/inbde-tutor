@@ -1,0 +1,84 @@
+### 01 | FK9 | DTP | 2 | application
+P: age=5 | sex=M | cc=Toothache at night | hx=Healthy | meds=None | vitals=Normal | find=#K (mandibular left primary second molar) deep caries; pain only when eating cold; no swelling, no mobility; radiograph shows no furcation radiolucency
+S: After caries removal leads to a carious pulp exposure with bleeding controlled in 1-2 minutes, the treatment of choice is:
+A: Extraction ;; The tooth is restorable.
+*B: Pulpotomy (MTA or ferric sulfate) followed by a stainless steel crown ;; Coronal pulp removed; radicular pulp healthy (hemorrhage controlled).
+C: Direct pulp cap ;; Not recommended for carious exposures in primary teeth.
+D: Pulpectomy with gutta-percha ;; Gutta-percha isn't used in primary teeth (resorbable paste like ZOE or iodoform).
+PEARL: Uncontrolled bleeding or furcation radiolucency → pulpectomy or extraction.
+
+### 02 | FK9 | DTP | 2 | application
+P: age=4 | sex=F | cc=Knocked front tooth | hx=Healthy | meds=None | vitals=Normal | find=Primary #E avulsed 30 minutes ago; mother brought it in milk
+S: What is the correct management?
+A: Replant and splint for 2 weeks ;; Never replant avulsed primary teeth.
+*B: Do not replant; check for injury, reassure, and monitor the permanent successor ;; Replanting can damage the developing permanent tooth bud.
+C: Replant without a splint ;; Still contraindicated.
+D: Place a fixed space maintainer immediately ;; Anterior space loss is minimal after canine eruption; esthetic appliance optional.
+PEARL: Intruded primary incisors: usually allow re-eruption; extract if displaced toward the permanent bud.
+
+### 03 | FK9 | DTP | 3 | application
+P: age=10 | sex=M | cc=Front tooth knocked out at soccer | hx=Healthy, tetanus up to date | meds=None | vitals=Normal | find=Permanent #8 avulsed 20 minutes ago and kept in saline; radiograph of #9 shows a nearly closed apex; socket intact
+S: What is the immediate management?
+*A: Replant gently, splint flexibly for 2 weeks, and follow up; consider systemic antibiotics ;; Extraoral dry time <60 min and storage in a physiologic medium favor PDL survival.
+B: Do not replant ;; Permanent teeth should be replanted.
+C: Replant and rigid splint for 8 weeks ;; Rigid long splinting promotes ankylosis.
+D: Perform RCT before replanting ;; Delays replantation; immature teeth may revascularize.
+PEARL: Best storage media: Hank's balanced salt solution > milk > saline > saliva; never water.
+
+### 04 | FK9 | DTP | 2 | recall
+S: The recommended fluoride toothpaste amount for a child under 3 years is:
+*A: A smear the size of a grain of rice ;; ADA/AAPD guidance to limit fluorosis risk.
+B: A pea-sized amount ;; Ages 3-6.
+C: Full brush length ;; Too much.
+D: No toothpaste until age 6 ;; Outdated.
+PEARL: First dental visit by age 1 or eruption of the first tooth.
+
+### 05 | FK9 | DTP | 2 | application
+S: Which behavior management technique involves describing, demonstrating, then performing a procedure?
+A: Voice control ;; Changing tone to gain attention.
+B: Distraction ;; Diverting attention.
+*C: Tell-show-do ;; Cornerstone of pediatric behavior guidance.
+D: Protective stabilization ;; Requires informed consent; last resort.
+PEARL: Positive reinforcement rewards desired behavior; avoid bribery.
+
+### 06 | FK9 | DTP | 2 | recall
+S: Which statement about stainless steel crowns on primary molars is correct?
+A: They require 2 mm occlusal reduction with a shoulder margin ;; Feather-edge, ~1-1.5 mm reduction.
+*B: They are the restoration of choice after pulp therapy and for multi-surface caries in high-risk children ;; Most durable restoration for primary molars.
+C: They cannot be used after pulpotomy ;; They are recommended.
+D: They are cemented with zinc oxide-eugenol ;; GI or RMGI cement.
+PEARL: Hall technique: SSC seated without caries removal or tooth preparation in selected lesions.
+
+### 07 | FK9 | DTP | 2 | application
+P: age=2 | sex=F | cc=Brown spots on front teeth | hx=Falls asleep with a bottle of juice | meds=None | vitals=Normal | find=Caries on facial/lingual surfaces of the maxillary incisors; mandibular incisors spared
+S: Why are the mandibular incisors typically spared in early childhood caries?
+A: They erupt later ;; They erupt earlier than maxillary incisors.
+*B: The tongue covers them and saliva from the submandibular/sublingual glands bathes them ;; Protects them from pooling liquid.
+C: Mandibular enamel is thicker ;; Not the reason.
+D: They are not exposed to sugar ;; They are, but protected.
+PEARL: Severe ECC: any smooth surface caries in a child under 3.
+
+### 08 | FK9 | DTP | 2 | calculation
+S: The fluoride concentration in 5% sodium fluoride varnish is:
+A: 1,100 ppm ;; Typical toothpaste.
+B: 5,000 ppm ;; Prescription toothpaste.
+*C: 22,600 ppm ;; Applied every 3-6 months in moderate/high caries risk.
+D: 12,300 ppm ;; APF gel (1.23%).
+PEARL: Probable toxic dose of fluoride: 5 mg/kg. Treatment: calcium (milk) and medical care.
+
+### 09 | FK9 | DTP | 2 | recall
+S: The primary tooth most likely to undergo ankylosis (infraocclusion) is the:
+A: Primary maxillary central incisor ;; Less common.
+*B: Primary mandibular second molar ;; Especially when the permanent successor is congenitally missing.
+C: Primary maxillary canine ;; Less common.
+D: Primary mandibular first molar ;; Second most common.
+PEARL: Ankylosed teeth have a solid percussion sound and no physiologic mobility.
+
+### 10 | FK9 | PP | 2 | application
+P: age=7 | sex=F | cc=Check-up | hx=Healthy | meds=None | vitals=Normal | find=Several bruises of different ages on the face and ears; torn upper lip frenum; inconsistent story about falling off a swing
+S: What is the dentist's obligation?
+A: Confront the parent directly before reporting ;; Could endanger the child.
+B: Only document; no reporting is required without proof ;; Suspicion is enough.
+*C: Report reasonable suspicion of abuse to child protective services as required by state law ;; Dentists are mandated reporters; reports in good faith are protected.
+D: Refer to a pediatrician and wait for their decision ;; The dentist's duty is independent.
+PEARL: About 50-75% of child abuse injuries involve the head, face or neck.

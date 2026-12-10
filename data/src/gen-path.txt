@@ -1,0 +1,80 @@
+### 01 | FK6 | DTP | 1 | terminology
+S: Replacement of one mature cell type by another mature cell type, such as columnar to squamous epithelium in a smoker's bronchus, is called:
+A: Dysplasia ;; Disordered growth with atypia; premalignant.
+*B: Metaplasia ;; An adaptive replacement of one adult cell type with another; reversible if the stimulus is removed.
+C: Hyperplasia ;; Increase in cell number.
+D: Anaplasia ;; Lack of differentiation, a feature of malignancy.
+PEARL: Hyperplasia (number) / hypertrophy (size) / metaplasia (type swap) / dysplasia (disorder, premalignant).
+
+### 02 | FK6 | DTP | 2 | application
+S: Which type of necrosis is characteristic of tuberculosis?
+A: Coagulative ;; Typical of ischemic infarcts (heart, kidney).
+B: Liquefactive ;; Typical of abscesses and brain infarcts.
+*C: Caseous ;; Cheese-like necrosis within granulomas is characteristic of TB.
+D: Fat necrosis ;; Seen in pancreatitis and breast trauma.
+PEARL: TB granulomas: epithelioid macrophages, Langhans giant cells, central caseation.
+
+### 03 | FK6 | DTP | 2 | recall
+S: Which cell type predominates in acute inflammation during the first 24-48 hours?
+*A: Neutrophils ;; PMNs arrive first, followed by macrophages.
+B: Lymphocytes ;; Characteristic of chronic inflammation.
+C: Plasma cells ;; Chronic inflammation.
+D: Eosinophils ;; Allergic and parasitic reactions.
+PEARL: Cardinal signs: rubor, calor, tumor, dolor, functio laesa.
+
+### 04 | FK6 | DTP | 2 | application
+S: A granulomatous inflammatory reaction is characterized microscopically by:
+A: Sheets of neutrophils with liquefaction ;; Abscess.
+B: Fibrin and serous exudate only ;; Fibrinous/serous inflammation.
+*C: Aggregates of epithelioid macrophages, often with multinucleated giant cells ;; This defines a granuloma (TB, sarcoidosis, foreign body, Crohn disease, orofacial granulomatosis).
+D: Eosinophils and mast cells ;; Allergic inflammation.
+PEARL: Orofacial granulomatosis/Crohn disease can present as lip swelling with cobblestone mucosa.
+
+### 05 | FK6 | DTP | 2 | application
+S: Which feature most reliably distinguishes a malignant neoplasm from a benign one?
+A: Large size ;; Benign tumors can be very large.
+B: Rapid growth ;; Suggestive but not definitive.
+*C: Metastasis ;; Only malignant tumors metastasize; invasion and metastasis define malignancy.
+D: Encapsulation ;; Benign tumors are often encapsulated, but some malignancies can appear circumscribed.
+PEARL: Carcinomas spread mainly via lymphatics; sarcomas mainly via the bloodstream.
+
+### 06 | FK6 | DTP | 1 | recall
+S: Programmed cell death that does not provoke an inflammatory response is called:
+A: Necrosis ;; Accidental death with inflammation.
+*B: Apoptosis ;; Energy-dependent, caspase-mediated; cell shrinkage, nuclear fragmentation, apoptotic bodies phagocytosed without inflammation.
+C: Autolysis ;; Self-digestion after death.
+D: Atrophy ;; Decrease in cell size.
+PEARL: Apoptosis: shrinkage + no inflammation. Necrosis: swelling + inflammation.
+
+### 07 | FK6 | OHM | 2 | application
+P: age=52 | sex=M | cc=Extraction socket not healing | hx=Type 2 diabetes, poorly controlled; smoker | meds=Metformin | vitals=BP 132/84 | find=Extraction site left open to heal; red granular tissue filling the socket at 10 days
+S: The red granular tissue filling the socket is:
+A: A pyogenic granuloma requiring excision ;; A reactive lesion; normal socket granulation should not be excised.
+*B: Granulation tissue, a normal part of healing by secondary intention ;; New capillaries, fibroblasts and inflammatory cells fill the defect before bone forms.
+C: Necrotic bone indicating osteomyelitis ;; Necrotic bone is pale or exposed, not red and granular.
+D: Malignant transformation ;; No basis in this history.
+PEARL: Diabetes and smoking delay healing by impairing neutrophil function and microcirculation.
+
+### 08 | FK6 | DTP | 3 | terminology
+S: A localized area of ischemic coagulative necrosis caused by occlusion of an artery is called a(n):
+A: Thrombus ;; A clot formed within a vessel, the cause rather than the result.
+B: Embolus ;; A detached mass traveling in the blood.
+*C: Infarct ;; Ischemic necrosis of tissue downstream of an occluded vessel.
+D: Hematoma ;; A localized collection of blood outside vessels.
+PEARL: Virchow triad for thrombosis: stasis, endothelial injury, hypercoagulability.
+
+### 09 | FK6 | DTP | 2 | application
+S: Dystrophic calcification differs from metastatic calcification in that dystrophic calcification:
+*A: Occurs in damaged or necrotic tissue with normal serum calcium ;; For example, calcified lymph nodes, atheromas and pulp stones in damaged tissue.
+B: Occurs in normal tissue due to hypercalcemia ;; This describes metastatic calcification.
+C: Is always associated with hyperparathyroidism ;; Hyperparathyroidism causes metastatic calcification.
+D: Occurs only in bone ;; It occurs in soft tissues.
+PEARL: Carotid artery calcifications seen on panoramic radiographs are dystrophic (atherosclerosis).
+
+### 10 | FK6 | DTP | 2 | recall
+S: Which term describes the cardinal histologic feature of dysplasia in oral epithelium?
+A: Increased keratin only ;; Hyperkeratosis alone is not dysplasia.
+*B: Cellular atypia with loss of normal maturation (pleomorphism, hyperchromatism, abnormal mitoses) ;; Graded mild/moderate/severe by thickness involved; full thickness = carcinoma in situ.
+C: Invasion through the basement membrane ;; This defines invasive carcinoma.
+D: Inflammatory cell infiltrate ;; Not specific.
+PEARL: Severity of dysplasia predicts malignant transformation risk. Carcinoma in situ = full-thickness atypia without invasion.

@@ -1,0 +1,73 @@
+### 01 | FK9 | DTP | 2 | application
+S: On cephalometric analysis, an ANB angle of 7° indicates:
+A: Skeletal Class I ;; ANB ≈ 2° (0-4°).
+*B: Skeletal Class II ;; Maxilla is forward relative to the mandible (ANB > 4°).
+C: Skeletal Class III ;; ANB < 0°.
+D: An open bite ;; ANB is anteroposterior, not vertical.
+PEARL: SNA ≈ 82°, SNB ≈ 80°.
+
+### 02 | FK9 | DTP | 2 | recall
+S: Which type of tooth movement occurs when force is applied at the crown with no counteracting moment, causing the tooth to rotate around a center near the apical third of the root?
+*A: Uncontrolled tipping ;; Simplest and easiest movement.
+B: Bodily movement (translation) ;; Requires a moment-to-force ratio ~10:1.
+C: Intrusion ;; Requires light force along the long axis.
+D: Root torque ;; Moves the root while the crown stays.
+PEARL: Intrusion needs the lightest force; risk of root resorption is highest.
+
+### 03 | FK9 | DTP | 2 | recall
+S: Which cell type predominates on the compression side of a tooth undergoing orthodontic movement?
+A: Osteoblasts ;; Tension side.
+*B: Osteoclasts ;; Bone resorption on the pressure side.
+C: Odontoblasts ;; Pulp.
+D: Ameloblasts ;; Lost after eruption.
+PEARL: Excessive force → hyalinization (sterile necrosis) and undermining resorption, slowing movement.
+
+### 04 | FK9 | DTP | 2 | application
+P: age=8 | sex=M | cc=Front teeth "upside down" | hx=Healthy | meds=None | vitals=Normal | find=#8 in anterior crossbite; patient can bring incisors edge-to-edge (functional shift); adequate space; Class I molars
+S: What is the best treatment?
+A: Wait until all permanent teeth erupt ;; Can cause enamel wear, recession and mandibular shift.
+*B: Early interceptive treatment, e.g., a removable appliance with a finger spring or a fixed appliance ;; Simple dental anterior crossbite in mixed dentition.
+C: Orthognathic surgery ;; For skeletal problems in adults.
+D: Extraction of #8 ;; Not indicated.
+PEARL: Posterior crossbite with functional shift → correct early (maxillary expansion).
+
+### 05 | FK9 | DTP | 3 | application
+S: The leeway space in the mandibular arch is about:
+A: About 0.5 mm per side ;; Too small; this underestimates the size difference between primary molars and premolars.
+*B: About 2.5 mm per side (≈5 mm total) ;; Primary C+D+E minus permanent 3+4+5. Maxillary leeway ≈ 1.5 mm per side.
+C: 10 mm per side ;; Too large.
+D: There is no leeway space in the mandible ;; Incorrect.
+PEARL: A lingual holding arch preserves leeway space for crowding resolution.
+
+### 06 | FK9 | DTP | 2 | recall
+S: The primate spaces in the primary dentition are located:
+*A: Mesial to the maxillary canines and distal to the mandibular canines ;; Help accommodate the permanent incisors.
+B: Distal to the maxillary canines and mesial to the mandibular canines ;; Reversed.
+C: Between the primary molars ;; Not primate space.
+D: Between the central incisors only ;; Not primate space.
+PEARL: Absence of spacing in the primary dentition predicts crowding of permanent incisors.
+
+### 07 | FK9 | DTP | 2 | application
+S: Premature loss of a primary mandibular second molar in a 6-year-old with an erupting first permanent molar is best managed with:
+A: No appliance ;; Space loss is likely as the first molar drifts mesially.
+B: Lingual holding arch ;; Requires erupted permanent incisors and is often bilateral.
+*C: Band-and-loop space maintainer ;; Unilateral loss of a single primary molar.
+D: Distal shoe appliance ;; Used when the second primary molar is lost BEFORE the first permanent molar erupts.
+PEARL: Distal shoe guides the unerupted first permanent molar.
+
+### 08 | FK9 | DTP | 2 | recall
+S: Which habit is most commonly associated with an anterior open bite and posterior crossbite in children?
+A: Nail biting ;; Minor effects.
+*B: Prolonged thumb or finger sucking ;; Also flared maxillary incisors; intervention often by age 4-6.
+C: Lip biting ;; Different pattern.
+D: Clenching ;; Wear.
+PEARL: Habit appliances (palatal crib) when counseling fails.
+
+### 09 | FK9 | DTP | 2 | application
+P: age=11 | sex=F | cc=Canine not erupting | hx=Healthy | meds=None | vitals=Normal | find=Maxillary right primary canine retained; permanent canine not palpable buccally; panoramic shows canine overlapping the lateral incisor root
+S: What is the best initial interceptive step?
+*A: Extract the primary canine to improve the chance of spontaneous eruption of the permanent canine ;; Effective at ages 10-13 when the canine cusp doesn't overlap far past the lateral incisor midline.
+B: Extract the lateral incisor ;; Not first line.
+C: Wait until 16 years old ;; Delays treatment; risk of root resorption of the lateral.
+D: Extract the permanent canine ;; Last resort.
+PEARL: Use SLOB or CBCT to localize impacted canines (most are palatal).

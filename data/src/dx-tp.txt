@@ -1,0 +1,76 @@
+### 01 | FK9 | DTP | 2 | application
+P: age=66 | sex=F | cc=Wants full-mouth treatment | hx=Myocardial infarction 3 months ago | meds=Clopidogrel, aspirin, metoprolol, atorvastatin | vitals=BP 132/80, HR 62 | find=Multiple carious teeth; one painful tooth with irreversible pulpitis
+S: What is the most appropriate plan?
+A: Complete all elective treatment now under general anesthesia ;; Elective care should wait.
+*B: Treat the acute problem conservatively (e.g., pulpectomy) with physician consultation, and defer elective care until at least 6 months after the MI (or per cardiologist) ;; Recent MI (<1 month is highest risk; many defer elective care for longer).
+C: Stop clopidogrel and aspirin before treatment ;; Do not stop dual antiplatelets without the cardiologist.
+D: Refuse to treat until 1 year after the MI ;; Emergency care should not be withheld.
+PEARL: Limit epinephrine (cardiac dose), short morning appointments, stress reduction.
+
+### 02 | FK9 | DTP | 2 | recall
+S: The correct sequence of a comprehensive treatment plan is:
+*A: Systemic → urgent/acute → disease control → definitive (re-evaluation) → maintenance ;; Address emergencies and disease before definitive restorations.
+B: Definitive prosthetics → disease control → maintenance ;; Prosthetics before disease control fail.
+C: Maintenance → emergency → systemic ;; Wrong order.
+D: Esthetic → periodontal → endodontic ;; Disease control first.
+PEARL: Disease-control phase: OHI, SRP, caries control, extractions of hopeless teeth, endodontics.
+
+### 03 | FK9 | DTP | 2 | application
+P: age=55 | sex=M | cc=Check-up | hx=Hypertension | meds=None (ran out) | vitals=BP 182/112 measured twice | find=Needs a routine filling
+S: What is the appropriate action?
+A: Proceed with treatment using epinephrine ;; Unsafe at this level.
+*B: Defer elective treatment and refer to the physician promptly (urgently if symptoms are present) ;; ≥180/110 = no elective dental care.
+C: Proceed without anesthetic ;; Pain increases BP more.
+D: Give nitroglycerin and proceed ;; Inappropriate.
+PEARL: ACC/AHA staging: Stage 2 ≥140/90. Hypertensive crisis ≥180/120 with symptoms (organ damage) = emergency.
+
+### 04 | FK9 | DTP | 2 | recall
+S: ASA physical status III describes a patient with:
+A: No systemic disease ;; ASA I.
+B: Mild, well-controlled systemic disease ;; ASA II (e.g., controlled HTN, mild asthma, smoker).
+*C: Severe systemic disease that limits activity but is not incapacitating ;; E.g., poorly controlled diabetes, COPD, history of MI >3 months, morbid obesity.
+D: Severe disease that is a constant threat to life ;; ASA IV (e.g., recent MI <3 months, unstable angina).
+PEARL: ASA V: moribund; ASA VI: brain-dead organ donor; "E" = emergency.
+
+### 05 | FK9 | DTP | 3 | application
+P: age=62 | sex=F | cc=Needs extractions | hx=End-stage renal disease on hemodialysis Mon/Wed/Fri | meds=Heparin with dialysis, sevelamer | vitals=BP 148/90 | find=AV fistula in left arm
+S: When and how should treatment be scheduled?
+A: Immediately after dialysis on Monday ;; Heparin is still active; bleeding risk.
+*B: On a non-dialysis day (e.g., Tuesday), avoid BP cuff and IV on the fistula arm, and adjust renally cleared drugs ;; Day after dialysis = less fluid, heparin cleared.
+C: During dialysis ;; Impractical.
+D: Any time; no special considerations ;; Many considerations.
+PEARL: Avoid NSAIDs and nephrotoxic drugs; use acetaminophen; adjust penicillins.
+
+### 06 | FK9 | DTP | 2 | application
+P: age=40 | sex=F | cc=Routine | hx=Pregnant, 20 weeks | meds=Prenatal vitamins | vitals=Normal | find=Moderate gingivitis; one deep carious lesion with no symptoms
+S: Which is correct?
+*A: The second trimester is ideal for routine care including restorations, local anesthetics with epinephrine and necessary radiographs with shielding ;; Avoid supine hypotension: tilt to left.
+B: All dental care must wait until after delivery ;; Delaying care is not recommended.
+C: Lidocaine is contraindicated in pregnancy ;; Lidocaine is safe (old category B).
+D: Radiographs are absolutely contraindicated ;; Allowed when needed.
+PEARL: Avoid tetracyclines, NSAIDs in the third trimester, and benzodiazepines.
+
+### 07 | FK9 | DTP | 2 | recall
+S: Which INR value is generally considered acceptable for simple extractions in a patient on warfarin?
+A: 5.0 ;; High bleeding risk.
+B: 4.5 ;; Too high for most outpatient surgery.
+*C: 2.5 ;; Most procedures can proceed with INR ≤3.5 and local measures.
+D: INR is not relevant ;; It is relevant.
+PEARL: Normal INR = 1.0; therapeutic range for AF ≈ 2-3, mechanical valves ≈ 2.5-3.5.
+
+### 08 | FK9 | DTP | 2 | application
+P: age=30 | sex=M | cc=Bleeding gums, fatigue, bruising | hx=No prior medical issues | meds=None | vitals=Temp 38.0 °C | find=Generalized gingival enlargement, spontaneous gingival bleeding, petechiae; recent infections
+S: What is the most appropriate next step?
+A: SRP and chlorhexidine; follow up in 6 weeks ;; Misses a possible systemic cause.
+*B: Order a CBC with differential and refer to a physician urgently ;; Suspect leukemia (gingival infiltration, bleeding, infections).
+C: Gingivectomy ;; Inappropriate before diagnosis.
+D: Systemic antibiotics only ;; Does not address cause.
+PEARL: Platelets <50,000/µL → avoid invasive procedures without consultation.
+
+### 09 | FK9 | DTP | 2 | application
+S: A patient with a total knee replacement 1 year ago asks if antibiotics are needed before cleaning. According to the 2015 ADA guideline, the answer is:
+A: Yes, always for 2 years after joint replacement ;; Older recommendation.
+*B: Generally not recommended; prophylaxis is not routinely indicated to prevent prosthetic joint infection ;; Consider consultation for patients with complications/immunosuppression.
+C: Yes, lifelong ;; Not recommended.
+D: Only clindamycin ;; Not recommended.
+PEARL: If the orthopedic surgeon recommends prophylaxis, they should write the prescription.

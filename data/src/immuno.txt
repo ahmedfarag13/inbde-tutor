@@ -1,0 +1,81 @@
+### 01 | FK5 | DTP | 1 | recall
+S: Which immunoglobulin is the predominant antibody in saliva and other secretions?
+A: IgG ;; Most abundant in serum; it dominates gingival crevicular fluid but not saliva.
+B: IgM ;; Pentamer, first antibody produced in a primary response.
+*C: Secretory IgA ;; A dimer with a secretory component that resists proteolysis; it blocks microbial adherence on mucosal surfaces.
+D: IgE ;; Mediates type I hypersensitivity.
+PEARL: IgG crosses the placenta; IgM first responder; IgA secretions; IgE allergy.
+
+### 02 | FK5 | DTP | 2 | application
+P: age=45 | sex=F | cc=Painful mouth for 3 months | hx=Recently noticed skin blisters | meds=None | vitals=Normal | find=Widespread erosions on buccal mucosa and gingiva; gentle pressure on normal-looking mucosa causes the epithelium to slough (positive Nikolsky sign)
+S: Biopsy with direct immunofluorescence would most likely show:
+*A: Intercellular (chicken-wire) IgG deposition within the epithelium ;; Pemphigus vulgaris: autoantibodies against desmoglein 3 cause suprabasilar acantholysis with a net-like IgG pattern.
+B: Linear IgG/C3 deposition along the basement membrane ;; Typical of mucous membrane pemphigoid (subepithelial split).
+C: Shaggy fibrinogen at the basement membrane ;; Typical of lichen planus.
+D: No immunoreactants ;; Expected in aphthous ulcers or trauma.
+PEARL: Pemphigus = intraepithelial (acantholysis, Tzanck cells), potentially fatal. Pemphigoid = subepithelial, eye scarring risk.
+
+### 03 | FK5 | DTP | 2 | terminology
+S: Allergic contact stomatitis to a dental material (e.g., a nickel or cinnamon reaction) is which type of hypersensitivity?
+A: Type I ;; Immediate IgE-mediated; urticaria or anaphylaxis.
+B: Type II ;; Antibody against cell-surface antigens.
+C: Type III ;; Immune-complex deposition.
+*D: Type IV ;; Delayed, T-cell mediated, appearing 24-72 h after contact.
+PEARL: ACID: Anaphylactic (I), Cytotoxic (II), Immune complex (III), Delayed (IV).
+
+### 04 | FK5 | OHM | 2 | application
+S: Which cell is the first line of host defense in the gingival sulcus and is functionally defective in several syndromes associated with severe early periodontitis?
+*A: Neutrophil (PMN) ;; PMNs migrate through the junctional epithelium; defects (LAD, Chediak-Higashi, Papillon-Lefèvre, cyclic neutropenia) produce severe periodontitis.
+B: Plasma cell ;; Dominates established chronic lesions; secretes antibodies.
+C: Mast cell ;; Mediates type I hypersensitivity.
+D: Eosinophil ;; Antiparasitic and allergy.
+PEARL: Neutrophil defects → aggressive periodontal destruction early in life.
+
+### 05 | FK5 | DTP | 2 | recall
+S: Antigens presented on MHC class II molecules are recognized by which cells?
+A: CD8+ cytotoxic T cells ;; These recognize MHC class I.
+*B: CD4+ helper T cells ;; MHC II on antigen-presenting cells (dendritic cells, macrophages, B cells) presents exogenous peptides to CD4+ T cells.
+C: Natural killer cells ;; Recognize missing MHC I.
+D: Neutrophils ;; Not MHC-restricted.
+PEARL: Rule of 8: MHC I × CD8 = 8; MHC II × CD4 = 8.
+
+### 06 | FK5 | DTP | 2 | application
+P: age=38 | sex=M | cc=White patches on tongue sides | hx=HIV positive, not on therapy | meds=None | vitals=Normal | find=Bilateral corrugated white plaques on the lateral tongue that do not wipe off; CD4 count 180 cells/µL
+S: What is the most likely diagnosis?
+A: Pseudomembranous candidiasis ;; Wipes off and is usually more widespread.
+*B: Oral hairy leukoplakia ;; EBV-associated, vertically corrugated plaques on the lateral tongue that don't wipe off; a marker of immunosuppression.
+C: Geographic tongue ;; Migrating red patches with white borders on the dorsum.
+D: Frictional keratosis ;; Related to chronic trauma; not bilateral corrugated plaques in this setting.
+PEARL: Hairy leukoplakia is not premalignant. It indicates immune decline (CD4 often <200, which defines AIDS).
+
+### 07 | FK5 | OHM | 1 | recall
+S: Which complement product is the major chemotactic factor that recruits neutrophils?
+A: C3b ;; Opsonin.
+*B: C5a ;; Potent anaphylatoxin and neutrophil chemoattractant.
+C: C1q ;; Initiates the classical pathway.
+D: C5b-9 ;; Membrane attack complex.
+PEARL: C3b opsonizes; C5a recruits; C5b-9 lyses.
+
+### 08 | FK5 | DTP | 3 | application
+S: A patient reports facial swelling, urticaria and wheezing within minutes of receiving an injection. Which immune mediator is responsible for the initial reaction?
+A: Antibody-antigen complexes deposited in vessels ;; Type III, which takes days.
+B: Sensitized T lymphocytes releasing cytokines ;; Type IV, which takes 24-72 h.
+*C: Histamine released from IgE-sensitized mast cells ;; Type I anaphylaxis; treat with IM epinephrine 0.3 mg (adult).
+D: IgM-mediated complement activation on red cells ;; Type II (e.g., transfusion reaction).
+PEARL: True allergy to amide local anesthetics is very rare. Suspect sulfite preservative (in epinephrine-containing cartridges), latex, or a vasovagal reaction.
+
+### 09 | FK5 | DTP | 2 | terminology
+S: The cell that is most abundant in the established and advanced periodontal lesion (Page and Schroeder) is the:
+A: Neutrophil ;; Dominates the initial lesion.
+B: T lymphocyte ;; Dominates the early lesion.
+*C: Plasma cell ;; B cells/plasma cells predominate in the established lesion and persist in the advanced lesion.
+D: Macrophage ;; Present but not predominant.
+PEARL: Initial (PMN) → early (T cells) → established (plasma cells/B cells) → advanced (bone loss).
+
+### 10 | FK5 | OHM | 2 | application
+S: Which statement best describes innate immunity compared with adaptive immunity?
+*A: Innate responses are rapid and non-specific and have no memory ;; Innate immunity (barriers, PMNs, macrophages, complement, NK cells) acts within hours and does not improve with re-exposure.
+B: Innate responses produce high-affinity antibodies ;; That is adaptive (B cells).
+C: Innate immunity requires prior antigen exposure ;; That is adaptive memory.
+D: Innate immunity is mediated only by T cells ;; T cells are adaptive.
+PEARL: Saliva's innate defenses: lysozyme, lactoferrin, peroxidase, histatins, mucins.

@@ -1,0 +1,71 @@
+### 01 | FK10 | DTP | 2 | recall
+S: Which phase in a dental amalgam is the weakest and most corrosion-prone, and is eliminated by high-copper alloys?
+A: Gamma (Ag3Sn) ;; The strongest phase.
+B: Gamma-1 (Ag2Hg3) ;; Matrix phase; relatively strong.
+*C: Gamma-2 (Sn7-8Hg) ;; High-copper alloys form Cu6Sn5 instead, eliminating gamma-2 and improving strength and marginal integrity.
+D: Eta (Cu6Sn5) ;; The phase that replaces gamma-2.
+PEARL: Zinc-containing amalgam + moisture contamination → delayed expansion.
+
+### 02 | FK10 | DTP | 2 | application
+S: Why does a composite resin restoration need incremental placement (≤2 mm layers) in a deep Class II preparation?
+A: To increase the C-factor ;; Incremental placement reduces it.
+*B: To ensure complete polymerization and reduce polymerization shrinkage stress ;; Light curing depth is limited; smaller increments bonded to fewer walls lower stress.
+C: Because composite expands on setting ;; It shrinks.
+D: To reduce the number of steps ;; It increases steps.
+PEARL: C-factor = bonded surfaces/unbonded surfaces. Class I has the highest C-factor (5).
+
+### 03 | FK10 | DTP | 2 | recall
+S: Which property best explains why glass ionomer is used in high-caries-risk patients?
+A: Highest compressive strength of all restoratives ;; It is relatively weak.
+B: Excellent esthetics ;; Inferior to composite.
+*C: Fluoride release and recharge, and chemical bonding to tooth (via carboxyl groups with calcium) ;; Useful for root caries, Class V, ART, primary teeth.
+D: No moisture sensitivity ;; It is sensitive to early moisture and desiccation.
+PEARL: RMGI = better strength and working time; still releases fluoride.
+
+### 04 | FK10 | DTP | 3 | application
+S: When etching dentin with 37% phosphoric acid in a total-etch technique, what is the purpose of leaving the dentin moist before applying primer?
+A: To dilute the acid ;; Acid is rinsed off.
+*B: To prevent collagen collapse so the resin can infiltrate and form a hybrid layer ;; Overdrying collapses the collagen network and reduces bond strength.
+C: To remove the smear layer ;; Already removed by etching.
+D: To prevent postoperative sensitivity from fluoride ;; Unrelated.
+PEARL: Enamel: dry frosty appearance. Dentin: glistening, moist ("wet bonding").
+
+### 05 | FK10 | DTP | 2 | recall
+S: Which impression material has the best dimensional stability and can be poured more than once and after a delay?
+A: Irreversible hydrocolloid (alginate) ;; Must be poured within ~10 minutes (syneresis/imbibition).
+B: Polysulfide ;; Releases water; pour within 1 hour.
+C: Condensation silicone ;; Releases alcohol; shrinks.
+*D: Addition silicone (polyvinyl siloxane) ;; Excellent stability; wait 30-60 min before pouring if it releases hydrogen gas (unless it contains a scavenger).
+PEARL: Latex gloves inhibit PVS set (sulfur); use vinyl or nitrile.
+
+### 06 | FK10 | DTP | 2 | application
+S: Which cement is best known for an obtundent (sedative) effect on the pulp but should be avoided under composite restorations?
+A: Zinc phosphate ;; Low initial pH; irritant.
+*B: Zinc oxide-eugenol ;; Eugenol is soothing but inhibits polymerization of resins.
+C: Resin cement ;; No sedative effect.
+D: Glass ionomer ;; Not sedative; fluoride.
+PEARL: Use non-eugenol temporary cement if a resin-bonded restoration will follow.
+
+### 07 | FK10 | DTP | 2 | terminology
+S: The ability of a material to be drawn into a wire without fracture is called:
+A: Malleability ;; Ability to be hammered into a sheet (compressive).
+*B: Ductility ;; Gold is the most ductile and malleable metal.
+C: Resilience ;; Energy absorbed up to the proportional limit.
+D: Toughness ;; Energy absorbed to fracture.
+PEARL: Modulus of elasticity = stiffness (slope of the stress-strain curve).
+
+### 08 | FK10 | DTP | 2 | application
+S: Which material for an all-ceramic posterior crown offers the highest flexural strength?
+A: Feldspathic porcelain ;; Weakest; esthetic veneers.
+B: Leucite-reinforced glass ceramic ;; Moderate strength.
+C: Lithium disilicate ;; ~360-400 MPa; strong and esthetic.
+*D: Zirconia (Y-TZP) ;; Highest (>900 MPa); transformation toughening; ideal for posterior crowns and bruxers.
+PEARL: Lithium disilicate can be etched with HF and bonded; zirconia cannot be HF etched (use MDP primer).
+
+### 09 | FK10 | DTP | 2 | recall
+S: Which gypsum product best combines high strength with LOW setting expansion for accurate dies?
+A: Type II plaster ;; Weak, high water/powder ratio; used for study models and mounting.
+B: Type III dental stone ;; Moderate strength; working casts for dentures.
+*C: Type IV die stone (high strength, low expansion) ;; Best combination of strength and dimensional accuracy for dies.
+D: Type V die stone (high strength, high expansion) ;; Strongest, but its HIGH expansion compensates for base-metal alloy shrinkage.
+PEARL: Type IV = high strength, low expansion. Type V = highest strength, high expansion.

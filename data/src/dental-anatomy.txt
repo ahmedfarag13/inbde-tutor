@@ -1,0 +1,79 @@
+### 01 | FK4 | DTP | 1 | recall
+S: Using the Universal Numbering System, which tooth is the permanent maxillary right first molar?
+A: #14 ;; Maxillary left first molar.
+*B: #3 ;; Universal counts from #1 (maxillary right third molar) to #16 (maxillary left third molar), then #17-32 on the mandible from left to right.
+C: #19 ;; Mandibular left first molar.
+D: #30 ;; Mandibular right first molar.
+PEARL: FDI: maxillary right first molar = 16. Primary universal: A-T.
+
+### 02 | FK4 | DTP | 2 | recall
+S: Which permanent tooth most commonly has two roots (buccal and lingual)?
+A: Maxillary second premolar ;; Usually one root.
+B: Mandibular first premolar ;; Usually one root (sometimes bifurcated).
+*C: Maxillary first premolar ;; The only premolar typically with two roots (buccal and palatal).
+D: Mandibular canine ;; Usually one root; occasionally bifurcated.
+PEARL: Mandibular canine is the anterior tooth most likely to have two roots; mandibular incisors often have two canals.
+
+### 03 | FK4 | DTP | 2 | application
+S: Which tooth often has a Y-shaped occlusal groove pattern and three cusps (two lingual)?
+A: Mandibular first premolar ;; Has a large buccal cusp and a small nonfunctional lingual cusp.
+B: Maxillary second premolar ;; Two cusps of nearly equal height.
+C: Maxillary first molar ;; Four cusps plus the cusp of Carabelli.
+*D: Mandibular second premolar (three-cusp type) ;; Most common form; Y groove; the two-cusp type shows H or U patterns.
+PEARL: Mandibular first premolar often has a mesiolingual groove.
+
+### 04 | FK4 | DTP | 2 | recall
+S: The cusp of Carabelli is found on the:
+*A: Mesiolingual cusp of the maxillary first molar ;; A fifth cusp, a nonfunctional tubercle.
+B: Distobuccal cusp of the mandibular first molar ;; Not its location.
+C: Lingual surface of the maxillary lateral incisor ;; Cingulum/lingual pit area; site of dens invaginatus.
+D: Buccal surface of the mandibular second molar ;; Not its location.
+PEARL: Maxillary first molar: oblique ridge connects the mesiolingual and distobuccal cusps.
+
+### 05 | FK4 | DTP | 2 | application
+S: Which permanent tooth is the largest in the arch by crown size and has five cusps, with the distal cusp the smallest?
+A: Maxillary first molar ;; Four main cusps.
+*B: Mandibular first molar ;; Three buccal (MB, DB, D) and two lingual cusps; usually two roots (mesial and distal).
+C: Mandibular second molar ;; Four cusps, + groove pattern.
+D: Maxillary canine ;; Longest tooth, not largest crown.
+PEARL: Mandibular first molar mesial root usually has two canals (MB, ML).
+
+### 06 | FK4 | DTP | 1 | recall
+S: How many teeth are in the complete primary dentition?
+A: 32 ;; Permanent dentition.
+B: 24 ;; Incorrect.
+*C: 20 ;; Per quadrant: two incisors, one canine, two molars. No primary premolars.
+D: 28 ;; Permanent dentition without third molars.
+PEARL: Primary teeth are succeeded by permanent incisors, canines and premolars; permanent molars are not succedaneous.
+
+### 07 | FK4 | DTP | 2 | application
+S: Which primary tooth has a prominent mesiobuccal cervical ridge and looks unlike any other tooth?
+A: Primary maxillary second molar ;; Resembles the permanent maxillary first molar.
+B: Primary mandibular second molar ;; Resembles the permanent mandibular first molar.
+*C: Primary mandibular first molar ;; Unique; prominent mesial cervical ridge; mesial marginal ridge is well developed.
+D: Primary maxillary canine ;; Sharp, longer mesial cusp ridge.
+PEARL: Primary molars: thin enamel, big pulps, flared roots, prominent cervical bulges → important for cavity prep and crowns.
+
+### 08 | FK4 | DTP | 2 | recall
+S: Normal eruption of the permanent mandibular central incisors and first molars occurs at about:
+A: 2-3 years ;; Primary second molars.
+*B: 6-7 years ;; First molars and mandibular central incisors erupt first.
+C: 9-10 years ;; Approximate for mandibular canines and first premolars.
+D: 11-13 years ;; Second molars and maxillary canines.
+PEARL: Permanent sequences — mandible: 6-1-2-3-4-5-7; maxilla: 6-1-2-4-5-3-7.
+
+### 09 | FK4 | DTP | 3 | application
+S: The height of contour on the facial surface of most teeth is located in the:
+A: Occlusal third for all teeth ;; Not on the facial surface.
+*B: Cervical third ;; Facial contours are cervical; lingual contours are cervical for anteriors and middle third for posteriors (mandibular molars at the middle third lingually).
+C: Middle third for all surfaces ;; Only for posterior lingual surfaces.
+D: Incisal third ;; Not on the facial surfaces.
+PEARL: Overcontoured restorations promote plaque accumulation and gingival inflammation.
+
+### 10 | FK4 | DTP | 2 | terminology
+S: In the FDI system, what is the designation for the primary mandibular left second molar?
+A: 85 ;; Primary mandibular right second molar.
+B: 65 ;; Primary maxillary left second molar.
+C: 37 ;; Permanent mandibular left second molar.
+*D: 75 ;; Quadrants 5-8 are primary (5 UR, 6 UL, 7 LL, 8 LR); second molar = 5. In Universal it is K.
+PEARL: Palmer uses a grid symbol with numbers or letters per quadrant.

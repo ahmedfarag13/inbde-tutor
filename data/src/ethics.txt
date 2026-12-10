@@ -1,0 +1,74 @@
+### 01 | FK1 | PP | 2 | terminology
+S: Which ADA ethical principle requires the dentist to respect the patient's right to make decisions about their own treatment?
+*A: Patient autonomy ("self-governance") ;; Includes informed consent and confidentiality.
+B: Nonmaleficence ("do no harm") ;; Avoiding harm; referral when beyond competence.
+C: Beneficence ("do good") ;; Promoting patient welfare.
+D: Justice ("fairness") ;; Fair treatment of all.
+E: Veracity ("truthfulness") ;; Honesty; no false advertising.
+PEARL: The five principles of the ADA Code: autonomy, nonmaleficence, beneficence, justice, veracity.
+
+### 02 | FK1 | PP | 2 | application
+P: age=45 | sex=M | cc=Wants extraction of a restorable tooth | hx=Healthy | meds=None | vitals=Normal | find=#14 has moderate caries; restorable; patient refuses RCT and crown due to cost after hearing all options
+S: What is the most appropriate action?
+A: Refuse to extract because it is not the best treatment ;; Patient may choose an acceptable alternative.
+*B: Explain risks, benefits and alternatives, document the informed decision, and extract if it is an acceptable treatment option ;; Respects autonomy; extraction is a legitimate option.
+C: Perform the RCT anyway ;; Battery without consent.
+D: Tell him to find another dentist ;; Abandonment risk.
+PEARL: Informed refusal must be documented too.
+
+### 03 | FK1 | PP | 2 | application
+S: A new patient's radiographs reveal that a previous dentist's restorations are clearly substandard. According to the ADA Code, the dentist should:
+A: Tell the patient the previous dentist was negligent ;; Unjustified criticism is unethical.
+*B: Inform the patient of the present oral health status without disparaging comments; consult the previous dentist if appropriate ;; Justifiable criticism; report gross or continual faulty treatment to the appropriate agency.
+C: Say nothing ;; Patient has a right to know their status.
+D: Report the dentist to the police ;; Not appropriate.
+PEARL: "Justifiable criticism" section of the ADA Code (veracity/autonomy).
+
+### 04 | FK1 | PP | 2 | recall
+S: Under HIPAA, which disclosure of protected health information is permitted without patient authorization?
+*A: Sharing information with another provider for treatment purposes ;; Treatment, payment and health care operations (TPO).
+B: Posting a patient's before-after photos on social media ;; Requires authorization.
+C: Telling the patient's employer about treatment ;; Requires authorization.
+D: Selling patient lists to marketers ;; Prohibited without authorization.
+PEARL: Minimum necessary standard applies except for treatment.
+
+### 05 | FK1 | PP | 2 | application
+S: A dentist wants to end the relationship with a non-compliant patient who is mid-treatment. To avoid abandonment, the dentist should:
+A: Simply stop scheduling appointments ;; Abandonment.
+*B: Give written notice, complete or stabilize current care, offer emergency care for a reasonable period, and help transfer records ;; Protects the patient's health.
+C: Keep the patient's records until fees are paid ;; Records cannot be withheld for nonpayment.
+D: Dismiss the patient by phone only ;; Document in writing.
+PEARL: Patients may not be dismissed for discriminatory reasons (e.g., HIV status).
+
+### 06 | FK1 | PP | 2 | recall
+S: Which situation constitutes a valid informed consent?
+A: A patient under sedation signs the form ;; Impaired capacity.
+B: The hygienist gives consent for the patient ;; Consent must come from the patient or legal guardian.
+*C: A competent adult receives information on diagnosis, nature of treatment, risks, benefits and alternatives (including no treatment) and agrees voluntarily ;; Elements of informed consent.
+D: A patient signs a blank form ;; Not informed.
+PEARL: Minors: parent or legal guardian consents (exceptions vary by state).
+
+### 07 | FK1 | PP | 2 | application
+S: A dentist bills insurance for a crown on the date of preparation rather than the delivery date to get coverage before the policy ends. This is:
+A: Acceptable if the patient agrees ;; Still fraudulent.
+*B: Unethical and fraudulent (misrepresenting service dates) ;; Veracity violation.
+C: Required by insurance companies ;; No.
+D: Ethical because it benefits the patient ;; Still fraud.
+PEARL: Also unethical: waiving copayments while billing the insurer the full fee (overbilling).
+
+### 08 | FK1 | PP | 3 | application
+P: age=38 | sex=M | cc=Routine | hx=HIV positive, viral load undetectable | meds=Antiretroviral therapy | vitals=Normal | find=Needs routine restorative care
+S: What is the dentist's ethical and legal obligation?
+A: Refer to a specialist only because of the HIV status ;; Discriminatory.
+*B: Treat the patient using standard precautions like any other patient ;; ADA Code and ADA (Americans with Disabilities Act) prohibit refusal based on HIV status.
+C: Schedule only at the end of the day ;; Unnecessary with standard precautions.
+D: Use double gloves and additional precautions only for this patient ;; Standard precautions apply to all.
+PEARL: Undetectable = untransmittable (sexual transmission); occupational risk ~0.3%.
+
+### 09 | FK1 | PP | 2 | terminology
+S: Which legal term describes a dentist touching a patient without consent?
+A: Negligence ;; Failure to meet the standard of care.
+*B: Battery ;; Intentional unconsented touching.
+C: Assault ;; Threat or attempt causing fear of harm.
+D: Defamation ;; Damaging reputation.
+PEARL: Malpractice requires duty, breach, causation and damages.

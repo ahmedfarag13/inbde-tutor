@@ -66,6 +66,27 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
+// Deterministic shuffle per question id so the correct answer is spread evenly over A-E,
+// while ids and order stay stable between builds (saved attempts keep pointing at the same option).
+function seeded(str) {
+  let h = 2166136261;
+  for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return () => {
+    h ^= h << 13; h ^= h >>> 17; h ^= h << 5;
+    return (h >>> 0) / 4294967296;
+  };
+}
+for (const q of bank) {
+  const rnd = seeded(q.id);
+  const idx = q.options.map((_, i) => i);
+  for (let i = idx.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [idx[i], idx[j]] = [idx[j], idx[i]];
+  }
+  q.options = idx.map((i) => q.options[i]);
+  q.why = idx.map((i) => q.why[i]);
+  q.answer = idx.indexOf(q.answer);
+}
 fs.mkdirSync(path.join(root, "data/questions"), { recursive: true });
 fs.writeFileSync(path.join(root, "data/questions/bank.json"), JSON.stringify(bank));
 const byTopic = {};

@@ -1,0 +1,82 @@
+### 01 | FK3 | DTP | 2 | recall
+S: Cleidocranial dysplasia is caused by a mutation in which gene?
+A: MSX1 ;; Associated with tooth agenesis (hypodontia) and orofacial clefts.
+B: PAX9 ;; Associated with molar agenesis.
+C: FGFR2 ;; Craniosynostosis syndromes (Crouzon, Apert).
+*D: RUNX2 ;; RUNX2 (CBFA1) controls osteoblast differentiation. Features: absent/hypoplastic clavicles, open fontanelles, supernumerary teeth, delayed eruption.
+PEARL: Cleidocranial dysplasia = many unerupted supernumerary teeth + patient can bring shoulders together.
+
+### 02 | FK3 | DTP | 2 | application
+P: age=9 | sex=M | cc=Teeth are "brown and wearing away" | hx=Father has similar teeth | meds=None | vitals=Normal | find=All teeth amber-gray, opalescent; enamel chipping off; radiographs show bulbous crowns, short roots and obliterated pulp chambers
+S: What is the most likely diagnosis?
+A: Amelogenesis imperfecta, hypoplastic type ;; Enamel is thin, but the pulp chambers are normal.
+B: Dentin dysplasia type I ;; "Rootless teeth" with normal-looking crowns.
+*C: Dentinogenesis imperfecta ;; Autosomal dominant: opalescent teeth, bulbous crowns, cervical constriction, pulp obliteration. Can accompany osteogenesis imperfecta.
+D: Regional odontodysplasia ;; "Ghost teeth", localized to a region, not inherited.
+PEARL: DI = abnormal DENTIN (DSPP gene); pulps obliterate. AI = abnormal ENAMEL; pulps normal.
+
+### 03 | FK3 | DTP | 2 | terminology
+S: A trait passed from an affected father to all of his daughters and none of his sons follows which pattern?
+A: Autosomal dominant ;; Sons would also be affected (50%).
+B: Autosomal recessive ;; Both parents carriers; sexes affected equally.
+*C: X-linked dominant ;; The father's single X goes to every daughter, never to sons. Example: X-linked hypophosphatemic rickets.
+D: Mitochondrial ;; Passed only from mothers.
+PEARL: X-linked recessive (e.g., hemophilia A, ectodermal dysplasia hypohidrotic) = mostly males; carrier mothers.
+
+### 04 | FK3 | DTP | 2 | application
+P: age=7 | sex=M | cc=Missing teeth | hx=Overheats easily, cannot sweat | meds=None | vitals=Normal | find=Sparse fine hair, few conically shaped teeth, frontal bossing
+S: The most likely diagnosis and inheritance pattern are:
+A: Down syndrome; trisomy 21 ;; Features include macroglossia and delayed eruption, not anhidrosis.
+B: Cleidocranial dysplasia; autosomal dominant ;; Supernumerary teeth, not hypodontia.
+C: Gardner syndrome; autosomal dominant ;; Osteomas, supernumerary teeth, colon polyps.
+*D: Hypohidrotic ectodermal dysplasia; X-linked recessive (most commonly) ;; Ectodermal structures (hair, teeth, sweat glands) are affected. Requires early prosthodontic rehab.
+PEARL: Ectodermal dysplasia: hypodontia + conical teeth + heat intolerance.
+
+### 05 | FK3 | DTP | 3 | application
+S: Gardner syndrome is clinically important to the dentist because jaw osteomas and supernumerary teeth may signal:
+A: Increased risk of osteosarcoma of the jaws ;; Not the main concern.
+B: Medication-related osteonecrosis ;; Unrelated.
+*C: Intestinal polyps with nearly 100% risk of colorectal carcinoma ;; APC mutation (familial adenomatous polyposis variant). The dentist may be the first to recognize it.
+D: Multiple basal cell carcinomas ;; Gorlin syndrome.
+PEARL: Gorlin (PTCH1): multiple OKCs + basal cell carcinomas + bifid ribs + calcified falx.
+
+### 06 | FK3 | DTP | 2 | recall
+S: Multiple odontogenic keratocysts in a young patient should raise suspicion for:
+A: Peutz-Jeghers syndrome ;; Perioral melanotic macules + GI hamartomatous polyps.
+*B: Nevoid basal cell carcinoma (Gorlin) syndrome ;; PTCH1 mutation; autosomal dominant.
+C: McCune-Albright syndrome ;; Polyostotic fibrous dysplasia, café-au-lait spots, endocrinopathy.
+D: Sturge-Weber syndrome ;; Port-wine stain along the trigeminal nerve distribution.
+PEARL: OKC = high recurrence; parakeratinized lining with palisaded basal layer.
+
+### 07 | FK3 | DTP | 1 | recall
+S: Down syndrome results from:
+A: Monosomy X ;; Turner syndrome.
+B: Deletion on chromosome 22 ;; DiGeorge/velocardiofacial syndrome.
+C: XXY karyotype ;; Klinefelter syndrome.
+*D: Trisomy 21 ;; Oral features: macroglossia, fissured tongue, delayed eruption, hypodontia, early severe periodontitis, class III tendency.
+PEARL: Down syndrome: congenital heart defects (screen for prophylaxis need), atlantoaxial instability.
+
+### 08 | FK3 | DTP | 2 | application
+S: Both parents are carriers of an autosomal recessive trait. What is the chance their child is affected?
+A: 0% ;; Incorrect.
+*B: 25% ;; Aa × Aa → 1 AA : 2 Aa : 1 aa; affected = aa = 1/4.
+C: 50% ;; This is the carrier chance (2/4) or an AD affected parent.
+D: 100% ;; Only if both parents are affected.
+PEARL: Autosomal recessive examples: Papillon-Lefèvre syndrome (CTSC), hypophosphatasia (severe form), cystic fibrosis.
+
+### 09 | FK3 | DTP | 3 | application
+P: age=4 | sex=F | cc=Baby teeth falling out | hx=Healthy; no trauma | meds=None | vitals=Normal | find=Premature exfoliation of mandibular incisors with intact roots; low serum alkaline phosphatase
+S: What is the most likely diagnosis?
+A: Papillon-Lefèvre syndrome ;; Early tooth loss with palmar-plantar hyperkeratosis.
+B: Langerhans cell histiocytosis ;; "Floating teeth"; ALP is normal.
+C: Cyclic neutropenia ;; Periodic infections and ulcers.
+*D: Hypophosphatasia ;; Deficient tissue-nonspecific ALP → absent cementum → teeth exfoliate with roots intact.
+PEARL: Premature primary tooth loss with intact roots → check ALP.
+
+### 10 | FK3 | DTP | 2 | terminology
+S: The term "penetrance" in genetics refers to:
+A: The range of severity among people with the same genotype ;; That is expressivity.
+B: The age at which symptoms appear ;; Onset.
+*C: The proportion of individuals with a genotype who show the phenotype ;; Incomplete penetrance means some carriers appear unaffected.
+D: The likelihood that a mutation is new ;; De novo mutation rate.
+PEARL: Penetrance = all-or-none per person; expressivity = degree.

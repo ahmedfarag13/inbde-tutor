@@ -1,0 +1,89 @@
+### 01 | FK8 | OHM | 2 | calculation
+S: How many milligrams of lidocaine are in one 1.8 mL cartridge of 2% lidocaine with 1:100,000 epinephrine?
+A: 18 mg ;; That would be a 1% solution.
+*B: 36 mg ;; 2% = 20 mg/mL; 20 mg/mL × 1.8 mL = 36 mg.
+C: 72 mg ;; That would be a 4% solution (like articaine).
+D: 3.6 mg ;; Decimal error.
+PEARL: % × 10 = mg/mL. 4% articaine cartridge = 72 mg; 3% mepivacaine = 54 mg.
+
+### 02 | FK8 | OHM | 3 | calculation
+P: age=6 | sex=M | cc=Multiple extractions planned | hx=Healthy | meds=None | vitals=Weight 20 kg | find=Treatment under local anesthesia with 2% lidocaine with 1:100,000 epinephrine
+S: Using a maximum dose of 7 mg/kg, what is the maximum number of cartridges for this child?
+A: 2 ;; Too conservative per the calculation (but always use the lowest effective dose).
+*B: 3.8 (about 3.5 cartridges for practical safety) ;; 7 mg/kg × 20 kg = 140 mg; 140 ÷ 36 mg = 3.9 cartridges. Stay below this.
+C: 7 ;; This would be 252 mg, a toxic dose for 20 kg.
+D: 10 ;; Grossly toxic.
+PEARL: Children: always calculate by weight. Toxicity: CNS excitation (tremor, seizures), then depression.
+
+### 03 | FK8 | OHM | 2 | application
+S: Why is it difficult to achieve local anesthesia in a tooth with an acute abscess?
+A: Inflamed tissue has more sodium channels that are resistant to all drugs ;; Not the classic explanation (though nociceptor sensitization contributes).
+*B: The acidic pH increases the ionized fraction of the anesthetic, so less un-ionized base can cross the nerve membrane ;; Low pH → more cationic form, less diffusion.
+C: Infection degrades the epinephrine ;; Not the principle.
+D: Pus physically blocks the needle ;; Not the mechanism.
+PEARL: Remedy: regional block away from the infected site (e.g., IANB, Gow-Gates) rather than infiltration into infected tissue.
+
+### 04 | FK8 | OHM | 2 | recall
+S: Which local anesthetic is an amide but is metabolized primarily in the plasma because of its thiophene ring and ester side chain?
+A: Lidocaine ;; Hepatic metabolism.
+B: Bupivacaine ;; Hepatic metabolism; long acting.
+*C: Articaine ;; The ester side chain is hydrolyzed by plasma esterases, giving a short half-life (~20-30 min).
+D: Mepivacaine ;; Hepatic metabolism.
+PEARL: Esters (procaine, benzocaine, tetracaine) → plasma cholinesterase → PABA (allergy).
+
+### 05 | FK8 | OHM | 2 | application
+P: age=24 | sex=F | cc=Pain after third molar extraction | hx=Healthy | meds=None | vitals=Normal | find=Moderate to severe post-surgical pain expected
+S: Which analgesic regimen has the strongest evidence for acute dental pain in a healthy adult?
+A: Hydrocodone 5 mg + acetaminophen 300 mg every 4-6 h ;; Opioid combinations are less effective than the NSAID/acetaminophen combination and carry misuse risk.
+*B: Ibuprofen 400 mg + acetaminophen 500 mg (or 1,000 mg) together every 6 h ;; ADA/AHRQ-supported first line; superior to opioid combinations for dental pain.
+C: Tramadol 50 mg alone ;; Weaker and has serotonergic interactions.
+D: Aspirin 81 mg ;; Antiplatelet dose; inadequate analgesia.
+PEARL: Ibuprofen + acetaminophen first; reserve opioids for rare severe cases, shortest duration.
+
+### 06 | FK8 | DTP | 2 | recall
+S: Toxic doses of prilocaine (and articaine) can cause which adverse effect?
+A: Malignant hyperthermia ;; Triggered by volatile anesthetics and succinylcholine.
+*B: Methemoglobinemia ;; The metabolite o-toluidine oxidizes hemoglobin; signs include cyanosis unresponsive to O2. Treat with IV methylene blue.
+C: Serotonin syndrome ;; Seen with serotonergic drug combinations.
+D: Agranulocytosis ;; Not an LA effect.
+PEARL: Avoid prilocaine in patients with congenital methemoglobinemia, anemia or respiratory failure.
+
+### 07 | FK8 | DTP | 2 | application
+S: Which signs best identify an opioid overdose?
+*A: Pinpoint pupils, respiratory depression, decreased consciousness ;; The classic opioid toxidrome; give naloxone (IN 4 mg or IM 0.4 mg) and support ventilation.
+B: Dilated pupils, tachycardia, hyperthermia ;; Sympathomimetic or anticholinergic toxidrome.
+C: Muscle rigidity and hyperthermia after succinylcholine ;; Malignant hyperthermia.
+D: Seizures and tinnitus ;; Local anesthetic or salicylate toxicity.
+PEARL: Naloxone's duration may be shorter than the opioid's, so monitor and redose.
+
+### 08 | FK8 | OHM | 1 | recall
+S: NSAIDs reduce pain and inflammation primarily by inhibiting:
+A: Lipoxygenase ;; Leukotriene pathway; not the main NSAID target.
+*B: Cyclooxygenase (COX-1 and COX-2) ;; Blocking prostaglandin synthesis reduces inflammation, pain and fever.
+C: Phospholipase A2 ;; Inhibited (indirectly) by corticosteroids.
+D: Mu-opioid receptors ;; Opioid target.
+PEARL: COX-1 inhibition → GI ulcers and antiplatelet effect. Avoid NSAIDs in late pregnancy, GI bleeding history, and severe renal disease.
+
+### 09 | FK8 | OHM | 2 | calculation
+S: What is the maximum daily dose of acetaminophen for a healthy adult, and the main organ at risk in overdose?
+A: 1 g/day; kidney ;; Wrong on both.
+B: 2 g/day; heart ;; Wrong organ.
+*C: 4 g/day; liver ;; Hepatotoxicity from NAPQI when glutathione is depleted. Lower the limit (~2-3 g) with alcohol use or liver disease. Antidote: N-acetylcysteine.
+D: 8 g/day; liver ;; Double the safe maximum.
+PEARL: Watch for hidden acetaminophen in combination products.
+
+### 10 | FK8 | OHM | 2 | application
+S: Bupivacaine 0.5% with 1:200,000 epinephrine is chosen for a long surgical procedure mainly because of its:
+A: Fast onset ;; Bupivacaine has a slow onset (high pKa).
+*B: Long duration from high lipid solubility and protein binding ;; Pulpal ~1.5-7 h and soft tissue up to 12 h; useful for postoperative pain control.
+C: Lack of cardiotoxicity ;; Bupivacaine is the most cardiotoxic LA.
+D: Safety in young children ;; Not recommended in young children (prolonged soft-tissue anesthesia → lip biting).
+PEARL: Protein binding → duration; pKa → onset; lipid solubility → potency.
+
+### 11 | FK8 | OHM | 3 | application
+S: A drug with a narrow therapeutic index is best described as one in which:
+A: The effective dose is far below the toxic dose ;; That is a wide therapeutic index.
+*B: The toxic dose is close to the effective dose ;; TI = TD50/ED50; small TI (warfarin, digoxin, lithium, phenytoin) requires monitoring.
+C: The drug has no side effects ;; Unrelated.
+D: The drug must be given intravenously ;; Unrelated.
+PEARL: Narrow-TI drugs are the dangerous ones for interactions (e.g., macrolides + warfarin).

@@ -1,0 +1,72 @@
+### 01 | FK4 | DTP | 1 | terminology
+S: In Angle's Class I molar relationship, the mesiobuccal cusp of the maxillary first molar occludes in the:
+*A: Buccal groove of the mandibular first molar ;; This defines Class I (neutroclusion).
+B: Embrasure between the mandibular first and second premolars ;; Class II (distoclusion) region.
+C: Distal pit of the mandibular second molar ;; Not a standard description.
+D: Mesial marginal ridge of the mandibular first molar ;; Not Class I.
+PEARL: Class II: maxillary MB cusp is mesial to the mandibular buccal groove. Class III: distal.
+
+### 02 | FK4 | DTP | 2 | application
+S: Which cusps are the supporting (centric holding, stamp) cusps in normal occlusion?
+A: Maxillary buccal and mandibular lingual cusps ;; These are the nonsupporting (shearing) cusps.
+B: All buccal cusps ;; Incorrect.
+*C: Maxillary lingual and mandibular buccal cusps ;; These cusps occlude into the opposing fossae and marginal ridges.
+D: All lingual cusps ;; Incorrect.
+PEARL: Restorations on supporting cusps need extra reduction and strength.
+
+### 03 | FK4 | DTP | 2 | application
+S: During a right lateral excursion with canine guidance, which side is the working side and what contacts?
+A: Left side; left canines ;; Left is the nonworking (balancing) side.
+*B: Right side; right canines only, with posterior teeth disoccluding ;; The side the mandible moves toward is the working side.
+C: Right side; all posterior teeth contact ;; That is group function, not canine guidance.
+D: Left side; left molars ;; Nonworking contacts are interferences.
+PEARL: Nonworking-side interferences are the most damaging. Lateral excursions in complete dentures need balanced occlusion.
+
+### 04 | FK4 | DTP | 2 | terminology
+S: The anteroposterior curvature of the occlusal plane, concave upward when viewed from the side, is the:
+A: Curve of Wilson ;; Mediolateral curvature (side to side).
+*B: Curve of Spee ;; Seen in the sagittal plane.
+C: Bonwill triangle ;; A 4-inch equilateral triangle between condyles and incisal point.
+D: Balkwill angle ;; Angle between the Bonwill triangle and occlusal plane.
+PEARL: Wilson = side to side (W for width).
+
+### 05 | FK4 | DTP | 3 | application
+S: Which muscle is primarily responsible for protruding the mandible and pulling the articular disc forward?
+A: Temporalis (posterior fibers) ;; Retrudes the mandible.
+B: Masseter ;; Elevates.
+C: Medial pterygoid ;; Elevates and assists lateral movement.
+*D: Lateral pterygoid (inferior head; superior head attaches to the disc) ;; Inferior head protrudes and depresses; bilateral action = protrusion.
+PEARL: Unilateral lateral pterygoid → mandible moves toward the opposite side.
+
+### 06 | FK4 | DTP | 2 | application
+P: age=29 | sex=F | cc=Jaw clicking | hx=Stress; clenches at night | meds=None | vitals=Normal | find=Reciprocal click on opening and closing of the right TMJ; full opening of 46 mm; no pain
+S: The most likely condition is:
+*A: Anterior disc displacement with reduction ;; The disc slips back onto the condyle when opening (click) and displaces again on closing (reciprocal click).
+B: Anterior disc displacement without reduction (closed lock) ;; Opening would be limited (often <35 mm) and deviates toward the affected side.
+C: Ankylosis of the TMJ ;; Severe limitation.
+D: Condylar fracture ;; History of trauma; deviation and malocclusion.
+PEARL: Painless clicking with normal opening usually needs no treatment beyond monitoring.
+
+### 07 | FK4 | DTP | 2 | recall
+S: The first movement of the condyle during jaw opening (the first ~20-25 mm) is mainly:
+A: Translation in the upper joint space ;; Occurs later in wider opening.
+*B: Rotation in the lower joint space ;; Hinge movement between condyle and disc.
+C: Lateral shift ;; Bennett movement occurs in lateral excursion.
+D: Retrusion ;; Not during opening.
+PEARL: Lower joint space = rotation; upper joint space = translation (gliding).
+
+### 08 | FK4 | DTP | 2 | terminology
+S: The position of the mandible in which the condyles are in their most anterosuperior position against the posterior slopes of the articular eminences, independent of tooth contact, is:
+A: Maximum intercuspation ;; Determined by the teeth.
+B: Vertical dimension of rest ;; A vertical position, not condylar.
+*C: Centric relation ;; Reproducible, bone-braced, used for complete dentures and full-mouth rehabilitation.
+D: Protrusive position ;; Forward movement.
+PEARL: Freeway space (interocclusal rest space) ≈ 2-4 mm: VDR − VDO.
+
+### 09 | FK4 | DTP | 3 | application
+S: Increasing the steepness of the articular eminence (condylar guidance) allows which change in posterior tooth form without creating eccentric interferences?
+A: Flatter cusps ;; Steeper guidance permits taller, not flatter, cusps.
+*B: Taller cusps ;; Steeper condylar guidance separates posterior teeth more in excursions.
+C: Wider occlusal tables ;; Not related.
+D: Shorter anterior teeth ;; Opposite effect on guidance.
+PEARL: Steeper anterior guidance (more overbite/less overjet) also permits taller cusps.

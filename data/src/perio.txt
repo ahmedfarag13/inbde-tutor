@@ -1,0 +1,91 @@
+### 01 | FK9 | DTP | 2 | terminology
+S: In the 2017 AAP/EFP classification of periodontitis, what does the GRADE describe?
+A: The severity and complexity of management ;; That is the STAGE.
+*B: The rate of progression and risk of future progression (with modifiers such as smoking and diabetes) ;; Grade A slow, B moderate, C rapid.
+C: Whether disease is localized or generalized ;; That is EXTENT (<30% vs ≥30% of teeth).
+D: The number of teeth lost to periodontitis ;; This is a stage factor.
+E: The probing depth at the deepest site ;; A complexity factor within staging.
+PEARL: STAGE = Severity (how bad now). GRADE = Growth (how fast).
+
+### 02 | FK9 | DTP | 3 | application
+P: age=48 | sex=M | cc=Bleeding gums | hx=Smokes 15 cigarettes/day; no diabetes | meds=None | vitals=BP 126/80 | find=Generalized interdental CAL 3-4 mm at the worst sites; radiographic bone loss into the coronal third (~25% of root length); no tooth loss due to periodontitis; max PD 5 mm
+S: What is the correct stage and grade?
+A: Stage I, Grade A ;; CAL 3-4 mm exceeds Stage I (1-2 mm), and smoking ≥10/day modifies grade.
+*B: Stage II, Grade C ;; CAL 3-4 mm, coronal-third bone loss, PD ≤5 mm = Stage II; smoking ≥10 cigarettes/day shifts to Grade C.
+C: Stage III, Grade B ;; Stage III needs CAL ≥5 mm or bone loss into the middle third.
+D: Stage II, Grade A ;; Ignores the smoking modifier.
+E: Stage IV, Grade C ;; Requires tooth loss ≥5 teeth or complex rehab needs.
+PEARL: Smoking <10/day → Grade B modifier; ≥10/day → Grade C. HbA1c <7% → B; ≥7% → C.
+
+### 03 | FK9 | DTP | 2 | terminology
+S: Which finding defines Stage III rather than Stage II periodontitis?
+A: Bleeding on probing at more than 30% of sites ;; BOP doesn't determine stage.
+B: Generalized gingival recession ;; Not a defining stage factor.
+*C: Interdental CAL ≥5 mm or radiographic bone loss extending to the middle third of the root or beyond ;; Plus up to 4 teeth lost from periodontitis, PD ≥6 mm, vertical bone loss ≥3 mm, furcation Class II/III.
+D: The patient smokes more than 10 cigarettes per day ;; A grade modifier.
+PEARL: Stage IV: ≥5 teeth lost, masticatory dysfunction, bite collapse, <20 teeth remaining.
+
+### 04 | FK9 | DTP | 2 | calculation
+S: A site has a probing depth of 6 mm, and the gingival margin is 2 mm apical to the CEJ (recession). What is the clinical attachment level?
+A: 4 mm ;; This subtracts the recession; recession should be added.
+*B: 8 mm ;; CAL = PD + recession when the margin is apical to the CEJ: 6 + 2 = 8 mm.
+C: 6 mm ;; Equals PD only if the margin is at the CEJ.
+D: 2 mm ;; That is just the recession.
+PEARL: If the margin is coronal to the CEJ (e.g., 2 mm), CAL = PD − 2.
+
+### 05 | FK9 | DTP | 2 | recall
+S: A Class II furcation involvement (Glickman) is described as:
+A: Incipient lesion; furcation flute palpable, no horizontal penetration ;; Class I.
+*B: A cul-de-sac with partial horizontal bone loss; the probe enters but does not pass through ;; Class II.
+C: Through-and-through bone loss but covered by soft tissue ;; Class III.
+D: Through-and-through loss visible clinically due to recession ;; Class IV.
+PEARL: Use a Nabers probe to assess furcations.
+
+### 06 | FK9 | DTP | 2 | application
+S: Tooth mobility of about 1 mm horizontally (but not vertically) is classified on the Miller index as:
+A: Class 0 ;; Physiologic mobility.
+B: Class 1 ;; Slightly more than physiologic (<1 mm).
+*C: Class 2 ;; Up to ~1 mm horizontal displacement.
+D: Class 3 ;; >1 mm horizontal and/or vertical (depressible).
+PEARL: Class 3 mobility + Class III furcation + severe bone loss → poor prognosis.
+
+### 07 | FK9 | OHM | 2 | recall
+S: Which gingival fiber group extends from the cementum over the alveolar crest to the cementum of the adjacent tooth and is involved in relapse after orthodontic rotation?
+A: Dentogingival fibers ;; From cementum into the gingival lamina propria.
+B: Alveolar crest fibers ;; A PDL group, from cementum to alveolar crest.
+*C: Transseptal fibers ;; Interdental; reform after bone loss. Circumferential supracrestal fiberotomy reduces relapse.
+D: Oblique fibers ;; The most numerous PDL fibers; resist vertical forces.
+PEARL: PDL principal fibers: alveolar crest, horizontal, oblique (most numerous), apical, interradicular.
+
+### 08 | FK9 | OHM | 2 | application
+P: age=35 | sex=M | cc=Generalized gum soreness | hx=Healthy | meds=None | vitals=Normal | find=Probing depths 2-3 mm, BOP at 40% of sites, no attachment loss, no radiographic bone loss
+S: The correct diagnosis is:
+*A: Plaque-induced gingivitis on an intact periodontium ;; BOP ≥10% with no attachment loss = gingivitis; generalized because >30% of sites.
+B: Stage I periodontitis ;; Requires interdental CAL 1-2 mm.
+C: Periodontal health ;; Requires BOP <10%.
+D: Necrotizing gingivitis ;; Would have punched-out papillae, pain and necrosis.
+PEARL: Gingival health on intact periodontium: BOP <10%, PD ≤3 mm.
+
+### 09 | FK9 | OHM | 3 | application
+S: Which procedure is most appropriate to increase the zone of keratinized gingiva and halt progressive recession on a mandibular incisor with no attached gingiva?
+A: Gingivectomy ;; Removes gingiva; contraindicated when there's no attached gingiva.
+B: Apically positioned flap ;; Requires existing keratinized tissue.
+*C: Free gingival graft ;; Harvested from the palate to create keratinized attached tissue (root coverage is limited).
+D: Osseous resective surgery ;; For bony defects.
+PEARL: For root coverage, a subepithelial connective tissue graft is the gold standard.
+
+### 10 | FK9 | OHM | 2 | recall
+S: The width of the supracrestal tissue attachment (formerly "biologic width") is about:
+A: 0.5 mm ;; Too small.
+*B: 2 mm (≈1 mm junctional epithelium + ≈1 mm connective tissue attachment) ;; Violation causes inflammation and bone loss; crown margins should be ≥3 mm from the bone crest.
+C: 5 mm ;; Too large.
+D: 4 mm ;; Too large.
+PEARL: Crown lengthening restores this space when caries or fractures extend subgingivally.
+
+### 11 | FK9 | OHM | 2 | application
+S: What is the primary goal of scaling and root planing?
+A: To remove all cementum from the root ;; Overinstrumentation is unnecessary and causes sensitivity.
+B: To eliminate all periodontal pockets ;; Not always achievable; surgery may be needed.
+*C: To remove plaque, calculus and bacterial toxins to create a biologically acceptable root surface ;; Results in reduced inflammation, shrinkage and some attachment gain. Re-evaluate at 4-6 weeks.
+D: To restore lost bone ;; Requires regenerative procedures.
+PEARL: After SRP, pockets ≥5 mm with BOP at re-evaluation → consider surgery.

@@ -1,0 +1,88 @@
+### 01 | FK1 | DTP | 1 | recall
+S: Which dental tissue is derived from oral ectoderm rather than ectomesenchyme?
+A: Dentin ;; Dentin is formed by odontoblasts derived from neural crest ectomesenchyme.
+B: Cementum ;; Cementoblasts arise from the dental follicle (ectomesenchyme).
+C: Pulp ;; The dental papilla gives rise to pulp (ectomesenchyme).
+*D: Enamel ;; Ameloblasts come from the inner enamel epithelium of the enamel organ, which is oral ectoderm.
+PEARL: Enamel = ectoderm. Everything else in the tooth = neural crest ectomesenchyme.
+
+### 02 | FK4 | DTP | 2 | terminology
+S: Which epithelial structure determines the number and shape of a tooth's roots?
+A: Reduced enamel epithelium ;; It covers the crown after enamel formation and fuses with oral epithelium during eruption.
+*B: Hertwig epithelial root sheath ;; HERS (inner + outer enamel epithelium) induces root odontoblasts and maps root shape and number.
+C: Stellate reticulum ;; A layer of the enamel organ supporting amelogenesis.
+D: Dental lamina ;; It initiates tooth germs; its remnants are rests of Serres.
+PEARL: HERS breaks up into the epithelial rests of Malassez in the PDL.
+
+### 03 | FK6 | DTP | 2 | application
+S: A radicular (periapical) cyst forms from proliferation of which epithelial remnants?
+A: Rests of Serres ;; These dental lamina remnants give rise to odontogenic keratocysts and gingival cysts.
+B: Reduced enamel epithelium ;; This is the source of dentigerous cysts.
+*C: Epithelial rests of Malassez ;; Inflammation from a necrotic pulp stimulates the rests of Malassez in the PDL to proliferate, forming a radicular cyst.
+D: Nasopalatine duct remnants ;; These form the nasopalatine duct cyst, which is non-odontogenic.
+PEARL: Malassez → radicular cyst; REE → dentigerous; Serres → OKC / gingival cyst.
+
+### 04 | FK4 | DTP | 1 | recall
+S: A cleft of the upper lip results from failure of fusion between which embryonic processes?
+*A: Medial nasal process and maxillary process ;; The upper lip forms when the maxillary process fuses with the merged medial nasal processes; failure gives cleft lip.
+B: Lateral nasal process and maxillary process ;; Failure here relates to the nasolacrimal groove (oblique facial cleft).
+C: Palatal shelves of the maxillary processes ;; Failure here causes cleft palate.
+D: Mandibular processes ;; Failure causes a rare median mandibular cleft.
+PEARL: Cleft lip: medial nasal + maxillary. Cleft palate: palatal shelves.
+
+### 05 | FK1 | DTP | 2 | terminology
+S: The epithelium that attaches the gingiva to the tooth surface via hemidesmosomes and an internal basal lamina is called:
+A: Sulcular epithelium ;; Lines the sulcus; nonkeratinized but not attached to the tooth.
+B: Oral gingival epithelium ;; Keratinized, faces the oral cavity.
+*C: Junctional epithelium ;; It forms the epithelial attachment at the base of the sulcus with hemidesmosomes and has a high turnover rate.
+D: Reduced enamel epithelium ;; Present before eruption; it contributes to the initial junctional epithelium but is not the definitive attachment.
+PEARL: JE: nonkeratinized, hemidesmosomes, fastest turnover. It is the first tissue to be breached in periodontitis.
+
+### 06 | FK1 | DTP | 2 | application
+P: age=29 | sex=M | cc=Sharp pain with cold drinks on #12 | hx=Aggressive horizontal brushing | meds=None | vitals=Normal | find=Exposed cervical root, no caries; pain stops within seconds when stimulus removed
+S: Which theory best explains this patient's pain?
+A: Direct innervation theory ;; Nerve endings reach only the inner dentin, so this cannot explain pain from the outer surface.
+B: Odontoblast transduction theory ;; Odontoblasts lack proven transducer function; this is not the accepted explanation.
+*C: Hydrodynamic theory ;; Stimuli move fluid in open dentinal tubules, which deforms A-delta fibers at the pulp-dentin border, causing short sharp pain.
+D: Gate control theory ;; It explains modulation of pain in the spinal cord, not dentin hypersensitivity.
+PEARL: Treat dentin hypersensitivity by occluding tubules (fluoride varnish, oxalates) or depolarizing nerves (potassium nitrate).
+
+### 07 | FK1 | DTP | 2 | recall
+S: Which pharyngeal arch gives rise to the muscles of mastication and Meckel's cartilage?
+*A: First arch ;; Arch 1 (mandibular arch) is innervated by CN V and forms muscles of mastication, Meckel cartilage, malleus and incus.
+B: Second arch ;; Arch 2 (CN VII) forms muscles of facial expression, stapes and the styloid process.
+C: Third arch ;; Arch 3 (CN IX) forms stylopharyngeus and part of the hyoid.
+D: Fourth arch ;; Arch 4 (CN X) forms laryngeal cartilages and pharyngeal constrictors.
+PEARL: Arch → nerve: 1-V, 2-VII, 3-IX, 4/6-X.
+
+### 08 | FK1 | OHM | 2 | terminology
+S: Dentin formed after root completion, slowly and throughout life, which narrows the pulp chamber, is called:
+A: Primary dentin ;; Formed before root completion.
+*B: Secondary dentin ;; Physiologic secondary dentin is deposited slowly after root formation and narrows the pulp with age.
+C: Tertiary (reparative) dentin ;; Formed in response to a stimulus (caries, attrition), localized under the insult.
+D: Mantle dentin ;; The first, outermost layer of dentin next to the DEJ.
+PEARL: Primary (before root complete) → secondary (lifelong, physiologic) → tertiary (stimulus-driven).
+
+### 09 | FK1 | DTP | 1 | recall
+S: Approximately what percentage of mature enamel by weight is inorganic hydroxyapatite?
+A: 45% ;; Closer to bone.
+B: 70% ;; Closer to dentin.
+*C: 96% ;; Enamel is about 96% mineral, the hardest tissue in the body, with no cells to regenerate.
+D: 50% ;; Closer to cementum.
+PEARL: Mineral content: enamel 96% > dentin 70% > cementum ~45-50% ≈ bone.
+
+### 10 | FK4 | DTP | 2 | application
+S: In which stage of tooth development do the inner enamel epithelium cells differentiate into ameloblasts and the crown shape become established?
+A: Bud stage ;; Initial ingrowth of the dental lamina; no differentiation yet.
+B: Cap stage ;; The enamel organ, dental papilla and follicle form, but cells are not yet differentiated.
+*C: Bell stage ;; Morphodifferentiation and histodifferentiation occur: crown shape is set and ameloblasts/odontoblasts differentiate.
+D: Initiation stage ;; Formation of the dental lamina.
+PEARL: Bud → cap → bell (histo- and morphodifferentiation) → apposition → maturation.
+
+### 11 | FK1 | DTP | 2 | terminology
+S: Cementum on the apical third of the root that contains cells and forms in response to functional demands is called:
+A: Acellular extrinsic fiber cementum ;; Found in the cervical and middle thirds; anchors Sharpey fibers.
+*B: Cellular intrinsic fiber cementum ;; Contains cementocytes, found apically and in furcations, and adapts to occlusal wear and eruption.
+C: Afibrillar cementum ;; A thin layer on enamel near the CEJ.
+D: Intermediate cementum ;; A thin layer between dentin and cementum.
+PEARL: Acellular = cervical (attachment); cellular = apical/furcation (adaptation).
