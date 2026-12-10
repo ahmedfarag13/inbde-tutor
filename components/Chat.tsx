@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { md } from "@/lib/markdown";
+import VoiceTalk from "@/components/VoiceTalk";
 
 type Msg = { role: "user" | "assistant"; content: string };
 const SUGGEST = [
@@ -14,6 +15,7 @@ export default function Chat({ initial }: { initial: Msg[] }) {
   const [msgs, setMsgs] = useState<Msg[]>(initial);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
+  const [mode, setMode] = useState<"text" | "talk">("talk");
   const end = useRef<HTMLDivElement>(null);
   useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth" }); }, [msgs]);
 
@@ -46,7 +48,20 @@ export default function Chat({ initial }: { initial: Msg[] }) {
     setMsgs([]);
   }
 
+  const tabs = (
+    <div className="mb-3 flex gap-1 rounded-xl bg-black/5 p-1 text-sm dark:bg-white/10">
+      {(["talk", "text"] as const).map((t) => (
+        <button key={t} onClick={() => setMode(t)} className={`flex-1 rounded-lg px-3 py-1.5 font-medium ${mode === t ? "bg-white shadow-sm dark:bg-white/20" : "muted"}`}>
+          {t === "talk" ? "🎙 Talk" : "💬 Text"}
+        </button>
+      ))}
+    </div>
+  );
+
+  if (mode === "talk") return <div>{tabs}<VoiceTalk msgs={msgs} setMsgs={setMsgs} /></div>;
+
   return (
+    <div>{tabs}
     <div className="flex h-[calc(100dvh-180px)] flex-col md:h-[calc(100dvh-130px)]">
       <div className="flex-1 space-y-3 overflow-y-auto pb-4">
         {!msgs.length && (
@@ -72,6 +87,7 @@ export default function Chat({ initial }: { initial: Msg[] }) {
         <input value={input} onChange={(e) => setInput(e.target.value)} className="input" placeholder="Ask anything, or say 'quiz me on…'" />
         <button className="btn-primary" disabled={busy}>Send</button>
       </form>
+    </div>
     </div>
   );
 }
