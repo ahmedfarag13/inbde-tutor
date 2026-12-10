@@ -5,7 +5,9 @@ import { get, put } from "@vercel/blob";
 // Storage: hosted Postgres when POSTGRES_URL / DATABASE_URL is set (Supabase/Neon),
 // otherwise a private Vercel Blob store. Same interface either way.
 
-const PG_URL = process.env.POSTGRES_URL || process.env.DATABASE_URL || "";
+// Supabase URLs carry extra query params (e.g. supa=..., sslmode) that the driver would forward
+// to the server as runtime settings; strip them and set SSL explicitly instead.
+const PG_URL = (process.env.POSTGRES_URL || process.env.DATABASE_URL || "").split("?")[0];
 
 type Sql = ReturnType<typeof postgres>;
 let sqlClient: Sql | null = null;
