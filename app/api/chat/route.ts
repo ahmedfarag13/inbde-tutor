@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { apiCtx } from "@/lib/ctx";
 import { questionMap } from "@/lib/questions";
 import { analyze, progressSummary, saveState } from "@/lib/engine";
-import { PROFESSOR_PERSONA, aiAvailable, professorStream } from "@/lib/ai";
+import { PROFESSOR_PERSONA, aiAvailable, friendlyAiError, professorStream } from "@/lib/ai";
 import { loadState } from "@/lib/engine";
 
 export const maxDuration = 120;
@@ -36,18 +36,22 @@ VOICE MODE: this is a live spoken conversation. Your reply is read aloud by text
   await saveState(session.uid, st);
   const history = st.chat.slice(-20).map((m) => ({ role: m.role, content: m.content }));
 
-  const result = professorStream(system, history);
+  const result = professorStream(system, history, !!voice);
   const encoder = new TextEncoder();
   const stream = new ReadableStream({
     async start(controller) {
       let full = "";
       try {
-        for await (const chunk of result.textStream) {
-          full += chunk;
-          controller.enqueue(encoder.encode(chunk));
+        for await (const part of result.fullStream) {
+          if (part.type === "text-delta") {
+            full += part.text;
+            controller.enqueue(encoder.encode(part.text));
+          } else if (part.type === "error") {
+            throw part.error;
+          }
         }
       } catch (e) {
-        const msg = "\n\n_(The professor was interrupted. Try again.)_";
+        const msg = `\n\n_(${friendlyAiError(e)})_`;
         full += msg;
         controller.enqueue(encoder.encode(msg));
         console.error(e);
