@@ -1,0 +1,90 @@
+### 01 | FK1 | DTP | 1 | recall
+S: Which nerve provides motor innervation to the muscles of mastication?
+A: Facial nerve (CN VII) ;; CN VII supplies muscles of facial expression, not mastication.
+*B: Mandibular division of the trigeminal nerve (V3) ;; V3 is the only trigeminal division with a motor root; it supplies masseter, temporalis and both pterygoids.
+C: Maxillary division of the trigeminal nerve (V2) ;; V2 is purely sensory.
+D: Hypoglossal nerve (CN XII) ;; CN XII supplies intrinsic and most extrinsic tongue muscles.
+PEARL: V3 = "mandibular = motor + sensory"; V1 and V2 are purely sensory.
+
+### 02 | FK1 | OHM | 2 | application
+P: age=34 | sex=F | cc=Numb lip after a filling on #30 | hx=Noncontributory | meds=None | vitals=BP 118/76, HR 72 | find=Right lower lip and chin numb 3 hours after treatment; tongue sensation normal on the right
+S: Which nerve was anesthetized to produce the lip and chin numbness?
+A: Lingual nerve ;; The lingual nerve supplies the anterior two-thirds of the tongue and lingual gingiva; her tongue is normal.
+B: Long buccal nerve ;; The long buccal supplies buccal mucosa and gingiva of the mandibular molars, not the lip and chin.
+*C: Mental branch of the inferior alveolar nerve ;; The IAN gives off the mental nerve, which supplies the lower lip and chin; lip numbness is the classic sign of a successful IANB.
+D: Auriculotemporal nerve ;; It supplies the TMJ, ear and temporal skin.
+PEARL: Lip numbness confirms an IAN block but not pulpal anesthesia of every molar; accessory innervation (mylohyoid) can still cause failure.
+
+### 03 | FK1 | DTP | 2 | application
+S: A furuncle on the upper lip near the ala of the nose is squeezed by the patient. Infection spreads intracranially most likely through which route?
+A: Pterygoid plexus to the maxillary vein to the internal jugular vein ;; This route drains away from the cranium.
+*B: Facial vein to the angular and superior ophthalmic veins to the cavernous sinus ;; The valveless facial-ophthalmic connection lets infection travel retrograde into the cavernous sinus (danger triangle).
+C: Lingual vein to the internal jugular vein ;; This drains the tongue into the neck, not the cranium.
+D: Retromandibular vein to the external jugular vein ;; This drains superficially into the neck.
+PEARL: Danger triangle (corners of mouth to nasal bridge) → cavernous sinus thrombosis.
+
+### 04 | FK1 | DTP | 1 | terminology
+S: The duct of the parotid gland opens into the oral cavity opposite which tooth?
+A: Mandibular first molar ;; Wharton (submandibular) duct opens at the sublingual caruncle, not near any molar.
+B: Maxillary first premolar ;; Too anterior for the parotid papilla.
+*C: Maxillary second molar ;; Stensen (parotid) duct pierces the buccinator and opens at the parotid papilla opposite the maxillary second molar.
+D: Maxillary central incisor ;; Incisive papilla overlies the nasopalatine canal, not a salivary duct.
+PEARL: Stensen = parotid (opposite max 2nd molar); Wharton = submandibular (sublingual caruncle); Bartholin/Rivinus = sublingual.
+
+### 05 | FK1 | DTP | 2 | application
+P: age=58 | sex=M | cc=Sudden drooping of the left side of my face | hx=Hypertension | meds=Lisinopril 20 mg | vitals=BP 138/86, HR 78 | find=Cannot wrinkle left forehead, cannot close left eye, left mouth corner droops; arms and speech normal
+S: Which finding best indicates a lower motor neuron lesion of the facial nerve rather than a stroke?
+*A: Paralysis of the left forehead ;; An LMN lesion of CN VII (Bell's palsy) paralyzes the whole hemiface, including the forehead; upper motor neuron lesions spare the forehead because of bilateral cortical input.
+B: Drooping of the left corner of the mouth ;; Lower facial weakness occurs with both UMN and LMN lesions.
+C: Normal arm strength ;; Supports a localized lesion but does not distinguish UMN from LMN on its own.
+D: History of hypertension ;; A stroke risk factor, not a localizing sign.
+PEARL: Forehead involved = LMN (Bell's palsy); forehead spared = UMN (stroke).
+
+### 06 | FK1 | OHM | 2 | application
+S: During a posterior superior alveolar (PSA) nerve block, the needle is advanced too far posteriorly. Which complication is MOST likely?
+A: Transient facial nerve paralysis ;; Facial paralysis follows deposition into the parotid capsule, usually with an IANB placed too posteriorly.
+*B: Hematoma from the pterygoid venous plexus ;; Over-insertion in the PSA block enters the pterygoid plexus, producing a rapidly developing hematoma.
+C: Trismus from medial pterygoid trauma ;; More typical after IANB.
+D: Anesthesia of the palatal mucosa ;; The PSA block does not reach the greater palatine nerve.
+PEARL: PSA: insert ~16 mm (short needle), aspirate. Over-insertion = pterygoid plexus hematoma.
+
+### 07 | FK1 | DTP | 1 | recall
+S: Which salivary gland produces a purely or almost purely serous secretion?
+*A: Parotid ;; The parotid acini are serous and secrete watery saliva rich in amylase.
+B: Submandibular ;; Mixed gland, predominantly serous.
+C: Sublingual ;; Mixed gland, predominantly mucous.
+D: Minor palatal glands ;; These are mucous glands.
+PEARL: Parotid = serous; submandibular = mixed (mostly serous); sublingual = mixed (mostly mucous).
+
+### 08 | FK1 | DTP | 2 | terminology
+S: The parasympathetic fibers that stimulate parotid secretion travel with which cranial nerve and synapse in which ganglion?
+A: CN VII; submandibular ganglion ;; This pathway serves the submandibular and sublingual glands.
+B: CN VII; pterygopalatine ganglion ;; This serves the lacrimal, nasal and palatal glands.
+*C: CN IX; otic ganglion ;; Glossopharyngeal fibers (lesser petrosal nerve) synapse in the otic ganglion; postganglionic fibers ride the auriculotemporal nerve to the parotid.
+D: CN X; ciliary ganglion ;; The ciliary ganglion serves the eye (CN III).
+PEARL: Parotid parasympathetics: IX → lesser petrosal → otic ganglion → auriculotemporal (V3).
+
+### 09 | FK1 | OHM | 3 | application
+P: age=27 | sex=F | cc=Molar still sensitive after injection | hx=Healthy | meds=None | vitals=Normal | find=Profound lip and tongue numbness after IANB, but #19 remains sensitive to the bur on the mesial root area
+S: Which nerve is the most likely source of the accessory innervation causing this failed anesthesia?
+A: Long buccal nerve ;; It supplies buccal soft tissue only, not pulp.
+*B: Mylohyoid nerve ;; The mylohyoid nerve branches from the IAN before the mandibular foramen and may supply mandibular molar pulps; a supplemental lingual infiltration below the apex or a Gow-Gates block helps.
+C: Great auricular nerve ;; A cervical plexus branch to the ear and angle-of-jaw skin, not teeth.
+D: Nasopalatine nerve ;; It supplies the anterior hard palate.
+PEARL: Failed IANB with good lip numbness → think mylohyoid accessory innervation or crossover at midline for incisors.
+
+### 10 | FK1 | DTP | 2 | recall
+S: The submandibular duct (Wharton duct) is most closely related to which structure as it courses forward in the floor of the mouth?
+A: Hypoglossal nerve, which hooks around the duct ;; The lingual nerve, not the hypoglossal, makes the famous loop.
+*B: Lingual nerve, which passes lateral to, below, and then medial to the duct ;; The lingual nerve "double-crosses" Wharton duct, an important surgical relationship in sialolith removal.
+C: Facial artery, which runs inside the duct wall ;; The facial artery grooves the submandibular gland but does not travel with the duct.
+D: Inferior alveolar nerve ;; It is inside the mandibular canal.
+PEARL: Lingual nerve loops under Wharton duct: protect it when removing a submandibular stone.
+
+### 11 | FK1 | DTP | 2 | application
+S: A patient cannot protrude the mandible or open widely against resistance. Weakness of which muscle best explains this?
+A: Masseter ;; An elevator; closes the jaw.
+B: Temporalis ;; Elevates and retrudes (posterior fibers).
+*C: Lateral pterygoid ;; The inferior head pulls the condyle forward for protrusion and assists opening.
+D: Medial pterygoid ;; An elevator that also aids lateral movement.
+PEARL: Lateral pterygoid = protrusion/opening; the other three = elevation.
